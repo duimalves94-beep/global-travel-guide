@@ -77,7 +77,50 @@
       "bvid": "BV1fW41157N9",
       "videoUrl": "https://www.bilibili.com/video/BV1fW41157N9/",
       "caption": "雷探长走上布拉格的查理大桥，雕像、街头艺人与伏尔塔瓦河，构成捷克最经典的画面。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "查理大桥上装饰着取材自圣经故事的雕像。",
+        "桥上有衣着得体的年轻男子埋头长跪，向过路人乞讨，也有僧侣来回穿梭。",
+        "简介评价捷克人从小受艺术熏陶，大部分会使用乐器，称布拉格是一座浪漫都市。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/23eb5743d4d6760c9148224fa27361e8ffeb8f04.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/23eb5743d4d6760c9148224fa27361e8ffeb8f04.jpg@640w_360h_1c.webp",
+      "imageAlt": "冒险雷探长《捷克查理大桥：年轻男子埋头长跪乞讨，僧侣来回穿梭》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Prague_%286365119737%29.jpg/1280px-Prague_%286365119737%29.jpg",
+      "fallbackImageAttribution": "Moyan Brenn from Italy / Wikimedia Commons / CC BY 2.0",
+      "plays": 16115,
+      "durationSec": 299,
+      "detailsRichness": "rich"
+    },
+    {
+      "id": "be-bv1px411l7j5",
+      "iso2": "BE",
+      "iso3": "BEL",
+      "countryKey": "BE",
+      "countryZh": "比利时",
+      "blogger": "冒险雷探长",
+      "bloggerId": "leitan",
+      "bloggerSpaceUrl": "https://space.bilibili.com/49494871",
+      "spotZh": "布鲁塞尔（小于连）",
+      "spotEn": "Brussels (Manneken Pis)",
+      "videoTitle": "太厉害！一小孩因撒尿而拯救一座城市，成为国家英雄！",
+      "bvid": "BV1Px411L7J5",
+      "videoUrl": "https://www.bilibili.com/video/BV1Px411L7J5/",
+      "caption": "雷探长讲起比利时的一个小英雄传说：一个孩子因为撒尿拯救了一座城市。小于连铜像就在布鲁塞尔老城。",
+      "confidence": "low",
+      "details": [
+        "传说一个小孩因为撒尿拯救了一座城市，成为比利时受人爱戴的小英雄「撒尿小孩于连」。",
+        "于连铜像原本赤裸，国王路易十五曾送他一件衣服，后来各国争相送来衣物。",
+        "上千套于连服装陈列在博物馆，其中一套是100年前中国送的，引起了雷探长的注意。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/4efb91b6624dfbc60b73b8f92e21b3ac96ea09d7.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/4efb91b6624dfbc60b73b8f92e21b3ac96ea09d7.jpg@640w_360h_1c.webp",
+      "imageAlt": "冒险雷探长《太厉害！一小孩因撒尿而拯救一座城市，成为国家英雄！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/Br%C3%BCgge_Blick_vom_Belfried_4.jpg/1280px-Br%C3%BCgge_Blick_vom_Belfried_4.jpg",
+      "fallbackImageAttribution": "Zairon / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 29216,
+      "durationSec": 223,
+      "detailsRichness": "rich"
     },
     {
       "id": "no-bv1ssqlbrevv",
@@ -94,7 +137,19 @@
       "bvid": "BV1SSQLBREVV",
       "videoUrl": "https://www.bilibili.com/video/BV1SSQLBREVV/",
       "caption": "如果你也被李现和Links种草了挪威：Links 与李现一起攀登人生第一座雪山，镜头里的冬天与雪，让挪威北部多了一种安静而辽阔的浪漫。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 与李现一起去挪威很北的地方，攀登人生第一座雪山。",
+        "简介注明严格遵循当地无人机飞行法规，特罗姆瑟城区的无人机航拍素材购买自版权网站。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/b0cf24984f34e3ebb22d9070ff51454209c2bf46.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/b0cf24984f34e3ebb22d9070ff51454209c2bf46.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《和李现，攀登人生第一座雪山》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg/1280px-Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg",
+      "fallbackImageAttribution": "Lukas Beck / Wikimedia Commons / CC BY 4.0",
+      "plays": 6891442,
+      "durationSec": 3312,
+      "detailsRichness": "rich"
     },
     {
       "id": "no-bv1ug4y1x7ud",
@@ -111,7 +166,19 @@
       "bvid": "BV1ug4y1x7UD",
       "videoUrl": "https://www.bilibili.com/video/BV1ug4y1x7UD/",
       "caption": "跟着 Links 的镜头走进北极圈以北的挪威，世界尽头的冷酷与仙境，在 4K HDR 里同时成立。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "视频以 4K HDR 记录挪威北极地区，标题形容这里是「世界尽头的冷酷仙境」。",
+        "Links 在简介里写道：旅行中的摄影就是路过世界的一角，并截下一帧。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/b724692dd21d4fd4aafe94ce0fe3419aeda562ed.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/b724692dd21d4fd4aafe94ce0fe3419aeda562ed.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《挪威｜我在北极，邂逅了世界尽头的冷酷仙境 ｜Links TV ｜4K HDR》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg/1280px-Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg",
+      "fallbackImageAttribution": "Lukas Beck / Wikimedia Commons / CC BY 4.0",
+      "plays": 2606219,
+      "durationSec": 1092,
+      "detailsRichness": "rich"
     },
     {
       "id": "no-bv16w4m1c7un",
@@ -128,7 +195,20 @@
       "bvid": "BV16w4m1C7uN",
       "videoUrl": "https://www.bilibili.com/video/BV16w4m1C7uN/",
       "caption": "峡湾、雪山与渔村挤在同一片海岸线上。Links 在罗弗敦拍下了中国看不到的峡湾地貌，雪后的北挪威像一幅没有边框的画。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "这是 Links 北欧旅行第二集，主题是挪威罗弗敦群岛。",
+        "标题说在罗弗敦看到了「中国没有的地貌」——峡湾地貌。",
+        "视频标签包括雪、峡湾、4K HDR、杜比视界。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/f0d03740d8c03268c5195143faa48a27b08dbcd7.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/f0d03740d8c03268c5195143faa48a27b08dbcd7.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《我看到了中国没有的地貌，峡湾地貌！挪威罗弗敦群岛》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg/1280px-Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg",
+      "fallbackImageAttribution": "Lukas Beck / Wikimedia Commons / CC BY 4.0",
+      "plays": 3124944,
+      "durationSec": 1664,
+      "detailsRichness": "rich"
     },
     {
       "id": "no-bv1hrrjb9euj",
@@ -145,7 +225,19 @@
       "bvid": "BV1HrrjB9EUj",
       "videoUrl": "https://www.bilibili.com/video/BV1HrrjB9EUj/",
       "caption": "当太阳一整天都不升起，挪威进入极夜。Links 走进这个 24 小时都是黑夜的地方，蓝色时刻被拉得很长。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 在挪威来到一个「24小时都是黑夜」的地方，记录极夜。",
+        "视频标签有极夜、挪威、北欧、地理。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/9dd6e2bc88e29eba09da966dc8c4e17a62778a74.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/9dd6e2bc88e29eba09da966dc8c4e17a62778a74.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《Links｜我来到了一个24小时都是黑夜的地方》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg/1280px-Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg",
+      "fallbackImageAttribution": "Lukas Beck / Wikimedia Commons / CC BY 4.0",
+      "plays": 3679894,
+      "durationSec": 1826,
+      "detailsRichness": "limited"
     },
     {
       "id": "no-bv1k6anzteap",
@@ -162,7 +254,19 @@
       "bvid": "BV1k6anztEap",
       "videoUrl": "https://www.bilibili.com/video/BV1k6anztEap/",
       "caption": "蓝战非用一句“挪威真好玩”打开北欧：公路、峡湾和冷冽的空气，适合喜欢自驾追景的人。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期挪威 vlog 的标题是「挪威真好玩，伍佰没骗我！」。",
+        "视频标签包含「解锁地球另一面」。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/3574a35518e1e1a6e3ff779327b1a88f25c69b19.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/3574a35518e1e1a6e3ff779327b1a88f25c69b19.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《挪威真好玩，伍佰没骗我！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg/1280px-Moskenes_Reinebringen_lub_2025-07-21_img09_Aussicht.jpg",
+      "fallbackImageAttribution": "Lukas Beck / Wikimedia Commons / CC BY 4.0",
+      "plays": 995753,
+      "durationSec": 873,
+      "detailsRichness": "limited"
     },
     {
       "id": "is-bv1rc411o7pj",
@@ -179,7 +283,20 @@
       "bvid": "BV1rc411o7PJ",
       "videoUrl": "https://www.bilibili.com/video/BV1rc411o7PJ/",
       "caption": "黑色沙滩、苔原与冰川在 Links 的镜头里像《死亡搁浅》的现实版。冰岛不需要滤镜，天气本身就是画面。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 把冰岛这趟旅程比作进入游戏《死亡搁浅》，还穿上了「米尔人」的衣服。",
+        "白天用 Nikon Z8 拍摄，夜景用 Sony a7S3，照片用哈苏 X2D。",
+        "简介建议关掉光源、带上耳机、打开杜比视界观看。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/ae2c46e6ea4a6afab248cec16acc0c3cd1205d41.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/ae2c46e6ea4a6afab248cec16acc0c3cd1205d41.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《冰岛｜现在开始进入死亡搁浅 ｜4K HDR｜Linksphotograph》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg/1280px-J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg",
+      "fallbackImageAttribution": "Molechaser / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 3412250,
+      "durationSec": 1600,
+      "detailsRichness": "rich"
     },
     {
       "id": "is-bv1ak4y1x7zq",
@@ -196,7 +313,19 @@
       "bvid": "BV1Ak4y1x7zq",
       "videoUrl": "https://www.bilibili.com/video/BV1Ak4y1x7zq/",
       "caption": "Links 带着 Nikon Z 8 在冰岛做一个白日梦想家，荒原、瀑布与公路把孤独拍成了浪漫。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 用 Nikon Z8 在冰岛拍摄 4K HDR。",
+        "使用的镜头包括 Z 24-120mm f/4、Z 14-24mm f/2.8、Z 20mm f/1.8 和 Z 100-400mm。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/71e531812c973aa79acfbbc1b359a2b7e22158ec.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/71e531812c973aa79acfbbc1b359a2b7e22158ec.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《在冰岛做一个白日梦想家｜Nikon Z 8｜4K HDR》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg/1280px-J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg",
+      "fallbackImageAttribution": "Molechaser / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 1114226,
+      "durationSec": 1012,
+      "detailsRichness": "rich"
     },
     {
       "id": "is-bv1vtmgzwehm",
@@ -213,7 +342,19 @@
       "bvid": "BV1VtMgzWEhM",
       "videoUrl": "https://www.bilibili.com/video/BV1VtMgzWEhM/",
       "caption": "蓝战非的结论很直白：冰岛很贵，但是很美。瀑布、火山与极光季，值得为它多留几天。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期冰岛 vlog 的标题是「冰岛很贵，但是很美！」。",
+        "视频标签包含「旅行攻略UP主激励计划」。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/b90907bf54a37482494a446874019ba2d46c48e4.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/b90907bf54a37482494a446874019ba2d46c48e4.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《冰岛很贵，但是很美！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg/1280px-J%C3%B6kuls%C3%A1rl%C3%B3n_lagoon_in_southeastern_Iceland.jpg",
+      "fallbackImageAttribution": "Molechaser / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 3337041,
+      "durationSec": 952,
+      "detailsRichness": "limited"
     },
     {
       "id": "dk-bv1ny411f7rf",
@@ -230,7 +371,20 @@
       "bvid": "BV1NY411f7rf",
       "videoUrl": "https://www.bilibili.com/video/BV1NY411f7rf/",
       "caption": "断崖、草顶小屋和北大西洋的风。Links 把法罗群岛拍成了现实里的《旷野之息》，这是丹麦王国属地，地球上可在丹麦条目下展示。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "美国《国家地理杂志》曾把法罗群岛评为「全世界最美的群岛」。",
+        "Links 是因为一张照片里的草房子才来到法罗群岛。",
+        "视频以 4K HDR 拍摄，标题称之为「断崖绝壁上的旷野之息」。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/d52d02cc85c3dd403fe9f3c6b1f65573984de705.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/d52d02cc85c3dd403fe9f3c6b1f65573984de705.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《世界上最美的岛屿！断崖绝壁上的旷野之息｜法罗群岛第一集 4K HDR》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/G%C3%A1sadalur_%2851256491640%29.jpg/1280px-G%C3%A1sadalur_%2851256491640%29.jpg",
+      "fallbackImageAttribution": "Mike Maguire / Wikimedia Commons / CC BY 2.0",
+      "plays": 3226957,
+      "durationSec": 1418,
+      "detailsRichness": "rich"
     },
     {
       "id": "dk-bv1qp4y1r7gs",
@@ -247,7 +401,19 @@
       "bvid": "BV1qP4y1R7Gs",
       "videoUrl": "https://www.bilibili.com/video/BV1qP4y1R7Gs/",
       "caption": "一座建在海边悬崖旁的小足球场，成了 Links 法罗群岛第二集的主角；夜里还有极光。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "法罗群岛第二集聚焦一座「世界尽头的足球场」。",
+        "视频标签里有极光、徒步、胶片。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/b6d120309930b700c0c03358c6516a02360d5646.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/b6d120309930b700c0c03358c6516a02360d5646.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《世界尽头的足球场!教练,我想在这里踢足球｜法罗群岛第二集｜极光》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/G%C3%A1sadalur_%2851256491640%29.jpg/1280px-G%C3%A1sadalur_%2851256491640%29.jpg",
+      "fallbackImageAttribution": "Mike Maguire / Wikimedia Commons / CC BY 2.0",
+      "plays": 1485369,
+      "durationSec": 1110,
+      "detailsRichness": "limited"
     },
     {
       "id": "dk-bv1k5tvztey8",
@@ -264,7 +430,19 @@
       "bvid": "BV1k5tVztEY8",
       "videoUrl": "https://www.bilibili.com/video/BV1k5tVztEY8/",
       "caption": "蓝战非镜头下的法罗群岛，是世界尽头的旷野仙境：草地一直铺到悬崖边，海雾说来就来。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非称法罗群岛为「世界尽头的旷野仙境」。",
+        "视频标签包含法罗群岛、风景、旅拍。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/9c72d1d7f4dd1884c6974ac811bdeaf99f0f754b.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/9c72d1d7f4dd1884c6974ac811bdeaf99f0f754b.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《世界尽头的旷野仙境-“法罗群岛”》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/G%C3%A1sadalur_%2851256491640%29.jpg/1280px-G%C3%A1sadalur_%2851256491640%29.jpg",
+      "fallbackImageAttribution": "Mike Maguire / Wikimedia Commons / CC BY 2.0",
+      "plays": 1856815,
+      "durationSec": 779,
+      "detailsRichness": "limited"
     },
     {
       "id": "gl-bv19naf66ezb",
@@ -281,7 +459,19 @@
       "bvid": "BV19naF66Ezb",
       "videoUrl": "https://www.bilibili.com/video/BV19naF66Ezb/",
       "caption": "Links 买下了一张北极的船票，乘帆船驶向世界尽头。冰山、浮冰和漫长的海路，是格陵兰最原始的打开方式。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 买了一张北极船票，乘船踏上前往世界尽头的旅行。",
+        "视频标签包括船旅、帆船、北极。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/6c418aa83f64c7ec86d5c0b13c85520ed791941d.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/6c418aa83f64c7ec86d5c0b13c85520ed791941d.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《我买下了北极的船票，踏上了前往世界尽头的旅行…..》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ilulissat_Icefjord.jpg/1280px-Ilulissat_Icefjord.jpg",
+      "fallbackImageAttribution": "Quintin Soloviev / Wikimedia Commons / CC BY 4.0",
+      "plays": 5084911,
+      "durationSec": 4284,
+      "detailsRichness": "limited"
     },
     {
       "id": "gl-bv1fqlizzeyo",
@@ -298,7 +488,19 @@
       "bvid": "BV1FqLizZEyo",
       "videoUrl": "https://www.bilibili.com/video/BV1FqLizZEyo/",
       "caption": "世界上最大的岛屿，北极的白色大陆。Links 踏上格陵兰，记录冰川、峡湾与极地小镇。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "格陵兰岛是世界上最大的岛屿，Links 称之为「无比纯洁又神秘的大地」。",
+        "这是 Links 解锁的又一片北极圈土地。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/b467ee6660b615e8fde02e901d662253aded7a2f.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/b467ee6660b615e8fde02e901d662253aded7a2f.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《我来到了世界上最大的岛屿，北极格陵兰岛！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ilulissat_Icefjord.jpg/1280px-Ilulissat_Icefjord.jpg",
+      "fallbackImageAttribution": "Quintin Soloviev / Wikimedia Commons / CC BY 4.0",
+      "plays": 2270242,
+      "durationSec": 1556,
+      "detailsRichness": "rich"
     },
     {
       "id": "gl-bv1fwewzeepp",
@@ -315,7 +517,20 @@
       "bvid": "BV1fwEwzeEPp",
       "videoUrl": "https://www.bilibili.com/video/BV1fwEwzeEPp/",
       "caption": "飞越一万三千公里，Links 抵达北极的心脏——格陵兰乌玛那克，彩色小屋点缀在雪山与海冰之间。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 飞跃约 13000 公里抵达格陵兰乌玛那克（Uummannaq）。",
+        "格陵兰有个传说：每个造访乌玛那克的人都会把一部分心灵留在那里，之后它会不断召唤你回去。",
+        "这期用 DJI Mavic 4 Pro 拍摄，成片为 4K 杜比视界。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/aa709567ee55a7261b96117e4290d8bacd4c1448.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/aa709567ee55a7261b96117e4290d8bacd4c1448.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《【Links】飞跃13000公里，我们抵达了北极的心脏！格陵兰乌玛那刻｜4K杜比视界》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ilulissat_Icefjord.jpg/1280px-Ilulissat_Icefjord.jpg",
+      "fallbackImageAttribution": "Quintin Soloviev / Wikimedia Commons / CC BY 4.0",
+      "plays": 4362069,
+      "durationSec": 1727,
+      "detailsRichness": "rich"
     },
     {
       "id": "gl-bv1tsbnzzepu",
@@ -332,7 +547,19 @@
       "bvid": "BV1tsbnzZEpU",
       "videoUrl": "https://www.bilibili.com/video/BV1tsbnzZEpU/",
       "caption": "蓝战非走进世界上最大的岛屿格陵兰，看冰盖边缘的小镇如何在极地生活。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非这期去的是「世界上最大的岛屿」格陵兰岛。",
+        "视频标签包含「解锁地球另一面」。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/5676d0edae3760a195d24a8a2724adbfd63d937c.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/5676d0edae3760a195d24a8a2724adbfd63d937c.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《世界上最大的岛屿“格陵兰岛”！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/69/Ilulissat_Icefjord.jpg/1280px-Ilulissat_Icefjord.jpg",
+      "fallbackImageAttribution": "Quintin Soloviev / Wikimedia Commons / CC BY 4.0",
+      "plays": 1054020,
+      "durationSec": 728,
+      "detailsRichness": "limited"
     },
     {
       "id": "ch-bv1ee4y1e7hr",
@@ -349,7 +576,19 @@
       "bvid": "BV1ee4y1e7HR",
       "videoUrl": "https://www.bilibili.com/video/BV1ee4y1e7HR/",
       "caption": "住进瑞士的山小屋，阿尔卑斯山的旅行才算真正开始。Links 镜头里的每一天，都像生活在童话世界。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 住进了瑞士的山小屋，并说住进山小屋，阿尔卑斯山的旅行才算真正开始。",
+        "标题形容住在这里的每一天都像生活在童话世界里。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/9dced775bf83da61adf93e8cdd0347be861b9fdd.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/9dced775bf83da61adf93e8cdd0347be861b9fdd.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《瑞士｜住在这里的每一天，都像生活在童话世界里｜4K杜比视界 HDR》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/1280px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
+      "fallbackImageAttribution": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 2121407,
+      "durationSec": 427,
+      "detailsRichness": "rich"
     },
     {
       "id": "ch-bv1hvkrz9em2",
@@ -366,7 +605,19 @@
       "bvid": "BV1HVKRz9EM2",
       "videoUrl": "https://www.bilibili.com/video/BV1HVKRz9EM2/",
       "caption": "蓝战非说瑞士很美，但是很贵。雪山、湖泊和小镇火车，依然值得把它排进欧洲行程。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期瑞士 vlog 的标题是「瑞士很美，但是很贵！」。",
+        "视频标签包含瑞士、风景、欧洲、vlog。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/ab9891f1513f7899e27d13942ad5ad740228b07a.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/ab9891f1513f7899e27d13942ad5ad740228b07a.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《瑞士很美，但是很贵！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/1280px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
+      "fallbackImageAttribution": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 1811214,
+      "durationSec": 566,
+      "detailsRichness": "limited"
     },
     {
       "id": "ch-bv1vkvb6neur",
@@ -383,7 +634,19 @@
       "bvid": "BV1vkVB6NEuR",
       "videoUrl": "https://www.bilibili.com/video/BV1vkVB6NEuR/",
       "caption": "影视飓风换上微距镜头，在日内瓦寻找藏在细微之处的瑞士风景。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "影视飓风这次来到瑞士日内瓦。",
+        "和以往的大景航拍不同，这次特意准备了各种微距镜头，拍「超微距」下的瑞士，寻找藏在细微之处的风景。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/5b0c10c80ad8bf4789b41860cadc70e8c144245b.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/5b0c10c80ad8bf4789b41860cadc70e8c144245b.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《“超微距”下的瑞士长什么样？》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/60/Matterhorn_from_Domh%C3%BCtte_-_2.jpg/1280px-Matterhorn_from_Domh%C3%BCtte_-_2.jpg",
+      "fallbackImageAttribution": "Photo: chil, on Camptocamp.org Derivative work:Zacharie Grossen / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 5818585,
+      "durationSec": 1369,
+      "detailsRichness": "rich"
     },
     {
       "id": "it-bv1mw411a7so",
@@ -400,7 +663,20 @@
       "bvid": "BV1mw411a7So",
       "videoUrl": "https://www.bilibili.com/video/BV1mw411a7So/",
       "caption": "现实版魔戒世界，也是下一届冬奥会举办地。Links 在意大利多洛米蒂徒步，锯齿状的山峰在晨昏里变换颜色。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 称意大利多洛米蒂是「现实版魔戒世界」，也是下一届冬奥会举办地。",
+        "这是 Links 时隔一年再次来到多洛米蒂。",
+        "视频标签包含徒步、户外。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/2ef50912ef79178be19c72245ce412d0f5d0e2c7.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/2ef50912ef79178be19c72245ce412d0f5d0e2c7.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《现实版魔戒世界！下一届冬奥会举办地–意大利多洛米蒂 4K HDR》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/1280px-Venezia_aerial_view.jpg",
+      "fallbackImageAttribution": "kallerna / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1678580,
+      "durationSec": 1928,
+      "detailsRichness": "rich"
     },
     {
       "id": "it-bv1vapczseb2",
@@ -417,7 +693,19 @@
       "bvid": "BV1VApCzSEB2",
       "videoUrl": "https://www.bilibili.com/video/BV1VApCzSEB2/",
       "caption": "蓝战非在罗马街头闲逛，“有人出生在罗马”，这座露天博物馆的日常本身就值得慢慢看。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期罗马 vlog 的标题是「有人出生在罗马，有人出生在罗定！」。",
+        "视频标签包含意大利、VLOG，地点为罗马。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/70ef2b81fd93cd58641f199361817803011c0060.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/70ef2b81fd93cd58641f199361817803011c0060.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《有人出生在罗马，有人出生在罗定！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/1280px-Venezia_aerial_view.jpg",
+      "fallbackImageAttribution": "kallerna / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 2137396,
+      "durationSec": 1085,
+      "detailsRichness": "limited"
     },
     {
       "id": "it-bv1uxsyyqejk",
@@ -434,7 +722,20 @@
       "bvid": "BV1UxSyYqEJK",
       "videoUrl": "https://www.bilibili.com/video/BV1UxSyYqEJK/",
       "caption": "影视飓风从中国新疆出发，穿越哈萨克斯坦、俄罗斯再南下欧洲，开了一万五千多公里抵达罗马。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "2024 年夏天，影视飓风决定开车从中国到罗马，全程 15000 多公里。",
+        "路线从中国新疆出发，先入境哈萨克斯坦，穿越小半个俄罗斯进入欧洲，再一路南下抵达罗马。",
+        "这趟旅程分成 3 期节目呈现。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/535f0c4f4ede9bba5d912c7bfd94c38b8874f60c.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/535f0c4f4ede9bba5d912c7bfd94c38b8874f60c.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《影视飓风开车去罗马｜第1期》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Venezia_aerial_view.jpg/1280px-Venezia_aerial_view.jpg",
+      "fallbackImageAttribution": "kallerna / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 2823539,
+      "durationSec": 944,
+      "detailsRichness": "rich"
     },
     {
       "id": "pt-bv17wtpzhe4m",
@@ -451,7 +752,20 @@
       "bvid": "BV17WtPzhE4m",
       "videoUrl": "https://www.bilibili.com/video/BV17WtPzhE4m/",
       "caption": "葡萄牙的最高峰不在本土，而藏在大西洋中央。Links 登顶亚速尔群岛皮库岛的皮库山，海拔 2351 米。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "葡萄牙最高峰皮库山（Montanha do Pico）不在本土，而在大西洋中央的亚速尔群岛皮库岛。",
+        "皮库山海拔 2351 米，是一座休眠火山，最后一次喷发在 1718 年，从海平面拔地而起。",
+        "皮库岛接近欧亚板块与北美板块的交界地带。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/7881b5d48646b605e7b2db2061f3d82d63dfd502.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/7881b5d48646b605e7b2db2061f3d82d63dfd502.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《Links｜葡萄牙最高峰，原来藏在大西洋中央》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/1280px-Lisbon_%2836831596786%29_%28cropped%29.jpg",
+      "fallbackImageAttribution": "Deensel / Wikimedia Commons / CC BY 2.0",
+      "plays": 1485353,
+      "durationSec": 1467,
+      "detailsRichness": "rich"
     },
     {
       "id": "pt-bv1klmg6hekm",
@@ -468,7 +782,19 @@
       "bvid": "BV1kLMg6HEKM",
       "videoUrl": "https://www.bilibili.com/video/BV1kLMg6HEKM/",
       "caption": "蓝战非把亚速尔群岛列为此生必去：火山湖、绿色山坡和大西洋的风，是葡萄牙最不像城市的一面。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非把亚速尔群岛列为此生必去，标题说「风景巨牛」。",
+        "视频标签包含亚速尔群岛、海岛、葡萄牙。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/ff1e2f3015bf8f352ad97e49a8eb1a22b1db8ec6.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/ff1e2f3015bf8f352ad97e49a8eb1a22b1db8ec6.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《此生必去“亚速尔群岛”，风景巨牛！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/1280px-Lisbon_%2836831596786%29_%28cropped%29.jpg",
+      "fallbackImageAttribution": "Deensel / Wikimedia Commons / CC BY 2.0",
+      "plays": 1168373,
+      "durationSec": 890,
+      "detailsRichness": "limited"
     },
     {
       "id": "pt-bv1fjjn6reng",
@@ -485,7 +811,19 @@
       "bvid": "BV1FjjN6RENG",
       "videoUrl": "https://www.bilibili.com/video/BV1FjjN6RENG/",
       "caption": "C罗的故乡，大西洋上的马德拉岛。蓝战非登上这座被誉为大西洋花园的岛屿。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非这期来到「C罗的故乡」——大西洋上的马德拉岛。",
+        "视频标签包含马德拉岛、葡萄牙。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/4c70d46dcaf64c145539301d87c4c6b0cdfe6774.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/4c70d46dcaf64c145539301d87c4c6b0cdfe6774.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《到达C罗的故乡，大西洋“马德拉岛”！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Lisbon_%2836831596786%29_%28cropped%29.jpg/1280px-Lisbon_%2836831596786%29_%28cropped%29.jpg",
+      "fallbackImageAttribution": "Deensel / Wikimedia Commons / CC BY 2.0",
+      "plays": 964134,
+      "durationSec": 1193,
+      "detailsRichness": "limited"
     },
     {
       "id": "es-bv1k17fzbesu",
@@ -502,7 +840,19 @@
       "bvid": "BV1K17fzBESU",
       "videoUrl": "https://www.bilibili.com/video/BV1K17fzBESU/",
       "caption": "蓝战非的西班牙之旅主打好吃好玩，从街头小吃到城市漫步，适合边走边吃。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期西班牙 vlog 的标题是「西班牙好吃好玩！爽！」。",
+        "视频为蓝战非的西班牙旅行 vlog，标签包含生活记录、旅行。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/7ce065baa822b65cdb12175c81df30e39e614610.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/7ce065baa822b65cdb12175c81df30e39e614610.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《西班牙好吃好玩！爽！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/1280px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+      "fallbackImageAttribution": "Diego Delso / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1258490,
+      "durationSec": 809,
+      "detailsRichness": "limited"
     },
     {
       "id": "es-bv1bkjnzbesr",
@@ -519,7 +869,20 @@
       "bvid": "BV1bKJnzBESr",
       "videoUrl": "https://www.bilibili.com/video/BV1bKJnzBESr/",
       "caption": "影视飓风“去了一趟西班牙”，用影像记录阳光、建筑与街头的颜色。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "这是影视飓风第一次去西班牙。",
+        "他们看到了热烈的弗拉明戈舞和宏伟的斗牛场。",
+        "这次的主线任务是现场观看 MotoGP。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/a71fbf3a75701f525f93d414ce88680438bbf42b.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/a71fbf3a75701f525f93d414ce88680438bbf42b.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《去了一趟西班牙。》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg/1280px-Granada_-_View_from_Mirador_de_San_Nicol%C3%A1s_-_02.jpg",
+      "fallbackImageAttribution": "Diego Delso / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 4131914,
+      "durationSec": 1153,
+      "detailsRichness": "rich"
     },
     {
       "id": "fr-bv18ejbzwen9",
@@ -536,7 +899,19 @@
       "bvid": "BV18EJBzWEN9",
       "videoUrl": "https://www.bilibili.com/video/BV18EJBzWEN9/",
       "caption": "蓝战非说法国除了巴黎都浪漫。离开巴黎，去看看外省小镇和乡间，也许才是法国最松弛的样子。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期法国 vlog 的标题是「法国除了巴黎都浪漫，巴黎一群装货！」。",
+        "视频标签包含法国、欧洲，聚焦巴黎以外的法国。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/1dc9976f09c3573f062b96d54bef2278b72961e5.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/1dc9976f09c3573f062b96d54bef2278b72961e5.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《法国除了巴黎都浪漫，巴黎一群装货！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1280px-Mont-Saint-Michel_vu_du_ciel.jpg",
+      "fallbackImageAttribution": "Amaustan / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1787548,
+      "durationSec": 917,
+      "detailsRichness": "limited"
     },
     {
       "id": "fr-bv1dj4m137tv",
@@ -553,7 +928,19 @@
       "bvid": "BV1DJ4m137TV",
       "videoUrl": "https://www.bilibili.com/video/BV1DJ4m137TV/",
       "caption": "时隔好几年，影视飓风再次来到法国，顺便探访了著名的雅顾摄影工作室。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "影视飓风时隔好几年再次来到法国，探访了著名的雅顾摄影工作室。",
+        "他们亲身体验了一次价值 2 万元的人像拍摄，了解对方的拍摄秘诀。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/96449f235cca9ede3a0f643623c0515153ceee20.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/96449f235cca9ede3a0f643623c0515153ceee20.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《去了一趟法国。》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Mont-Saint-Michel_vu_du_ciel.jpg/1280px-Mont-Saint-Michel_vu_du_ciel.jpg",
+      "fallbackImageAttribution": "Amaustan / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 3912055,
+      "durationSec": 1251,
+      "detailsRichness": "rich"
     },
     {
       "id": "nl-bv1khtxzsec4",
@@ -570,7 +957,19 @@
       "bvid": "BV1KHTxzSEC4",
       "videoUrl": "https://www.bilibili.com/video/BV1KHTxzSEC4/",
       "caption": "蓝战非眼中的阿姆斯特丹“真抽象”：运河、自行车和自由的城市气质，和教科书里的荷兰不太一样。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期阿姆斯特丹 vlog 的标题是「阿姆斯特丹真抽象！」。",
+        "视频为阿姆斯特丹旅行 vlog，标签包含欧洲、旅游。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/3276cbd20854bf74059d4ccc52e03750846f955c.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/3276cbd20854bf74059d4ccc52e03750846f955c.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《阿姆斯特丹真抽象！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/ff/KinderdijkMolens02.jpg/1280px-KinderdijkMolens02.jpg",
+      "fallbackImageAttribution": "Lucas Hirschegger / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 1055439,
+      "durationSec": 891,
+      "detailsRichness": "limited"
     },
     {
       "id": "lu-bv1ps41137q6",
@@ -587,14 +986,26 @@
       "bvid": "BV1ps41137q6",
       "videoUrl": "https://www.bilibili.com/video/BV1ps41137q6/",
       "caption": "雷探长走进“最有钱的国家”卢森堡，看老城峡谷、地摊与街头酒会并存的日常。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "雷探长在卢森堡街头看到，既有地摊上 10 元一条的牛仔裤，也有 LV、古驰的街头酒会。",
+        "这期主题是「在最有钱的国家，穷人过怎样的生活」。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/57a2efd3b858b27ecd7efe56db55127df04239fe.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/57a2efd3b858b27ecd7efe56db55127df04239fe.jpg@640w_360h_1c.webp",
+      "imageAlt": "冒险雷探长《雷探长探秘卢森堡，在最有钱的国家，穷人过怎样的生活？》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Luxembourg_City_Night_Wikimedia_Commons.jpg/1280px-Luxembourg_City_Night_Wikimedia_Commons.jpg",
+      "fallbackImageAttribution": "Benh LIEU SONG / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 230457,
+      "durationSec": 388,
+      "detailsRichness": "rich"
     },
     {
       "id": "sg-bv1bs411u7cb",
-      "iso2": "",
-      "iso3": null,
+      "iso2": "SG",
+      "iso3": "SGP",
       "countryKey": "SG",
-      "countryZh": null,
+      "countryZh": "新加坡",
       "blogger": "Linksphotograph",
       "bloggerId": "linksphotograph",
       "bloggerSpaceUrl": "https://space.bilibili.com/3816626",
@@ -604,14 +1015,26 @@
       "bvid": "BV1bs411u7Cb",
       "videoUrl": "https://www.bilibili.com/video/BV1bs411u7Cb/",
       "caption": "除了鱼尾狮和滨海湾花园，Links 在新加坡还看了本地设计品牌、夜间动物园和幻光雨林，发现这座城市的另一面。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "这趟新加坡之旅由新加坡旅游局安排。",
+        "除了鱼尾狮和滨海湾花园，Links 还看了新加坡当地服装品牌、设计中心、夜间动物园和幻光雨林体验。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/0b2ad50df312e116e8d48c40758239b096b903cd.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/0b2ad50df312e116e8d48c40758239b096b903cd.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《[Vlog]新加坡 设计 艺术 夜间动物园 Links》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/1280px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+      "fallbackImageAttribution": "Shiny Things. / Wikimedia Commons / CC BY 2.0",
+      "plays": 19629,
+      "durationSec": 1837,
+      "detailsRichness": "rich"
     },
     {
       "id": "sg-bv1qxpszpekv",
-      "iso2": "",
-      "iso3": null,
+      "iso2": "SG",
+      "iso3": "SGP",
       "countryKey": "SG",
-      "countryZh": null,
+      "countryZh": "新加坡",
       "blogger": "小钟Johnny",
       "bloggerId": "xiaozhong-johnny",
       "bloggerSpaceUrl": "https://space.bilibili.com/528461028",
@@ -621,7 +1044,19 @@
       "bvid": "BV1QxPSzpEKv",
       "videoUrl": "https://www.bilibili.com/video/BV1QxPSzpEKv/",
       "caption": "小钟Johnny 在“亚洲最贵的国家”新加坡实测穷游一天要花多少钱，看看这座城市的真实生活成本。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "小钟介绍新加坡人均 GDP 将近 10 万美元，亚洲第一，也是亚洲最干净、最安全的国家之一。",
+        "这期实测在被称为「亚洲最贵的国家」的新加坡穷游一天要花多少钱。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/8c5f4bdc55017384d6641ff24e899ab6b2e5ec70.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/8c5f4bdc55017384d6641ff24e899ab6b2e5ec70.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《在亚洲最贵的国家，穷游一天要花多少钱？在新加坡生活到底怎么样？》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg/1280px-Supertree_Grove%2C_Gardens_by_the_Bay%2C_Singapore_-_20120712-02.jpg",
+      "fallbackImageAttribution": "Shiny Things. / Wikimedia Commons / CC BY 2.0",
+      "plays": 2877066,
+      "durationSec": 812,
+      "detailsRichness": "rich"
     },
     {
       "id": "my-bv1xxte6levg",
@@ -638,7 +1073,20 @@
       "bvid": "BV1XxtE6LEVG",
       "videoUrl": "https://www.bilibili.com/video/BV1XxtE6LEVG/",
       "caption": "小钟Johnny 探访马来西亚最大的华人城市槟城：世界文化遗产老街、南洋骑楼和保留完整的中华文化。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "槟城约有 180 万人口，其中一半是华人，是马来西亚华人最多的城市。",
+        "因为华人基础众多，槟城也是孙中山开展辛亥革命的重要根据地。",
+        "槟城是世界文化遗产城市。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/665bf985a0cbfdbf1bf97e91ebac315359f7fb53.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/665bf985a0cbfdbf1bf97e91ebac315359f7fb53.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《探访马来西亚最大华人城市，中华文化保留最完整，一座值得铭记的城市》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg/1280px-Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg",
+      "fallbackImageAttribution": "HundenvonPenang / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1168087,
+      "durationSec": 653,
+      "detailsRichness": "rich"
     },
     {
       "id": "my-bv1qz421h7a4",
@@ -655,7 +1103,19 @@
       "bvid": "BV1QZ421h7A4",
       "videoUrl": "https://www.bilibili.com/video/BV1QZ421h7A4/",
       "caption": "蓝战非在马来西亚“吃个底朝天”，多元族群的味道在一张餐桌上相遇。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期马来西亚 vlog 主打吃，标题说最后一顿饭「好吃到抽耳光都不放手」。",
+        "视频为蓝战非的马来西亚美食向旅行 vlog。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/f4f59e1cce22b116bdac8bb0c0b4d31369cb4188.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/f4f59e1cce22b116bdac8bb0c0b4d31369cb4188.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《马来西亚吃个底朝天，最后的饭好吃到抽耳光都不放手！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/65/Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg/1280px-Skyline_of_George_Town%2C_Penang_at_night_Nov2024-29-17.jpg",
+      "fallbackImageAttribution": "HundenvonPenang / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 376856,
+      "durationSec": 533,
+      "detailsRichness": "limited"
     },
     {
       "id": "id-bv1wh4f63eb2",
@@ -672,7 +1132,19 @@
       "bvid": "BV1wh4f63EB2",
       "videoUrl": "https://www.bilibili.com/video/BV1wh4f63EB2/",
       "caption": "小钟Johnny 前往苏拉威西，探访保留独特丧葬习俗的神秘族群，看见印度尼西亚群岛深处的传统文化。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "小钟前往苏拉威西，探访当地一个据说会和逝者同吃同住的族群。",
+        "当地每隔几年举办净尸节，把亲人的遗骨从棺木中取出，一起合照。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/96093a7d803c9d2beafb6a0c65623c7aa4039584.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/96093a7d803c9d2beafb6a0c65623c7aa4039584.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《探访印尼神秘死亡部落，活人和死人同吃同睡，把祖先挖出来开派对》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/1280px-Pradaksina.jpg",
+      "fallbackImageAttribution": "Heri nugroho / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 7166574,
+      "durationSec": 725,
+      "detailsRichness": "rich"
     },
     {
       "id": "id-bv1e2421n7f1",
@@ -689,7 +1161,19 @@
       "bvid": "BV1e2421N7F1",
       "videoUrl": "https://www.bilibili.com/video/BV1e2421N7F1/",
       "caption": "蓝战非去看印尼的双火山，也提醒两天一夜的紧凑行程太赶，火山日出值得留足时间。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非觉得印尼双火山确实不错。",
+        "但他提醒不建议安排两天一夜的行程，那样「是玩命」。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/2b7503ad255a8aadc685792331f5eb30615247b9.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/2b7503ad255a8aadc685792331f5eb30615247b9.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《印尼双火山的确不错，但不建议两天一夜行程，那是玩命啊！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/Pradaksina.jpg/1280px-Pradaksina.jpg",
+      "fallbackImageAttribution": "Heri nugroho / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 227910,
+      "durationSec": 355,
+      "detailsRichness": "limited"
     },
     {
       "id": "cn-bv1wc4y1k7je",
@@ -706,7 +1190,20 @@
       "bvid": "BV1WC4y1K7Je",
       "videoUrl": "https://www.bilibili.com/video/BV1WC4y1K7Je/",
       "caption": "零下 39 度，Links 在祖国边疆邂逅“神的自留地”，阿勒泰的雪原、森林与星空。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 在新疆阿勒泰进行公路旅行，目标是零下 39 度的车中泊。",
+        "为了超低温露营，他们开增程式电动车理想 L7 Max，并带足露营和雪地驾驶装备。",
+        "视频标签包含流星雨、露营。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/51cf1b59109c521ab91e6a6017fcb6fd9a500d4c.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/51cf1b59109c521ab91e6a6017fcb6fd9a500d4c.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《零下39度，我在祖国边疆，邂逅了神的自留地｜新疆阿勒泰｜4K杜比视界 HDR》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1280px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "fallbackImageAttribution": "Severin.stalder / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 2177318,
+      "durationSec": 2262,
+      "detailsRichness": "rich"
     },
     {
       "id": "cn-bv1d44y1g7bh",
@@ -723,7 +1220,19 @@
       "bvid": "BV1d44y1g7bH",
       "videoUrl": "https://www.bilibili.com/video/BV1d44y1g7bH/",
       "caption": "房琪说，也许香格里拉不是一座城市，而是一场梦的代名词。雪山、草原与藏式村落，适合慢慢抵达。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "房琪在标题里说：也许香格里拉不是一座城市，而是一场梦的代名词。",
+        "视频标签为云南、旅行、香格里拉。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/6db448981a00c1e440783723ffe4fe11940a2691.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/6db448981a00c1e440783723ffe4fe11940a2691.jpg@640w_360h_1c.webp",
+      "imageAlt": "房琪kiki《也许香格里拉不是一座城市，而是一场梦的代名词。》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1280px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "fallbackImageAttribution": "Severin.stalder / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 678635,
+      "durationSec": 64,
+      "detailsRichness": "limited"
     },
     {
       "id": "cn-bv1mz42197mn",
@@ -740,7 +1249,19 @@
       "bvid": "BV1mz42197mN",
       "videoUrl": "https://www.bilibili.com/video/BV1mz42197mN/",
       "caption": "房琪说，你可以永远相信姑苏城的浪漫：园林、小桥与评弹，把江南写进日常。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "房琪在标题里说：你可以永远相信姑苏城的浪漫。",
+        "视频标签为苏州。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/4d961ea869a856305eebdae98084228ab390bdf9.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/4d961ea869a856305eebdae98084228ab390bdf9.jpg@640w_360h_1c.webp",
+      "imageAlt": "房琪kiki《你可以永远相信，姑苏城的浪漫。》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/23/The_Great_Wall_of_China_at_Jinshanling-edit.jpg/1280px-The_Great_Wall_of_China_at_Jinshanling-edit.jpg",
+      "fallbackImageAttribution": "Severin.stalder / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 516969,
+      "durationSec": 74,
+      "detailsRichness": "limited"
     },
     {
       "id": "kr-bv1vckwzjes5",
@@ -757,7 +1278,19 @@
       "bvid": "BV1vCkWzJES5",
       "videoUrl": "https://www.bilibili.com/video/BV1vCkWzJES5/",
       "caption": "蓝战非记录韩国旅游的真实体验，从首尔街头到日常消费，看看滤镜之外的韩国。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非这期记录韩国旅游的真实体验，地点标签为首尔。",
+        "标题「韩国人别急眼！」暗示内容有对韩国旅游的吐槽。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/7d9a90a8f99e3b6fb517d25ad8f218cb99f7e45d.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/7d9a90a8f99e3b6fb517d25ad8f218cb99f7e45d.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《韩国旅游真实体验！韩国人别急眼！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg/1280px-%EA%B4%91%ED%99%94%EB%AC%B8_%EC%9B%94%EB%8C%80.jpg",
+      "fallbackImageAttribution": "서울관광 아카이브 / Wikimedia Commons / KOGL Type 1",
+      "plays": 1431329,
+      "durationSec": 1072,
+      "detailsRichness": "limited"
     },
     {
       "id": "jp-bv1xf4m1l7q2",
@@ -774,7 +1307,19 @@
       "bvid": "BV1xF4m1L7Q2",
       "videoUrl": "https://www.bilibili.com/video/BV1xF4m1L7Q2/",
       "caption": "Links 在北海道做了一场不愿醒来的梦：雪、森林和慢下来的时间。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "这是 Links 2024 北海道 vlog 的下集。",
+        "标题形容在北海道做了一场不愿醒来的梦；标签包含雪、北海道。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/f2f7d436bc063135602fc2af07acbecd4dec3816.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/f2f7d436bc063135602fc2af07acbecd4dec3816.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《Vlog｜在北海道做了一场不愿醒来的梦｜4K杜比视界》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "fallbackImageAttribution": "Suicasmo / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 2792666,
+      "durationSec": 1470,
+      "detailsRichness": "rich"
     },
     {
       "id": "jp-bv1vv4y1d73t",
@@ -791,7 +1336,19 @@
       "bvid": "BV1VV4y1D73T",
       "videoUrl": "https://www.bilibili.com/video/BV1VV4y1D73T/",
       "caption": "冰封的大陆，来自鄂霍次克海的礼物。Links 在北海道看流冰铺满海面。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "每年冬季，西伯利亚极寒海域冻结的海冰会乘着东桦太暖流来到北海道，这就是「流冰」。",
+        "Links 在北海道鄂霍次克海沿岸记录流冰，称之为「冬的风物诗」。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/13442083a724df105e9ce176f123638e29ddb9cc.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/13442083a724df105e9ce176f123638e29ddb9cc.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《北海道｜冰封的大陆！这是一份来自鄂霍次克海的礼物｜LinksTV》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "fallbackImageAttribution": "Suicasmo / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 589879,
+      "durationSec": 1360,
+      "detailsRichness": "rich"
     },
     {
       "id": "jp-bv14f4y1a7j2",
@@ -808,7 +1365,20 @@
       "bvid": "BV14f4y1a7j2",
       "videoUrl": "https://www.bilibili.com/video/BV14f4y1a7j2/",
       "caption": "Links 的京都樱花散策：古寺、石板路与落樱，把春天拍得很安静。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "2021 年 3 月，Links 在樱花季漫步京都，认为了解一座城市最好的方式是漫无目的地闲逛。",
+        "那年樱花开得太早，没赶上最美的时候。",
+        "拍摄器材为 Canon EOS R6，搭配 RF 28-70mm F2 和 RF 15-35mm。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/34bad333faea90b4a3dc9256e856d6c8e433bdf9.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/34bad333faea90b4a3dc9256e856d6c8e433bdf9.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《【4K HDR】京都樱花散策》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "fallbackImageAttribution": "Suicasmo / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 526556,
+      "durationSec": 520,
+      "detailsRichness": "rich"
     },
     {
       "id": "jp-bv16p4y1p7de",
@@ -825,7 +1395,19 @@
       "bvid": "BV16p4y1p7de",
       "videoUrl": "https://www.bilibili.com/video/BV16p4y1p7de/",
       "caption": "在《千与千寻》取景地过春节。Links 走进雪中的银山温泉，木造旅馆和煤气灯像动画里的街景。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "银山温泉隐在日本深山里，据说《千与千寻》中油屋的灵感源自这里。",
+        "Links 因为疫情没能回家过年，在银山温泉度过了最安静的一次春节。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/9753c95a94db449ae114948a51aadf8f388422c7.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/9753c95a94db449ae114948a51aadf8f388422c7.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《在千与千寻取景地过春节 | 银山温泉 by Canon EOS R6》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "fallbackImageAttribution": "Suicasmo / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1378879,
+      "durationSec": 550,
+      "detailsRichness": "rich"
     },
     {
       "id": "jp-bv16w41187fx",
@@ -842,7 +1424,19 @@
       "bvid": "BV16w41187fx",
       "videoUrl": "https://www.bilibili.com/video/BV16w41187fx/",
       "caption": "食贫道的《迷失东京》，把镜头对准繁华背后普通人的生活，看见另一面的东京。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "食贫道的《迷失东京》时长约 130 分钟，简介调侃每看一遍就会过去两个多小时。",
+        "视频标签包含东京、社会、纪录片。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/052bfe49ec5a7ff1dd5300632fc9989c16a0ee74.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/052bfe49ec5a7ff1dd5300632fc9989c16a0ee74.jpg@640w_360h_1c.webp",
+      "imageAlt": "食贫道《迷 失 东 京》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg/1280px-View_of_Mount_Fuji_from_%C5%8Cwakudani_20211202.jpg",
+      "fallbackImageAttribution": "Suicasmo / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 34917307,
+      "durationSec": 7735,
+      "detailsRichness": "rich"
     },
     {
       "id": "us-bv1bprnyaex6",
@@ -859,7 +1453,19 @@
       "bvid": "BV1BPRnYAEx6",
       "videoUrl": "https://www.bilibili.com/video/BV1BPRnYAEx6/",
       "caption": "Links 的美西之旅下集：在红杉国家公园找到全世界体积最大的树，又走进北美最低、最干旱的死亡谷。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "Links 在红杉国家公园找到了全世界体积最大的树。",
+        "死亡谷是北美洲最低、最干旱、最热的地区，曾有地球最高气温观测纪录 56.7°C。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/0db893292e714906cd515bdb0389273b59f78ebe.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/0db893292e714906cd515bdb0389273b59f78ebe.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《在美国国家公园，我找到了全世界最大的树｜Links的美西之旅 下集》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/1280px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg",
+      "fallbackImageAttribution": "Domenico Convertini / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 2970977,
+      "durationSec": 1622,
+      "detailsRichness": "rich"
     },
     {
       "id": "us-bv1qz9nyaeqy",
@@ -876,7 +1482,20 @@
       "bvid": "BV1qZ9nYAEqy",
       "videoUrl": "https://www.bilibili.com/video/BV1qZ9nYAEqy/",
       "caption": "为了追寻苹果壁纸，Links 踏上美西自驾，穿过沙漠、红杉森林和高山峡谷。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "这趟美西自驾的起因是苹果 Mac 壁纸：Mojave、Sequoia、White Pocket 分别展示了美国西部的沙漠、红杉森林和高山峡谷。",
+        "Links 和同伴开理想 L9 去亲眼看苹果壁纸里的世界。",
+        "视频标签包含露营、自驾。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/a5fd32752b64c3b45e3220d4dc035da1ea2c79f7.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/a5fd32752b64c3b45e3220d4dc035da1ea2c79f7.jpg@640w_360h_1c.webp",
+      "imageAlt": "Linksphotograph《为了追寻苹果壁纸，我站在了地球的大脑上！美西自驾之旅（上集）》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/1280px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg",
+      "fallbackImageAttribution": "Domenico Convertini / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 1935152,
+      "durationSec": 1241,
+      "detailsRichness": "rich"
     },
     {
       "id": "us-bv1tcyzzpeb6",
@@ -893,7 +1512,19 @@
       "bvid": "BV1tCyzzpEB6",
       "videoUrl": "https://www.bilibili.com/video/BV1tCyzzpEB6/",
       "caption": "影视飓风“去了一趟纽约”，用镜头记录这座城市的街道、天际线与日常。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "影视飓风这次去纽约，现场观看了当年的英雄联盟全球总决赛。",
+        "他们用各种奇特的视角记录纽约之旅。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/65c6a26319427a53afaaa26d800df94e4f74d78e.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/65c6a26319427a53afaaa26d800df94e4f74d78e.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《去了一趟纽约。》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/1280px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg",
+      "fallbackImageAttribution": "Domenico Convertini / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 6244850,
+      "durationSec": 1173,
+      "detailsRichness": "rich"
     },
     {
       "id": "us-bv1ughm6tebb",
@@ -910,7 +1541,19 @@
       "bvid": "BV1UGhm6tEBB",
       "videoUrl": "https://www.bilibili.com/video/BV1UGhm6tEBB/",
       "caption": "美国每年只存在七天的城市。蓝战非走进内华达沙漠里的黑石城，看一座临时之城如何诞生又消失。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非去的黑石城是美国「每年只存在七天」的城市（火人节期间的临时城市）。",
+        "视频标签包含黑石城、洛杉矶、美国。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/c2b8d0fb701a2ff4001f64bdd817da8484605c5a.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/c2b8d0fb701a2ff4001f64bdd817da8484605c5a.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《美国每年只存在七天的城市，黑石城！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/1280px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg",
+      "fallbackImageAttribution": "Domenico Convertini / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 1260721,
+      "durationSec": 1353,
+      "detailsRichness": "limited"
     },
     {
       "id": "us-bv13prsyiehr",
@@ -927,7 +1570,19 @@
       "bvid": "BV13prSYiEhr",
       "videoUrl": "https://www.bilibili.com/video/BV13prSYiEhr/",
       "caption": "影视飓风阴差阳错来到阿拉斯加，沿着道尔顿公路一路开往北冰洋，并第一次拍到了极光。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "影视飓风阴差阳错来到阿拉斯加，沿道尔顿公路一路开往北冰洋。",
+        "这是影视飓风史上第一次拍到极光。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/bde686e0549ab91fe493202a7b4d9448d44cb875.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/bde686e0549ab91fe493202a7b4d9448d44cb875.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《影视飓风史上第一次，拍到了极光！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg/1280px-Monument_Valley%2C_Utah%2C_USA_%2823611451292%29.jpg",
+      "fallbackImageAttribution": "Domenico Convertini / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 2457699,
+      "durationSec": 1036,
+      "detailsRichness": "rich"
     },
     {
       "id": "ca-bv1ghbi6fe9d",
@@ -944,7 +1599,19 @@
       "bvid": "BV1ghbi6fE9d",
       "videoUrl": "https://www.bilibili.com/video/BV1ghbi6fE9d/",
       "caption": "蓝战非深入加拿大北极圈的无人区，差点遇险。极北之地的壮阔，也伴随着真实的风险。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非深入加拿大北极圈无人区，标题说「差点挂了」。",
+        "视频标签包含加拿大、无人区、徒步。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/b35a2ee70df9b7e031670b20a9f1309d18d04637.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/b35a2ee70df9b7e031670b20a9f1309d18d04637.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《在北极无人区差点挂了，又多活了一天真好！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Moraine_Lake_17092005.jpg/1280px-Moraine_Lake_17092005.jpg",
+      "fallbackImageAttribution": "Gorgo / Wikimedia Commons / Public domain",
+      "plays": 1911274,
+      "durationSec": 1199,
+      "detailsRichness": "limited"
     },
     {
       "id": "ma-bv1wj411v7vh",
@@ -961,7 +1628,19 @@
       "bvid": "BV1Wj411v7vH",
       "videoUrl": "https://www.bilibili.com/video/BV1Wj411v7vH/",
       "caption": "小钟Johnny 走出撒哈拉以南，来到被誉为“北非明珠”的摩洛哥，看这个北非旅游大国的城市与生活。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "摩洛哥被誉为「北非明珠」，是非洲著名的旅游国家，经济水平在非洲 54 国中排前五。",
+        "小钟在非洲待了 6 年，5 年前来过摩洛哥，这次到卡萨布兰卡，觉得短短 5 年发展迅速。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/19c94056f605bc60fdcabf59a613d7371d03f3dd.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/19c94056f605bc60fdcabf59a613d7371d03f3dd.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《非洲的富裕国家长啥样？豪车扎堆高楼林立，北非居然这么发达》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg/1280px-Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg",
+      "fallbackImageAttribution": "Badr Rachadi / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1755113,
+      "durationSec": 704,
+      "detailsRichness": "rich"
     },
     {
       "id": "ma-bv1bh4y197yx",
@@ -978,7 +1657,20 @@
       "bvid": "BV1BH4y197Yx",
       "videoUrl": "https://www.bilibili.com/video/BV1BH4y197Yx/",
       "caption": "小钟Johnny 探访摩洛哥的集市与老城街巷，记录当地人的生活与消费。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "小钟探访摩洛哥最大的贫民窟西迪穆门，那里据说住了约 30 万人。",
+        "简介提到这里曾发生过人肉炸弹袭击，是游客一般不敢去的地方。",
+        "标题说这次「把口袋掏空了，但这钱花的很值」。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/12163b4aac16d84830ee4e49c15ccb1c7c9701ef.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/12163b4aac16d84830ee4e49c15ccb1c7c9701ef.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《探访摩洛哥最大贫民窟，没想到还是把口袋掏空了，但这钱花的很值！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7c/Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg/1280px-Chefchaouen-the-blue-city-of-morocco-with-palm-trees-and-the-mountain-view-in-the-backrgound.jpg",
+      "fallbackImageAttribution": "Badr Rachadi / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1573356,
+      "durationSec": 601,
+      "detailsRichness": "rich"
     },
     {
       "id": "tr-bv1xb4y1v7bo",
@@ -995,7 +1687,19 @@
       "bvid": "BV1xb4y1V7bo",
       "videoUrl": "https://www.bilibili.com/video/BV1xb4y1V7bo/",
       "caption": "蓝战非说土耳其很浪漫，但是很贵，三天花了五千。清真寺、海峡与市集，依然让人想再去一次。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非说土耳其很浪漫，但是很贵，三天花了五千。",
+        "视频为蓝战非的土耳其旅行 vlog。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/b3dd9df305d5c5f748fc5d78e9536ef269f6edd6.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/b3dd9df305d5c5f748fc5d78e9536ef269f6edd6.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《土耳其很浪漫，但是很贵！三天花五千》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/1280px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
+      "fallbackImageAttribution": "Arian Zwegers from Brussels, Belgium / Wikimedia Commons / CC BY 2.0",
+      "plays": 266849,
+      "durationSec": 219,
+      "detailsRichness": "limited"
     },
     {
       "id": "tr-bv1hb4y137ta",
@@ -1012,7 +1716,19 @@
       "bvid": "BV1hb4y137TA",
       "videoUrl": "https://www.bilibili.com/video/BV1hb4y137TA/",
       "caption": "蓝战非走进世界著名旅游胜地伊斯坦布尔，一座横跨欧亚的城市。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非这期走进「世界著名旅游胜地」伊斯坦布尔。",
+        "视频为蓝战非的伊斯坦布尔旅行 vlog。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/0cfa2fec87f29f33a42a42c1e684655e42fc0bab.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/0cfa2fec87f29f33a42a42c1e684655e42fc0bab.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《世界著名旅游胜地“伊斯坦布尔”！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg/1280px-Cappadocia_balloon_trip%2C_Ortahisar_Castle_%2811893715185%29.jpg",
+      "fallbackImageAttribution": "Arian Zwegers from Brussels, Belgium / Wikimedia Commons / CC BY 2.0",
+      "plays": 252714,
+      "durationSec": 331,
+      "detailsRichness": "limited"
     },
     {
       "id": "eg-bv1tw1kydejs",
@@ -1029,7 +1745,20 @@
       "bvid": "BV1TW1KYDEjs",
       "videoUrl": "https://www.bilibili.com/video/BV1TW1KYDEjs/",
       "caption": "小钟Johnny 花 15 块体验埃及的丰盛早餐，再挑战街头烤鱼，从餐桌认识埃及。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "小钟花 15 块体验埃及平民「豪华早餐」，一个套餐有 7 盘。",
+        "埃及当地人吃的主食大饼有补贴，价格特别便宜。",
+        "之后偶然发现一家尼罗河烤鱼店，现点现杀现烤。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/3106dbf5d8f5eca06b522c1552e4ef0470b67828.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/3106dbf5d8f5eca06b522c1552e4ef0470b67828.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《花15块体验埃及豪华早餐，花样居然这么多！挑战埃及街头硬核烤鱼》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1280px-Pyramids_of_the_Giza_Necropolis.jpg",
+      "fallbackImageAttribution": "KennyOMG / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1716467,
+      "durationSec": 630,
+      "detailsRichness": "rich"
     },
     {
       "id": "eg-bv1vt411q7l9",
@@ -1046,7 +1775,19 @@
       "bvid": "BV1Vt411Q7L9",
       "videoUrl": "https://www.bilibili.com/video/BV1Vt411Q7L9/",
       "caption": "雷探长探秘埃及街头，记录金字塔之外当地人的日常生活。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "雷探长在埃及街头被邀请到当地人家里做客。",
+        "视频里演示了 9 个人如何坐进同一辆出租车。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/74e80115b019d2547bc66134c8ae98fc1134a876.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/74e80115b019d2547bc66134c8ae98fc1134a876.jpg@640w_360h_1c.webp",
+      "imageAlt": "冒险雷探长《雷探长探秘埃及街头，埃及当地人过怎样的生活？》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/96/Pyramids_of_the_Giza_Necropolis.jpg/1280px-Pyramids_of_the_Giza_Necropolis.jpg",
+      "fallbackImageAttribution": "KennyOMG / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 48357,
+      "durationSec": 320,
+      "detailsRichness": "rich"
     },
     {
       "id": "ru-bv1hq4y1777c",
@@ -1063,7 +1804,19 @@
       "bvid": "BV1hQ4y1777C",
       "videoUrl": "https://www.bilibili.com/video/BV1hQ4y1777C/",
       "caption": "食贫道从东北横跨黑龙江，去赶俄罗斯的早市，看一江之隔的两座城市。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "食贫道在零下 30 度来到被称为「中俄双子城」的地方，从东北横跨黑龙江去赶俄罗斯早市。",
+        "视频标签包含黑河、早市。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/e71f4e186aa664ac2499fdb8c849ef2ad6babe25.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/e71f4e186aa664ac2499fdb8c849ef2ad6babe25.jpg@640w_360h_1c.webp",
+      "imageAlt": "食贫道《从东北横跨黑龙江，赶俄罗斯早市！中俄边境一江之隔的城市什么样？》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg/1280px-Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg",
+      "fallbackImageAttribution": "Vyacheslav Argenberg / Wikimedia Commons / CC BY 4.0",
+      "plays": 4076226,
+      "durationSec": 1408,
+      "detailsRichness": "rich"
     },
     {
       "id": "ru-bv1bsfqy3eqe",
@@ -1080,7 +1833,19 @@
       "bvid": "BV1bSfqY3EQe",
       "videoUrl": "https://www.bilibili.com/video/BV1bSfqY3EQe/",
       "caption": "峰哥在莫斯科品尝俄餐，连炖熊肉都上了桌，用一顿饭认识战斗民族。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "峰哥在莫斯科品尝正宗俄餐，菜单上还有炖熊肉。",
+        "标题形容价格「感人」。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/f32020f5ace329e9b54c50c7fb3ce66b0293a022.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/f32020f5ace329e9b54c50c7fb3ce66b0293a022.jpg@640w_360h_1c.webp",
+      "imageAlt": "峰哥亡命天涯《峰哥在莫斯科品尝正宗俄餐，竟然还有炖熊肉，价格感人！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg/1280px-Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg",
+      "fallbackImageAttribution": "Vyacheslav Argenberg / Wikimedia Commons / CC BY 4.0",
+      "plays": 709356,
+      "durationSec": 967,
+      "detailsRichness": "limited"
     },
     {
       "id": "se-bv1h4cteaefe",
@@ -1097,7 +1862,20 @@
       "bvid": "BV1h4cTeaEFE",
       "videoUrl": "https://www.bilibili.com/video/BV1h4cTeaEFE/",
       "caption": "影视飓风在瑞典的冬日之旅，雪地、公路和北欧城市的冷色调。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "影视飓风冬季来到瑞典，拍下了一座即将「消失」的城市。",
+        "他们用穿越机带着六位数的摄影机飞上天，记录冰天雪地中的冬季测试汽车。",
+        "标题抛出「地下被掏空？！」的悬念。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/61a72797aca1973c5b2f5e1d1991746119daa826.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/61a72797aca1973c5b2f5e1d1991746119daa826.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《地下被掏空？！影视飓风在瑞典遇到了什么？》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg/1280px-Munkbroleden_with_Kornhamstorg_at_Gamla_Stan%2C_Stockholm%2C_Sweden_01.jpg",
+      "fallbackImageAttribution": "OleNeitzel / Wikimedia Commons / CC BY 4.0",
+      "plays": 2658730,
+      "durationSec": 1174,
+      "detailsRichness": "rich"
     },
     {
       "id": "vn-bv1lfau6ieyq",
@@ -1114,7 +1892,19 @@
       "bvid": "BV1Lfau6iEYQ",
       "videoUrl": "https://www.bilibili.com/video/BV1Lfau6iEYQ/",
       "caption": "峰哥亡命越南，在胡志明市一日吃逛，看街头小吃和摩托车的洪流。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "峰哥在胡志明市一日吃逛，属于「峰哥亡命全球」系列。",
+        "视频标签包含美食、胡志明，是以吃逛为主的一日 vlog。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/04c4d8f49689269f0f95319464d020dcb5242a0f.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/04c4d8f49689269f0f95319464d020dcb5242a0f.jpg@640w_360h_1c.webp",
+      "imageAlt": "峰哥亡命天涯《峰哥亡命越南，胡志明一日吃逛vlog》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/1280px-Ha_Long_Bay_in_2019.jpg",
+      "fallbackImageAttribution": "Taewangkorea / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 3929036,
+      "durationSec": 1591,
+      "detailsRichness": "rich"
     },
     {
       "id": "vn-bv1h3yr6qeoy",
@@ -1131,7 +1921,19 @@
       "bvid": "BV1h3Yr6QEoY",
       "videoUrl": "https://www.bilibili.com/video/BV1h3Yr6QEoY/",
       "caption": "峰哥在越南首都河内一天逛吃，看看这里和想象中的一样吗。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "峰哥在越南首都河内一天逛吃，标题问「河内和你想象的一样吗」。",
+        "视频标签包含美食、河内，是以逛吃为主的一日 vlog。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/2cda7fcb2e9c33f13b0098678b2a443fe2596345.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/2cda7fcb2e9c33f13b0098678b2a443fe2596345.jpg@640w_360h_1c.webp",
+      "imageAlt": "峰哥亡命天涯《峰哥亡命越南，河内一天逛吃vlog》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/1280px-Ha_Long_Bay_in_2019.jpg",
+      "fallbackImageAttribution": "Taewangkorea / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 2596317,
+      "durationSec": 2028,
+      "detailsRichness": "rich"
     },
     {
       "id": "vn-bv1shxf6genp",
@@ -1148,7 +1950,20 @@
       "bvid": "BV1shxF6GENP",
       "videoUrl": "https://www.bilibili.com/video/BV1shxF6GENP/",
       "caption": "小钟Johnny 花 73 元从中国坐火车去越南，记录当地热闹的夜生活。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "小钟花 73 元从中国坐绿皮火车前往越南首都河内。",
+        "简介提到越南是东南亚经济增速最快的国家之一，河内房价均价到了 2、3 万一平，胡志明市到了 4、5 万。",
+        "标题说越南夜生活很夸张。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/d4e11291f0e8dc7ca8c29d44f4e9ac8f52748b73.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/d4e11291f0e8dc7ca8c29d44f4e9ac8f52748b73.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《花73元从中国坐火车去越南，这里夜生活太夸张，难怪被称为男人的天堂》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/Ha_Long_Bay_in_2019.jpg/1280px-Ha_Long_Bay_in_2019.jpg",
+      "fallbackImageAttribution": "Taewangkorea / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 2083391,
+      "durationSec": 630,
+      "detailsRichness": "rich"
     },
     {
       "id": "th-bv1ns4y1d7vy",
@@ -1165,7 +1980,19 @@
       "bvid": "BV1ns4y1D7VY",
       "videoUrl": "https://www.bilibili.com/video/BV1ns4y1D7VY/",
       "caption": "峰哥抵达泰国金三角，泰缅老交界的湄公河畔，看看和你想的一样吗。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "峰哥抵达泰国清莱的金三角，那里是泰、缅、老交界地带。",
+        "视频标签包含金三角、清莱、缅甸。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/6b7590e5a73128b84ce86baa61b8e21003aeab32.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/6b7590e5a73128b84ce86baa61b8e21003aeab32.jpg@640w_360h_1c.webp",
+      "imageAlt": "峰哥亡命天涯《峰哥抵达泰国金三角，看看和你想的一样吗》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/1280px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+      "fallbackImageAttribution": "Mastertongapollo / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1237915,
+      "durationSec": 1150,
+      "detailsRichness": "limited"
     },
     {
       "id": "th-bv1tw411u71b",
@@ -1182,7 +2009,19 @@
       "bvid": "BV1tW411U71b",
       "videoUrl": "https://www.bilibili.com/video/BV1tW411U71b/",
       "caption": "雷探长接触最真实的泰国，记录镜头之外普通人的生活。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "雷探长接触泰国人妖群体的真实生活，认为她们都非常正经，没有传言的那么不堪。",
+        "视频标签包含泰国、人文、社会、纪录片。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/99b30cdc5c0a5ac8a1ddf61f149b1bd35c8fc7cf.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/99b30cdc5c0a5ac8a1ddf61f149b1bd35c8fc7cf.jpg@640w_360h_1c.webp",
+      "imageAlt": "冒险雷探长《【冒险雷探长】接触最真实的泰国人妖生活，她们都非常正经，没有传言的那么不堪》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2a/%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg/1280px-%E0%B9%80%E0%B8%88%E0%B8%94%E0%B8%B5%E0%B8%A2%E0%B9%8C%E0%B8%9B%E0%B8%A3%E0%B8%B0%E0%B8%98%E0%B8%B2%E0%B8%99%E0%B8%97%E0%B8%A3%E0%B8%87%E0%B8%9B%E0%B8%A3%E0%B8%B2%E0%B8%87%E0%B8%84%E0%B9%8C%E0%B8%A7%E0%B8%B1%E0%B8%94%E0%B8%AD%E0%B8%A3%E0%B8%B8%E0%B8%932.jpg",
+      "fallbackImageAttribution": "Mastertongapollo / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1265018,
+      "durationSec": 342,
+      "detailsRichness": "rich"
     },
     {
       "id": "kh-bv16m411n7wv",
@@ -1199,7 +2038,19 @@
       "bvid": "BV16M411N7wv",
       "videoUrl": "https://www.bilibili.com/video/BV16M411N7wv/",
       "caption": "峰哥走进柬埔寨金边，看看这座城市现在发展成了什么样。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "峰哥走进柬埔寨金边，看这座城市现在发展成了什么样。",
+        "视频标签包含金边、华人。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/f3a0b5c2def391e19acd3bf252d69516f758c542.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/f3a0b5c2def391e19acd3bf252d69516f758c542.jpg@640w_360h_1c.webp",
+      "imageAlt": "峰哥亡命天涯《柬埔寨的金边现在已经发展成什么样了？看看和你想象的一样吗？》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/1280px-Angkor_Wat.jpg",
+      "fallbackImageAttribution": "Bjørn Christian Tørrissen / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1252553,
+      "durationSec": 825,
+      "detailsRichness": "limited"
     },
     {
       "id": "kh-bv1utajzcebh",
@@ -1216,7 +2067,19 @@
       "bvid": "BV1uTAJzcEBh",
       "videoUrl": "https://www.bilibili.com/video/BV1uTAJzcEBh/",
       "caption": "食贫道深入柬埔寨，记录电诈园区事件并救出两人，是一部沉重的社会纪实。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "食贫道在柬埔寨深入电诈园区，并救出了两个人。",
+        "视频标签包含诈骗、东南亚、社科。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/d0442f2d626755fe72f61f7a5041595ab90f1f68.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/d0442f2d626755fe72f61f7a5041595ab90f1f68.jpg@640w_360h_1c.webp",
+      "imageAlt": "食贫道《在柬埔寨电诈园区，救了两个人》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Angkor_Wat.jpg/1280px-Angkor_Wat.jpg",
+      "fallbackImageAttribution": "Bjørn Christian Tørrissen / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 2863729,
+      "durationSec": 865,
+      "detailsRichness": "limited"
     },
     {
       "id": "mm-bv14p41187bj",
@@ -1233,7 +2096,19 @@
       "bvid": "BV14P41187bJ",
       "videoUrl": "https://www.bilibili.com/video/BV14P41187bJ/",
       "caption": "峰哥在缅甸妙瓦底的一段吃播 vlog，边境小镇的真实一面。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "2023 年 9 月 8 日，峰哥在缅甸克伦邦妙瓦底拍摄时拍到警察局和军车，被当地民兵抓获，后改为缴纳保释金释放，当晚被软禁在克伦联军招待所。",
+        "峰哥提醒大家在海外旅行时遵守当地法律法规。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/28f0140dd33527f2768f56c991807949b80ad84c.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/28f0140dd33527f2768f56c991807949b80ad84c.jpg@640w_360h_1c.webp",
+      "imageAlt": "峰哥亡命天涯《缅甸妙瓦底克伦联军招待所吃播vlog》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Bagan%2C_Burma.jpg/1280px-Bagan%2C_Burma.jpg",
+      "fallbackImageAttribution": "Corto Maltese 1999 / Wikimedia Commons / CC BY 2.0",
+      "plays": 4892743,
+      "durationSec": 579,
+      "detailsRichness": "rich"
     },
     {
       "id": "mn-bv1xbgf6sefr",
@@ -1250,7 +2125,19 @@
       "bvid": "BV1XbgF6SEfr",
       "videoUrl": "https://www.bilibili.com/video/BV1XbgF6SEfr/",
       "caption": "小钟Johnny 花 41 元从中国坐火车去蒙古国，看看曾经的蒙古帝国如今的模样和当地人的生活。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "小钟花 41 元从中国坐火车去蒙古国。",
+        "这期从内蒙古出发一路向北，比较内蒙古和蒙古国的差距。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/ee304539869a999c72fd80df7d8e2ca5f61c5e60.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/ee304539869a999c72fd80df7d8e2ca5f61c5e60.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《花41元从中国坐火车去蒙古国，曾经的蒙古帝国现在怎么样了，当地人真实生活又如何》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Gorkhi-Terelj_National_Park.jpg/1280px-Gorkhi-Terelj_National_Park.jpg",
+      "fallbackImageAttribution": "Chongkian / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 11836029,
+      "durationSec": 812,
+      "detailsRichness": "rich"
     },
     {
       "id": "ir-bv1z7411m78k",
@@ -1267,7 +2154,19 @@
       "bvid": "BV1Z7411M78K",
       "videoUrl": "https://www.bilibili.com/video/BV1Z7411M78K/",
       "caption": "雷探长探秘伊朗古迹波斯波利斯，古波斯帝国的石柱与浮雕仍立在高原上。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "雷探长探秘伊朗古迹波斯波利斯。",
+        "简介提到可以从这里看出伊朗女性地位不高。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/573f648766c13f0af38085456d5cea142b20c0ab.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/573f648766c13f0af38085456d5cea142b20c0ab.jpg@640w_360h_1c.webp",
+      "imageAlt": "冒险雷探长《雷探长探秘伊朗古迹波斯波利斯》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg/1280px-2018-09-21_Iran%2C_Persepolis%2C_Tachara_%28from_the_southeast%29.jpg",
+      "fallbackImageAttribution": "Laurens R. Krol / Wikimedia Commons / CC BY 4.0",
+      "plays": 157529,
+      "durationSec": 311,
+      "detailsRichness": "rich"
     },
     {
       "id": "pk-bv1fygmzjeiq",
@@ -1284,7 +2183,20 @@
       "bvid": "BV1FYGmzJEiQ",
       "videoUrl": "https://www.bilibili.com/video/BV1FYGmzJEiQ/",
       "caption": "小钟Johnny 探索白沙瓦，看看 20 元在当地能吃些什么。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "白沙瓦被列为世界十大恐怖之城之一，小钟去逛当地最大的集市。",
+        "这期看 20 元在当地能吃什么，发现物价很便宜。",
+        "集市上很多蔬菜水果是小钟没见过的。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/40d313b8d93fc8db847e8c81dd49e9e60170e46a.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/40d313b8d93fc8db847e8c81dd49e9e60170e46a.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《探索恐怖之城白沙瓦，看看20元在当地能吃啥？没想到物价居然这么便宜》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lahore_Fort_view_from_Baradari.jpg/1280px-Lahore_Fort_view_from_Baradari.jpg",
+      "fallbackImageAttribution": "Rohaan Bhatti / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 2165658,
+      "durationSec": 816,
+      "detailsRichness": "rich"
     },
     {
       "id": "pk-bv1fl9fyger3",
@@ -1301,7 +2213,19 @@
       "bvid": "BV1FL9FYGEr3",
       "videoUrl": "https://www.bilibili.com/video/BV1FL9FYGEr3/",
       "caption": "小钟Johnny 走进巴基斯坦第二大城市拉合尔，古老与现代在这座旁遮普城市交融。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "拉合尔是巴基斯坦第二大城市，人口约 1500 万，主体民族是与印度旁遮普同根同源的旁遮普人。",
+        "拉合尔是巴基斯坦唯一有地铁的城市。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/f2cebfd710043693b6906977bb7ec21fa31dca68.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/f2cebfd710043693b6906977bb7ec21fa31dca68.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《探访最像印度的城市，环境居然如此恶劣，连呼吸都困难》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Lahore_Fort_view_from_Baradari.jpg/1280px-Lahore_Fort_view_from_Baradari.jpg",
+      "fallbackImageAttribution": "Rohaan Bhatti / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 2527074,
+      "durationSec": 732,
+      "detailsRichness": "rich"
     },
     {
       "id": "in-bv1px411w7gu",
@@ -1318,7 +2242,19 @@
       "bvid": "BV1Px411W7gU",
       "videoUrl": "https://www.bilibili.com/video/BV1Px411W7gU/",
       "caption": "雷探长记录印度街头的真实见闻，提醒旅行者做好准备。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "雷探长记录印度一处集市：当街乞讨的残疾人、伸手要钱的小孩，以及吃剩饭的流浪汉。",
+        "视频标签包含泰姬陵。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/c54c373e1c38c7524af1a927022c7c641332e722.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/c54c373e1c38c7524af1a927022c7c641332e722.jpg@640w_360h_1c.webp",
+      "imageAlt": "冒险雷探长《印度这里太可怕！逮人就要钱，流浪汉满街跑，还有人吃剩饭！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/Taj_Mahal_%28Edited%29.jpeg/1280px-Taj_Mahal_%28Edited%29.jpeg",
+      "fallbackImageAttribution": "Yann; edited by Jim Carter / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 159836,
+      "durationSec": 323,
+      "detailsRichness": "rich"
     },
     {
       "id": "bd-bv1aerpyhezm",
@@ -1335,7 +2271,19 @@
       "bvid": "BV1aERpYhEZm",
       "videoUrl": "https://www.bilibili.com/video/BV1aERpYhEZm/",
       "caption": "杜克环游世界的孟加拉故事最终章，一段像梦一样的旅程。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "这是杜克环游世界孟加拉故事的最终章，标题说发生的一切就像一场梦。",
+        "视频标签包含孟加拉国、环游世界类的「跟着UP主看世界」。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/9af673c5eb8db44552ffe6b9a0418ddb5ab38815.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/9af673c5eb8db44552ffe6b9a0418ddb5ab38815.jpg@640w_360h_1c.webp",
+      "imageAlt": "杜克环游世界《孟加拉的故事最终章，发生的这一切就像一场梦，希望你以后越来越好》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg/1280px-Drone_view_from_Kamal_Atat%C3%BCrk_Avenue.jpg",
+      "fallbackImageAttribution": "Sifat777 / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 11158104,
+      "durationSec": 835,
+      "detailsRichness": "limited"
     },
     {
       "id": "tl-bv1rrz5yuet4",
@@ -1352,7 +2300,19 @@
       "bvid": "BV1rrz5YUET4",
       "videoUrl": "https://www.bilibili.com/video/BV1rrz5YUET4/",
       "caption": "杜克挑战在东帝汶分别体验奢游与穷游的一天，意外打上了黑工。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "杜克挑战在东帝汶分别体验奢游和穷游的一天。",
+        "过程中意外打了黑工，挣到一笔意外之财。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/a992e0d04c1785c12c8b39a49fa1c0654350023f.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/a992e0d04c1785c12c8b39a49fa1c0654350023f.jpg@640w_360h_1c.webp",
+      "imageAlt": "杜克环游世界《挑战在贫瘠小国‘东帝汶’奢游与穷游的一天，没想到打上了黑工，挣到意外之财》视频封面",
+      "fallbackImageUrl": "https://upload.wikimedia.org/wikipedia/commons/9/9d/Atauro_coast_2.jpg",
+      "fallbackImageAttribution": "molly+ / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 392144,
+      "durationSec": 1998,
+      "detailsRichness": "limited"
     },
     {
       "id": "ke-bv12i42167ng",
@@ -1369,7 +2329,19 @@
       "bvid": "BV12i42167ng",
       "videoUrl": "https://www.bilibili.com/video/BV12i42167ng/",
       "caption": "小钟Johnny 走进东非第一大城市，发现这里的移动支付居然很发达。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "内罗毕是东非发展最好的城市，有「东非小巴黎」的美称；肯尼亚经济在非洲 54 国中排名第七。",
+        "小钟发现当地移动支付很发达，并体验当地人坐的公交，看 20 元在当地能吃什么。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/f1e4a801424d24875f01d34d9d73eb109729a8c0.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/f1e4a801424d24875f01d34d9d73eb109729a8c0.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《勇闯东非第一大城市，移动支付居然这么发达，20元在当地能吃啥》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Sunset_and_clouds_over_Maasai_Mara_savanna_landscape%2C_Kenya.jpg/1280px-Sunset_and_clouds_over_Maasai_Mara_savanna_landscape%2C_Kenya.jpg",
+      "fallbackImageAttribution": "Daniel Case / Wikimedia Commons / GFDL",
+      "plays": 1921215,
+      "durationSec": 507,
+      "detailsRichness": "rich"
     },
     {
       "id": "et-bv1xb411n7ku",
@@ -1386,7 +2358,19 @@
       "bvid": "BV1Xb411N7ku",
       "videoUrl": "https://www.bilibili.com/video/BV1Xb411N7ku/",
       "caption": "侣行来到埃塞俄比亚奥莫河谷，这里聚居着近 50 个保留原始生活方式的部族。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "埃塞俄比亚奥莫河谷是原始部落聚居地，有卡罗族、哈莫族、穆尔西族等近 50 个部族。",
+        "当地部族男子会从一群牛背上跳过，以此证明自己是男子汉。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/f03b860738826f0f78a41570ec8547926d48ceb8.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/f03b860738826f0f78a41570ec8547926d48ceb8.jpg@640w_360h_1c.webp",
+      "imageAlt": "侣行《从一群牛背上跳过，在非洲部落他们这样证明自己是个男子汉》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/1280px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg",
+      "fallbackImageAttribution": "Sailko / Wikimedia Commons / CC BY 3.0",
+      "plays": 11736,
+      "durationSec": 62,
+      "detailsRichness": "rich"
     },
     {
       "id": "et-bv1ud1mbjem6",
@@ -1403,7 +2387,19 @@
       "bvid": "BV1UD1MBJEm6",
       "videoUrl": "https://www.bilibili.com/video/BV1UD1MBJEm6/",
       "caption": "蓝战非在埃塞俄比亚的一段惊险旅程，“又多活了一天真好”。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期埃塞俄比亚 vlog 标题是「在非洲劫后余生，又多活了一天真好！」。",
+        "视频标签包含「环游五大洲」。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/88e09e351073748f68914e4294e062ddcb73c707.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/88e09e351073748f68914e4294e062ddcb73c707.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《在非洲劫后余生，又多活了一天真好！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Lalibela%2C_san_giorgio%2C_esterno_24.jpg/1280px-Lalibela%2C_san_giorgio%2C_esterno_24.jpg",
+      "fallbackImageAttribution": "Sailko / Wikimedia Commons / CC BY 3.0",
+      "plays": 1483933,
+      "durationSec": 1026,
+      "detailsRichness": "limited"
     },
     {
       "id": "ga-bv12f41157hx",
@@ -1420,7 +2416,19 @@
       "bvid": "BV12F41157hx",
       "videoUrl": "https://www.bilibili.com/video/BV12F41157hx/",
       "caption": "小钟Johnny 来到被称作非洲大陆最富裕国家之一的加蓬，看看这里长什么样。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "小钟来到被称为非洲大陆最富裕国家之一的加蓬，标题说「没想到这么有钱」。",
+        "视频标签包含城市、非洲旅行，聚焦加蓬的城市面貌。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/e9aa7bc4fdb36295e2e2f99d3761a9c92f011ff1.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/e9aa7bc4fdb36295e2e2f99d3761a9c92f011ff1.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《非洲大陆最富裕的国家长啥样？没想到这么有钱！让人刮目相看》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/Libreville_frond_de_mer.jpg/1280px-Libreville_frond_de_mer.jpg",
+      "fallbackImageAttribution": "Shirmy25 / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1519790,
+      "durationSec": 487,
+      "detailsRichness": "rich"
     },
     {
       "id": "mg-bv1vm4m1m7jr",
@@ -1437,7 +2445,20 @@
       "bvid": "BV1VM4m1m7jR",
       "videoUrl": "https://www.bilibili.com/video/BV1VM4m1m7jR/",
       "caption": "小钟Johnny 挑战马达加斯加街头小吃，物产丰富、价格亲民，和印象中的非洲很不一样。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "马达加斯加是非洲第一大岛，因生物多样性被誉为「世界第八大洲」。",
+        "它融合了亚欧非三大洲的不同文化，是全非洲最特别的国家之一。",
+        "小钟挑战当地街头小吃，发现物产丰富、价格低。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/702048045aae3892251822e49d93d8095b4bf705.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/702048045aae3892251822e49d93d8095b4bf705.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《挑战马达加斯加街头硬核小吃，物产丰富价格低，完全不像非洲国家》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Adansonia_grandidieri_Pat_Hooper.jpg/1280px-Adansonia_grandidieri_Pat_Hooper.jpg",
+      "fallbackImageAttribution": "Pat Hooper from Chicago, IL, USA / Wikimedia Commons / CC BY-SA 2.0",
+      "plays": 2062686,
+      "durationSec": 926,
+      "detailsRichness": "rich"
     },
     {
       "id": "so-bv1chpyene62",
@@ -1454,7 +2475,19 @@
       "bvid": "BV1ChPyeNE62",
       "videoUrl": "https://www.bilibili.com/video/BV1ChPyeNE62/",
       "caption": "小钟Johnny 不带保镖逛摩加迪沙，体验当地大排档，看见新闻之外的索马里。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "摩加迪沙治安问题突出，外国人出门通常坐防弹车并带全副武装的安保。",
+        "小钟尝试不带保镖逛摩加迪沙，还体验了当地大保健，花 50 块吃当地大排档。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/2a8cba8fab965556299b46ac2c81a66488a597f8.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/2a8cba8fab965556299b46ac2c81a66488a597f8.jpg@640w_360h_1c.webp",
+      "imageAlt": "小钟Johnny《不带保镖玩转摩加迪沙，体验索马里大保健，花50块吃当地大排档》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lido_beach_from_the_sea_in_Mogadishu.jpg/1280px-Lido_beach_from_the_sea_in_Mogadishu.jpg",
+      "fallbackImageAttribution": "AMISOM / Wikimedia Commons / CC0",
+      "plays": 1529708,
+      "durationSec": 603,
+      "detailsRichness": "rich"
     },
     {
       "id": "so-bv1pcuvzveza",
@@ -1471,7 +2504,19 @@
       "bvid": "BV1pCuvzVEZa",
       "videoUrl": "https://www.bilibili.com/video/BV1pCuvzVEZa/",
       "caption": "峰哥勇闯索马里，带你看摩加迪沙的街头。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "峰哥勇闯索马里，看「世界上最危险的城市」摩加迪沙。",
+        "简介提到点赞破 10 万后独自上街。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/8ca363941415376283d66c0d0f4d5f92eaaa6ced.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/8ca363941415376283d66c0d0f4d5f92eaaa6ced.jpg@640w_360h_1c.webp",
+      "imageAlt": "峰哥亡命天涯《峰哥勇闯索马里，带你看世界上最危险的城市摩加迪沙》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lido_beach_from_the_sea_in_Mogadishu.jpg/1280px-Lido_beach_from_the_sea_in_Mogadishu.jpg",
+      "fallbackImageAttribution": "AMISOM / Wikimedia Commons / CC0",
+      "plays": 852969,
+      "durationSec": 1621,
+      "detailsRichness": "rich"
     },
     {
       "id": "eh-bv1ugbz6he4u",
@@ -1488,7 +2533,19 @@
       "bvid": "BV1UGbZ6HE4U",
       "videoUrl": "https://www.bilibili.com/video/BV1UGbZ6HE4U/",
       "caption": "杜克走进三毛家的内部，时隔五十年，一切都变了，又好像什么都没变。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "杜克进入了三毛在西撒哈拉的故居内部。",
+        "标题说时隔五十年，一切都变了，又好像什么都没变。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/86f1290ca5a4ea85888509b3fce39c919ffe3daa.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/86f1290ca5a4ea85888509b3fce39c919ffe3daa.jpg@640w_360h_1c.webp",
+      "imageAlt": "杜克环游世界《我竟然进入了三毛家的内部，时隔五十年一切都变了，又好像什么都没变。》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/Dakhla%2C_Western_Sahara_%2811%29.jpg/1280px-Dakhla%2C_Western_Sahara_%2811%29.jpg",
+      "fallbackImageAttribution": "YoTuT from United States / Wikimedia Commons / CC BY 2.0",
+      "plays": 2750746,
+      "durationSec": 977,
+      "detailsRichness": "limited"
     },
     {
       "id": "pe-bv18bk2yzecg",
@@ -1505,7 +2562,19 @@
       "bvid": "BV18bk2YZECG",
       "videoUrl": "https://www.bilibili.com/video/BV18bk2YZECG/",
       "caption": "蓝战非登上世界七大奇迹之一的马丘比丘，云雾中的印加古城。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "蓝战非这期去的是被称为「世界七大奇迹」的马丘比丘。",
+        "视频为蓝战非的马丘比丘旅行 vlog。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/08d0853638158379190ab17f1bca8280080b936b.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/08d0853638158379190ab17f1bca8280080b936b.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《世界七大奇迹“马丘比丘”！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Machu_Picchu%2C_2023_%28012%29.jpg/1280px-Machu_Picchu%2C_2023_%28012%29.jpg",
+      "fallbackImageAttribution": "Draceane / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1511231,
+      "durationSec": 843,
+      "detailsRichness": "limited"
     },
     {
       "id": "br-bv1czsryxe3s",
@@ -1522,7 +2591,19 @@
       "bvid": "BV1CZSRYxE3S",
       "videoUrl": "https://www.bilibili.com/video/BV1CZSRYxE3S/",
       "caption": "蓝战非镜头下的巴西，热闹、危险与热情并存。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期巴西 vlog 的标题是「巴西才是真正的‘罪恶之城’！」。",
+        "视频为蓝战非的巴西旅行 vlog。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/e61cbfb316312b80204211d6804d8d47f39149c5.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/e61cbfb316312b80204211d6804d8d47f39149c5.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《巴西才是真正的“罪恶之城”！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg/1280px-P%C3%A3o_de_A%C3%A7ucar_-_Sugarloaf_Mountain_-_Zuckerhut_-_2022.jpg",
+      "fallbackImageAttribution": "Arne Müseler / Wikimedia Commons / CC BY-SA 3.0 de",
+      "plays": 1812257,
+      "durationSec": 825,
+      "detailsRichness": "limited"
     },
     {
       "id": "ar-bv13tdcy3ezz",
@@ -1539,7 +2620,19 @@
       "bvid": "BV13tDCY3EZZ",
       "videoUrl": "https://www.bilibili.com/video/BV13tDCY3EZZ/",
       "caption": "蓝战非的阿根廷初体验，南美大陆南端的城市与旷野。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期记录他的阿根廷初体验。",
+        "视频为蓝战非的阿根廷旅行 vlog。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/ef1ae23338f43e425919d6c1efe38fbf8b4f3229.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/ef1ae23338f43e425919d6c1efe38fbf8b4f3229.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《阿根廷初体验》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Perito_Moreno_Glacier_2023.jpg/1280px-Perito_Moreno_Glacier_2023.jpg",
+      "fallbackImageAttribution": "Fernando / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 1297030,
+      "durationSec": 626,
+      "detailsRichness": "limited"
     },
     {
       "id": "mx-bv1xehzehene",
@@ -1556,7 +2649,19 @@
       "bvid": "BV1xeHZeHENE",
       "videoUrl": "https://www.bilibili.com/video/BV1xeHZeHENE/",
       "caption": "蓝战非说墨西哥真好玩，古城、美食和街头色彩值得专程前往。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期墨西哥 vlog 的标题是「墨西哥真好玩！」。",
+        "视频为蓝战非的墨西哥旅行 vlog。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/11b5a5ed83d8dcbe0d06b93de5b8e0c06707ee24.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/11b5a5ed83d8dcbe0d06b93de5b8e0c06707ee24.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《墨西哥真好玩！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Chichen_Itza_3.jpg/1280px-Chichen_Itza_3.jpg",
+      "fallbackImageAttribution": "Daniel Schwen / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 814981,
+      "durationSec": 830,
+      "detailsRichness": "limited"
     },
     {
       "id": "cu-bv1wj41167wt",
@@ -1573,7 +2678,48 @@
       "bvid": "BV1WJ41167WT",
       "videoUrl": "https://www.bilibili.com/video/BV1WJ41167WT/",
       "caption": "侣行揭秘真实古巴：没有网络的年代，人们靠贩卖 U 盘看电影。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "侣行揭秘真实古巴：在网络不普及的情况下，人们靠贩卖 U 盘看电影。",
+        "视频标签包含纪实、旅游，是侣行的古巴纪实。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/62f8560488e2409043cda0f740d8cde4cc6a8e35.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/62f8560488e2409043cda0f740d8cde4cc6a8e35.jpg@640w_360h_1c.webp",
+      "imageAlt": "侣行《没有网络，人们靠贩卖U盘看电影：侣行揭秘真实古巴》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/DJI_0197_crp_wiki.jpg/1280px-DJI_0197_crp_wiki.jpg",
+      "fallbackImageAttribution": "RenaatPeeters / Wikimedia Commons / CC BY-SA 4.0",
+      "plays": 123886,
+      "durationSec": 2221,
+      "detailsRichness": "limited"
+    },
+    {
+      "id": "jm-bv1je411c782",
+      "iso2": "JM",
+      "iso3": "JAM",
+      "countryKey": "JM",
+      "countryZh": "牙买加",
+      "blogger": "侣行",
+      "bloggerId": "on-the-road",
+      "bloggerSpaceUrl": "https://space.bilibili.com/40430723",
+      "spotZh": "加勒比海",
+      "spotEn": "Caribbean Sea",
+      "videoTitle": "侣行夫妇自驾帆船，挑战穿越危险的加勒比海",
+      "bvid": "BV1jE411C782",
+      "videoUrl": "https://www.bilibili.com/video/BV1jE411C782/",
+      "caption": "侣行夫妇自驾帆船，挑战穿越危险的加勒比海。区域航线，可放在加勒比相关国家条目作延伸阅读。",
+      "confidence": "low",
+      "details": [
+        "侣行夫妇自己驾驶帆船，挑战穿越危险的加勒比海。",
+        "视频标签包含加勒比海。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/0cfb597fdb9b8191ba6f18589ade1a64eef91077.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/0cfb597fdb9b8191ba6f18589ade1a64eef91077.jpg@640w_360h_1c.webp",
+      "imageAlt": "侣行《侣行夫妇自驾帆船，挑战穿越危险的加勒比海》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/41/Dunns_River_Falls_climb.JPG/1280px-Dunns_River_Falls_climb.JPG",
+      "fallbackImageAttribution": "Breakyunit at English Wikipedia / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 134868,
+      "durationSec": 2221,
+      "detailsRichness": "limited"
     },
     {
       "id": "au-bv1ax4y1v7zg",
@@ -1590,7 +2736,19 @@
       "bvid": "BV1Ax4y1v7zg",
       "videoUrl": "https://www.bilibili.com/video/BV1Ax4y1v7zg/",
       "caption": "蓝战非调侃澳大利亚“果然是个大农村”，辽阔的土地和慢节奏反而成了魅力。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期澳大利亚 vlog 的标题是「澳大利亚果然是个大农村！」。",
+        "视频为蓝战非的澳大利亚旅行 vlog。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/ae790c81e91f1161d4fcdefae960a4bb57d7c3ac.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/ae790c81e91f1161d4fcdefae960a4bb57d7c3ac.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《澳大利亚果然是个大农村！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/1280px-Sydney_opera_house_side_view.jpg",
+      "fallbackImageAttribution": "Mfield, Matthew Field, http://www.photography.mattfield.com / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 3118113,
+      "durationSec": 503,
+      "detailsRichness": "limited"
     },
     {
       "id": "au-bv1v32rb4e2a",
@@ -1607,7 +2765,19 @@
       "bvid": "BV1V32RB4E2a",
       "videoUrl": "https://www.bilibili.com/video/BV1V32RB4E2a/",
       "caption": "影视飓风“去了一趟澳洲-昆士兰”，记录阳光海岸与热带风景。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "影视飓风来到澳大利亚昆士兰州，那里既有都市的现代感，也有各种神奇的生物。",
+        "简介说真正到现场后，各种景观带来的震撼很不一样。"
+      ],
+      "imageUrl": "https://i2.hdslb.com/bfs/archive/fdd371d3b752310841d543a8de479bd6425ba9ba.jpg",
+      "imageThumbUrl": "https://i2.hdslb.com/bfs/archive/fdd371d3b752310841d543a8de479bd6425ba9ba.jpg@640w_360h_1c.webp",
+      "imageAlt": "影视飓风《去了一趟澳洲-昆士兰》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/38/Sydney_opera_house_side_view.jpg/1280px-Sydney_opera_house_side_view.jpg",
+      "fallbackImageAttribution": "Mfield, Matthew Field, http://www.photography.mattfield.com / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 3770501,
+      "durationSec": 1301,
+      "detailsRichness": "rich"
     },
     {
       "id": "nz-bv1j6onbse9v",
@@ -1624,7 +2794,19 @@
       "bvid": "BV1j6oNBSE9V",
       "videoUrl": "https://www.bilibili.com/video/BV1j6oNBSE9V/",
       "caption": "蓝战非说“新西兰夯爆了”，雪山、湖泊与牧场构成的纯净南半球。",
-      "confidence": "medium"
+      "confidence": "medium",
+      "details": [
+        "蓝战非这期新西兰 vlog 的标题是「新西兰夯爆了！」。",
+        "视频为蓝战非的新西兰旅行 vlog，标签包含新西兰、旅游。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/69773d3c28c0d213ff02c481fab4cb08253baca7.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/69773d3c28c0d213ff02c481fab4cb08253baca7.jpg@640w_360h_1c.webp",
+      "imageAlt": "蓝战非OvO《新西兰夯爆了！》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Milford_Sound_%28New_Zealand%29.JPG/1280px-Milford_Sound_%28New_Zealand%29.JPG",
+      "fallbackImageAttribution": "Maros M r a z (Maros) / Wikimedia Commons / CC BY-SA 3.0",
+      "plays": 2200025,
+      "durationSec": 1168,
+      "detailsRichness": "limited"
     },
     {
       "id": "aq-bv1st411c7dh",
@@ -1641,7 +2823,19 @@
       "bvid": "BV1st411c7dH",
       "videoUrl": "https://www.bilibili.com/video/BV1st411c7dH/",
       "caption": "侣行夫妇驾驶帆船抵达南极，听到电台里传来中国话时瞬间泪崩。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "侣行夫妇驾驶帆船抵达南极。",
+        "在南极听到电台里传来中国话时，他们瞬间泪崩。"
+      ],
+      "imageUrl": "https://i0.hdslb.com/bfs/archive/8d21544fe38739bddec227d756c53aa503547658.jpg",
+      "imageThumbUrl": "https://i0.hdslb.com/bfs/archive/8d21544fe38739bddec227d756c53aa503547658.jpg@640w_360h_1c.webp",
+      "imageAlt": "侣行《中国夫妇开帆船到南极，听到电台里的中国话时，瞬间泪崩》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Deception_island.jpg/1280px-Deception_island.jpg",
+      "fallbackImageAttribution": "European Union, Copernicus Sentinel-2 imagery / Wikimedia Commons / Attribution",
+      "plays": 138594,
+      "durationSec": 271,
+      "detailsRichness": "limited"
     },
     {
       "id": "ru-bv1by7c6hexv",
@@ -1658,7 +2852,19 @@
       "bvid": "BV1bY7C6HEXv",
       "videoUrl": "https://www.bilibili.com/video/BV1bY7C6HEXv/",
       "caption": "因为印度女孩的一句话，杜克去到遥远的西伯利亚寻找海鸥，目的地是贝加尔湖。",
-      "confidence": "high"
+      "confidence": "high",
+      "details": [
+        "杜克因为一位印度女孩的一句话，去到遥远的西伯利亚寻找海鸥，目的地是贝加尔湖。",
+        "视频标签包含西伯利亚、贝加尔湖、环球旅行。"
+      ],
+      "imageUrl": "https://i1.hdslb.com/bfs/archive/b96417586657de7a69ef5f3b3e1392bfb9e618db.jpg",
+      "imageThumbUrl": "https://i1.hdslb.com/bfs/archive/b96417586657de7a69ef5f3b3e1392bfb9e618db.jpg@640w_360h_1c.webp",
+      "imageAlt": "杜克环游世界《你有过因为别人的一句话而去奔赴山海吗？因为印度女孩的一句话，我去到了遥远的西伯利亚寻找海鸥。》视频封面",
+      "fallbackImageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0a/Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg/1280px-Baikal%2C_Cape_Burhan%2C_Olkhon_Island%2C_Lake_Baikal%2C_Russia.jpg",
+      "fallbackImageAttribution": "Vyacheslav Argenberg / Wikimedia Commons / CC BY 4.0",
+      "plays": 687026,
+      "durationSec": 1006,
+      "detailsRichness": "limited"
     }
   ]
 }

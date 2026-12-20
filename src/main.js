@@ -60,6 +60,7 @@ const byIso2 = new Map();
 const byIso3 = new Map();
 const destByKey = new Map();
 const nicheByKey = new Map();
+const heroesByIso2 = new Map();
 let searchItems = [];
 let cloudsMesh = null;
 
@@ -122,6 +123,12 @@ function bloggerCards(item) {
     (iso2 && (entry.iso2 === iso2 || entry.countryKey === iso2))
     || (iso3 && (entry.iso3 === iso3 || entry.countryKey === iso3))
   ));
+}
+
+function heroFor(item) {
+  if (!item) return null;
+  const iso2 = item.iso2 || item.properties?.iso2;
+  return (iso2 && heroesByIso2.get(iso2)) || null;
 }
 
 function displayName(item) {
@@ -456,19 +463,70 @@ function nicheHtml(active) {
   `;
 }
 
+function heroHtml(active) {
+  const hero = heroFor(active);
+  if (!hero?.imageUrl) return '';
+  return `
+    <figure class="hero-photo">
+      <div class="hero-frame">
+        <img src="${esc(hero.imageUrl)}" alt="${esc(hero.imageAlt || `${hero.placeZh}（${hero.placeEn}）`)}" loading="lazy" decoding="async" onerror="this.classList.add('is-missing')" />
+      </div>
+      <figcaption>
+        <span class="hero-place">${esc(hero.placeZh)} · ${esc(hero.placeEn)}</span>
+        <a class="hero-credit" href="${esc(hero.sourcePage)}" target="_blank" rel="noopener noreferrer">${esc(hero.attribution)}</a>
+      </figcaption>
+    </figure>
+  `;
+}
+
+function bloggerCoverHtml(entry) {
+  const src = entry.imageThumbUrl || entry.imageUrl;
+  if (!src) return '';
+  return `
+    <a class="blogger-cover" href="${esc(entry.videoUrl)}" target="_blank" rel="noopener noreferrer">
+      <img
+        class="blogger-cover-img"
+        src="${esc(src)}"
+        alt="${esc(entry.imageAlt || entry.videoTitle)}"
+        loading="lazy"
+        decoding="async"
+        referrerpolicy="no-referrer"
+        data-fallback="${esc(entry.fallbackImageUrl || '')}"
+        data-fallback-attr="${esc(entry.fallbackImageAttribution || '')}"
+        onerror="window.__onAtlasPhotoError && window.__onAtlasPhotoError(this)"
+      />
+    </a>
+    <p class="blogger-fallback-note" hidden></p>
+  `;
+}
+
+function detailsHtml(entry) {
+  if (!Array.isArray(entry.details) || !entry.details.length) return '';
+  const items = entry.details.map((detail) => `<li>${esc(detail)}</li>`).join('');
+  return `
+    <div class="field-notes">
+      <p class="field-notes-label">博主实拍细节</p>
+      <ul>${items}</ul>
+    </div>
+  `;
+}
+
 function bloggerHtml(active) {
   const cards = bloggerCards(active);
   if (!cards.length) return '';
   const html = cards.map((entry) => {
     const copy = splitCaption(entry.caption);
+    const cover = bloggerCoverHtml(entry);
     return `
-    <article class="blogger-card">
+    <article class="blogger-card${cover ? ' has-cover' : ''}">
+      ${cover}
       <div class="blogger-card-top">
         <button type="button" class="blogger-badge" data-action="blogger" data-blogger="${esc(entry.bloggerId)}">${esc(entry.blogger)}</button>
         <span class="dest-tag">${esc(entry.spotZh)}</span>
       </div>
       <h4>${esc(copy.title)}</h4>
       ${copy.rest ? `<p class="caption">${esc(copy.rest)}</p>` : ''}
+      ${detailsHtml(entry)}
       <p class="video-title">原视频：${esc(entry.videoTitle)}</p>
       <a class="watch-link" href="${esc(entry.videoUrl)}" target="_blank" rel="noopener">去 B 站观看</a>
     </article>
@@ -520,8 +578,8 @@ function guideHtml(active) {
   `).join('');
   const tips = guide.tips.map((tip) => `<li>${esc(tip)}</li>`).join('');
   return `
+    ${heroHtml(active)}
     <div class="panel-head">
-      <button type="button" class="close" data-action="close" aria-label="关闭指南">×</button>
       <p class="eyebrow">${esc(guide.continent)} · 建议停留 ${esc(guide.stay)}</p>
       <h2 id="panel-title">${esc(guide.name)}</h2>
       <p class="en">${esc(guide.nameEn)}</p>
@@ -551,8 +609,8 @@ function guideHtml(active) {
 
 function placeHtml(active) {
   return `
+    ${heroHtml(active)}
     <div class="panel-head">
-      <button type="button" class="close" data-action="close" aria-label="关闭">×</button>
       <p class="eyebrow">${esc(active.continent || '世界')}</p>
       <h2 id="panel-title">${esc(active.name)}</h2>
       <p class="en">${esc(active.nameEn || '')}</p>
@@ -568,15 +626,44 @@ function placeHtml(active) {
   `;
 }
 
+window.__onAtlasPhotoError = (img) => handlePhotoError(img);
+
+function handlePhotoError(img) {
+  if (!(img instanceof HTMLImageElement)) return;
+  if (img.dataset.fallbackUsed === '1') {
+    img.classList.add('is-missing');
+    img.removeAttribute('src');
+    const note = img.closest('.blogger-card')?.querySelector('.blogger-fallback-note');
+    if (note) note.hidden = true;
+    return;
+  }
+  img.dataset.fallbackUsed = '1';
+  const fallback = img.dataset.fallback;
+  if (fallback) {
+    img.src = fallback;
+    img.referrerPolicy = 'no-referrer';
+    const note = img.closest('.blogger-card')?.querySelector('.blogger-fallback-note');
+    const attr = img.dataset.fallbackAttr;
+    if (note && attr) {
+      note.hidden = false;
+      note.textContent = attr;
+    }
+    return;
+  }
+  img.classList.add('is-missing');
+  img.removeAttribute('src');
+}
+
 function renderPanel({ keepScroll = false } = {}) {
-  const previous = els.panel.querySelector('.panel-body');
+  const previous = els.panel.querySelector('.panel-scroll');
   const top = keepScroll ? previous?.scrollTop || 0 : 0;
-  els.panel.innerHTML = state.active.guide ? guideHtml(state.active) : placeHtml(state.active);
+  const closeLabel = state.active.guide ? '关闭指南' : '关闭';
+  els.panel.innerHTML = `<button type="button" class="close" data-action="close" aria-label="${closeLabel}">×</button><div class="panel-scroll">${state.active.guide ? guideHtml(state.active) : placeHtml(state.active)}</div>`;
   els.panel.classList.add('open');
   els.panel.inert = false;
   els.panel.setAttribute('aria-hidden', 'false');
-  const body = els.panel.querySelector('.panel-body');
-  if (body) body.scrollTop = top;
+  const scroller = els.panel.querySelector('.panel-scroll');
+  if (scroller) scroller.scrollTop = top;
 }
 
 function openGuide(guide, { cityId, attractionId, fly = 'country', nicheId = null } = {}) {
@@ -1038,7 +1125,7 @@ function bindUi() {
   });
 
   els.panel.addEventListener('click', (event) => {
-    const link = event.target.closest('a.watch-link');
+    const link = event.target.closest('a.watch-link, a.hero-credit, a.blogger-cover');
     if (link) return;
     const button = event.target.closest('[data-action]');
     if (!button) return;
@@ -1258,14 +1345,15 @@ async function main() {
   bindUi();
   syncRotate();
   try {
-    const [geoRes, guideRes, nicheRes, bloggerRes, microRes] = await Promise.all([
+    const [geoRes, guideRes, nicheRes, bloggerRes, microRes, heroRes] = await Promise.all([
       fetch(asset('data/countries.geojson')),
       fetch(asset('data/guides.json')),
       fetch(asset('data/niche-spots.json')),
       fetch(asset('data/bloggers.json')),
       fetch(asset('data/microstates.json')),
+      fetch(asset('data/heroes.json')),
     ]);
-    if (![geoRes, guideRes, nicheRes, bloggerRes, microRes].every((res) => res.ok)) {
+    if (![geoRes, guideRes, nicheRes, bloggerRes, microRes, heroRes].every((res) => res.ok)) {
       throw new Error('bad status');
     }
     const geo = await geoRes.json();
@@ -1273,11 +1361,13 @@ async function main() {
     const nicheData = await nicheRes.json();
     const bloggerData = await bloggerRes.json();
     const microData = await microRes.json();
+    const heroData = await heroRes.json();
     features = geo.features || [];
     guides = guideData.countries || [];
     bloggers = bloggerData.bloggers || [];
     bloggerEntries = bloggerData.entries || [];
     Object.entries(nicheData).forEach(([key, value]) => nicheByKey.set(key, value));
+    Object.entries(heroData).forEach(([key, value]) => heroesByIso2.set(key, value));
     guides.forEach((guide) => {
       byIso2.set(guide.iso2, guide);
       byIso3.set(guide.iso3, guide);
