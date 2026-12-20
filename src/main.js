@@ -168,22 +168,22 @@ function inCurrentView(item) {
 
 function capColor(feature) {
   const dest = destFromFeature(feature);
-  if (isActiveDest(dest)) return 'rgba(214, 150, 48, 0.58)';
-  if (featureId(feature) === state.hoverId) return 'rgba(255, 210, 130, 0.46)';
-  if (!inCurrentView(dest) && state.view !== 'guides') return 'rgba(255, 255, 255, 0.018)';
-  if (isVisited(dest)) return 'rgba(212, 160, 23, 0.42)';
-  if (state.view === 'bloggers' && hasBlogger(dest)) return 'rgba(196, 92, 122, 0.38)';
-  if (findGuide(dest)) return 'rgba(212, 160, 64, 0.2)';
-  return 'rgba(255, 255, 255, 0.025)';
+  if (isActiveDest(dest)) return 'rgba(214, 104, 67, 0.7)';
+  if (featureId(feature) === state.hoverId) return 'rgba(224, 164, 59, 0.52)';
+  if (!inCurrentView(dest) && state.view !== 'guides') return 'rgba(246, 236, 216, 0.1)';
+  if (isVisited(dest)) return 'rgba(224, 164, 59, 0.72)';
+  if (state.view === 'bloggers' && hasBlogger(dest)) return 'rgba(74, 137, 184, 0.42)';
+  if (findGuide(dest)) return 'rgba(79, 138, 101, 0.4)';
+  return 'rgba(168, 176, 122, 0.38)';
 }
 
 function strokeColor(feature) {
   const dest = destFromFeature(feature);
-  if (isActiveDest(dest) || featureId(feature) === state.hoverId) return 'rgba(255, 244, 220, 0.95)';
-  if (state.view === 'bloggers' && hasBlogger(dest)) return 'rgba(255, 176, 198, 0.95)';
-  if (isVisited(dest)) return 'rgba(255, 214, 120, 0.95)';
-  if (findGuide(dest)) return 'rgba(255, 214, 140, 0.9)';
-  return 'rgba(255, 255, 255, 0.38)';
+  if (isActiveDest(dest) || featureId(feature) === state.hoverId) return 'rgba(255, 246, 220, 0.96)';
+  if (state.view === 'bloggers' && hasBlogger(dest)) return 'rgba(186, 220, 236, 0.95)';
+  if (isVisited(dest)) return 'rgba(214, 104, 67, 0.95)';
+  if (findGuide(dest)) return 'rgba(79, 138, 101, 0.9)';
+  return 'rgba(91, 70, 54, 0.42)';
 }
 
 function capAltitude(feature) {
@@ -923,7 +923,7 @@ function addClouds() {
         map: texture,
         transparent: true,
         depthWrite: false,
-        opacity: 0.78,
+        opacity: 0.52,
       }),
     );
     cloudsMesh.renderOrder = 2;
@@ -936,6 +936,45 @@ function spinClouds() {
   requestAnimationFrame(spinClouds);
 }
 
+function paintAtlasOceans() {
+  const material = globe.globeMaterial();
+  const image = material.map?.image;
+  if (!image || material.userData.atlasPainted) return false;
+  const canvas = document.createElement('canvas');
+  canvas.width = image.width || image.videoWidth;
+  canvas.height = image.height || image.videoHeight;
+  if (!canvas.width || !canvas.height) return false;
+  const ctx = canvas.getContext('2d');
+  ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+  const frame = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  const px = frame.data;
+  for (let i = 0; i < px.length; i += 4) {
+    const r = px[i];
+    const g = px[i + 1];
+    const b = px[i + 2];
+    const ice = r > 190 && g > 190 && b > 190;
+    const ocean = !ice && b > r + 14 && b > g + 2 && r < 150;
+    if (ocean) {
+      px[i] = Math.min(255, r * 0.35 + 46);
+      px[i + 1] = Math.min(255, g * 0.55 + 118);
+      px[i + 2] = Math.min(255, b * 0.45 + 150);
+    } else if (!ice) {
+      px[i] = Math.min(255, r * 1.04 + 10);
+      px[i + 1] = Math.min(255, g * 1.03 + 8);
+      px[i + 2] = Math.min(255, b * 0.9 + 4);
+    }
+  }
+  ctx.putImageData(frame, 0, 0);
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.anisotropy = globe.renderer().capabilities.getMaxAnisotropy();
+  material.map = texture;
+  material.color = new THREE.Color('#ffffff');
+  material.needsUpdate = true;
+  material.userData.atlasPainted = true;
+  return true;
+}
+
 function tuneLights() {
   globe.lights().forEach((light) => {
     if (light.isAmbientLight) light.intensity = Math.PI * 1.25;
@@ -946,10 +985,16 @@ function tuneLights() {
   });
   const material = globe.globeMaterial();
   const maxAniso = globe.renderer().capabilities.getMaxAnisotropy();
-  if (material.bumpScale !== undefined) material.bumpScale = 5;
-  if (material.shininess !== undefined) material.shininess = 6;
+  if (material.bumpScale !== undefined) material.bumpScale = 3.2;
+  if (material.shininess !== undefined) material.shininess = 2;
   if (material.map) material.map.anisotropy = maxAniso;
   if (material.bumpMap) material.bumpMap.anisotropy = maxAniso;
+  if (!paintAtlasOceans()) {
+    const wait = () => {
+      if (!paintAtlasOceans()) requestAnimationFrame(wait);
+    };
+    requestAnimationFrame(wait);
+  }
 }
 
 function renderChips() {
@@ -1109,11 +1154,11 @@ function setupGlobe() {
     .bumpImageUrl(asset('textures/earth-topology.png'))
     .backgroundColor('rgba(0,0,0,0)')
     .showAtmosphere(true)
-    .atmosphereColor('#d7e8f2')
-    .atmosphereAltitude(0.22)
+    .atmosphereColor('#f6d7a4')
+    .atmosphereAltitude(0.24)
     .polygonsData(features)
     .polygonCapCurvatureResolution(4)
-    .polygonSideColor(() => 'rgba(120, 84, 32, 0.28)')
+    .polygonSideColor(() => 'rgba(91, 70, 54, 0.28)')
     .polygonsTransitionDuration(motion.matches ? 0 : 280)
     .polygonLabel((feature) => {
       const dest = destFromFeature(feature);
@@ -1145,7 +1190,7 @@ function setupGlobe() {
     .ringLat('lat')
     .ringLng('lng')
     .ringAltitude(0.003)
-    .ringColor(() => ['rgba(196, 132, 42, 0.65)', 'rgba(196, 132, 42, 0)'])
+    .ringColor(() => ['rgba(214, 104, 67, 0.7)', 'rgba(224, 164, 59, 0)'])
     .ringMaxRadius(2.4)
     .ringPropagationSpeed(1.5)
     .ringRepeatPeriod(1500)
