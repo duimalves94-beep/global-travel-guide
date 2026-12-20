@@ -1,0 +1,22 @@
+{
+  "countries": [
+    {
+      "iso2": "SG",
+      "iso3": "SGP",
+      "nameZh": "新加坡",
+      "nameEn": "Singapore",
+      "continent": "Asia",
+      "lat": 1.3521,
+      "lng": 103.8198
+    },
+    {
+      "iso2": "MC",
+      "iso3": "MCO",
+      "nameZh": "摩纳哥",
+      "nameEn": "Monaco",
+      "continent": "Europe",
+      "lat": 43.7384,
+      "lng": 7.4246
+    }
+  ]
+}

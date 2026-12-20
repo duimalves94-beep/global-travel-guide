@@ -5,8 +5,8 @@ const BASE = import.meta.env.BASE_URL;
 const asset = (path) => `${BASE}${path.replace(/^\//, '')}`;
 
 const HOME = { lat: 25, lng: 100, altitude: 1.9 };
-const QUICK = ['CN', 'JP', 'FR', 'IT', 'IS', 'EG', 'US', 'NZ'];
-const SHORT = { KP: '朝鲜', TF: '法属南极', CYN: '北塞浦路斯' };
+const QUICK = ['CN', 'JP', 'FR', 'IT', 'SG', 'NO', 'US', 'NZ'];
+const SHORT = { KP: '朝鲜', TF: '法属南极', CYN: '北塞浦路斯', SOL: '索马里兰' };
 const CONTINENT = {
   Asia: '亚洲',
   Europe: '欧洲',
@@ -36,6 +36,7 @@ const els = {
   loaderSub: $('loader-sub'),
   retry: $('retry'),
   live: $('live'),
+  filters: document.querySelector('.filters'),
 };
 
 const state = {
@@ -45,13 +46,20 @@ const state = {
   cursor: -1,
   results: [],
   composing: false,
+  view: 'guides',
+  bloggerId: null,
 };
 
 let globe;
 let features = [];
+let destinations = [];
 let guides = [];
+let bloggers = [];
+let bloggerEntries = [];
 const byIso2 = new Map();
 const byIso3 = new Map();
+const destByKey = new Map();
+const nicheByKey = new Map();
 let searchItems = [];
 let cloudsMesh = null;
 
@@ -73,52 +81,130 @@ function flyMs() {
   return motion.matches ? 0 : 1300;
 }
 
+function destKey(item) {
+  return item.iso2 || item.iso3;
+}
+
 function featureId(feature) {
   const p = feature.properties;
   return p.iso3 || p.iso2 || p.nameEn;
 }
 
-function findGuide(feature) {
-  const p = feature.properties;
-  return byIso2.get(p.iso2) || byIso3.get(p.iso3) || null;
+function findGuide(item) {
+  if (!item) return null;
+  const iso2 = item.iso2 || item.properties?.iso2;
+  const iso3 = item.iso3 || item.properties?.iso3;
+  return byIso2.get(iso2) || byIso3.get(iso3) || null;
 }
 
-function displayName(feature) {
-  const guide = findGuide(feature);
+function findDest(iso) {
+  if (!iso) return null;
+  const key = String(iso).toUpperCase();
+  return destByKey.get(key) || destinations.find((item) => item.iso2 === key || item.iso3 === key) || null;
+}
+
+function nicheRecord(item) {
+  if (!item) return null;
+  const iso2 = item.iso2 || item.properties?.iso2;
+  const iso3 = item.iso3 || item.properties?.iso3;
+  return nicheByKey.get(iso2) || nicheByKey.get(iso3) || null;
+}
+
+function nicheSpots(item) {
+  return nicheRecord(item)?.spots || [];
+}
+
+function bloggerCards(item) {
+  if (!item) return [];
+  const iso2 = item.iso2 || item.properties?.iso2;
+  const iso3 = item.iso3 || item.properties?.iso3;
+  return bloggerEntries.filter((entry) => (
+    (iso2 && (entry.iso2 === iso2 || entry.countryKey === iso2))
+    || (iso3 && (entry.iso3 === iso3 || entry.countryKey === iso3))
+  ));
+}
+
+function displayName(item) {
+  const guide = findGuide(item);
   if (guide) return guide.name;
-  const code = feature.properties.iso2 || feature.properties.iso3;
-  return SHORT[code] || feature.properties.nameZh || feature.properties.nameEn;
+  const iso2 = item.iso2 || item.properties?.iso2;
+  const iso3 = item.iso3 || item.properties?.iso3;
+  const nameZh = item.nameZh || item.properties?.nameZh;
+  const nameEn = item.nameEn || item.properties?.nameEn;
+  return SHORT[iso2] || SHORT[iso3] || nameZh || nameEn;
 }
 
-function continentOf(feature) {
-  return CONTINENT[feature.properties.continent] || feature.properties.continent || '';
+function continentOf(item) {
+  const guide = findGuide(item);
+  if (guide) return guide.continent;
+  const raw = item.continent || item.properties?.continent;
+  return CONTINENT[raw] || raw || '';
 }
 
-function isActiveFeature(feature) {
+function isVisited(item) {
+  return Boolean(findGuide(item)?.visited);
+}
+
+function hasBlogger(item, bloggerId = state.bloggerId) {
+  const cards = bloggerCards(item);
+  if (!bloggerId) return cards.length > 0;
+  return cards.some((entry) => entry.bloggerId === bloggerId);
+}
+
+function isActiveDest(item) {
   if (!state.active) return false;
-  const p = feature.properties;
-  return (state.active.iso2 && p.iso2 === state.active.iso2)
-    || (state.active.iso3 && p.iso3 === state.active.iso3);
+  const iso2 = item.iso2 || item.properties?.iso2;
+  const iso3 = item.iso3 || item.properties?.iso3;
+  return (state.active.iso2 && iso2 === state.active.iso2)
+    || (state.active.iso3 && iso3 === state.active.iso3);
+}
+
+function inCurrentView(item) {
+  if (state.view === 'visited') return isVisited(item);
+  if (state.view === 'guides') return Boolean(findGuide(item));
+  if (state.view === 'bloggers') return hasBlogger(item);
+  return true;
 }
 
 function capColor(feature) {
-  if (isActiveFeature(feature)) return 'rgba(214, 150, 48, 0.5)';
-  if (featureId(feature) === state.hoverId) return 'rgba(255, 210, 130, 0.42)';
-  if (findGuide(feature)) return 'rgba(212, 160, 64, 0.2)';
-  return 'rgba(255, 255, 255, 0.025)';
+  const dest = destFromFeature(feature);
+  if (isActiveDest(dest)) return 'rgba(214, 104, 67, 0.7)';
+  if (featureId(feature) === state.hoverId) return 'rgba(224, 164, 59, 0.52)';
+  if (!inCurrentView(dest) && state.view !== 'guides') return 'rgba(246, 236, 216, 0.1)';
+  if (isVisited(dest)) return 'rgba(224, 164, 59, 0.72)';
+  if (state.view === 'bloggers' && hasBlogger(dest)) return 'rgba(74, 137, 184, 0.42)';
+  if (findGuide(dest)) return 'rgba(79, 138, 101, 0.4)';
+  return 'rgba(168, 176, 122, 0.38)';
 }
 
 function strokeColor(feature) {
-  if (isActiveFeature(feature) || featureId(feature) === state.hoverId) return 'rgba(255, 244, 220, 0.95)';
-  if (findGuide(feature)) return 'rgba(255, 214, 140, 0.9)';
-  return 'rgba(255, 255, 255, 0.38)';
+  const dest = destFromFeature(feature);
+  if (isActiveDest(dest) || featureId(feature) === state.hoverId) return 'rgba(255, 246, 220, 0.96)';
+  if (state.view === 'bloggers' && hasBlogger(dest)) return 'rgba(186, 220, 236, 0.95)';
+  if (isVisited(dest)) return 'rgba(214, 104, 67, 0.95)';
+  if (findGuide(dest)) return 'rgba(79, 138, 101, 0.9)';
+  return 'rgba(91, 70, 54, 0.42)';
 }
 
 function capAltitude(feature) {
-  if (isActiveFeature(feature)) return 0.014;
+  const dest = destFromFeature(feature);
+  if (isActiveDest(dest)) return 0.016;
   if (featureId(feature) === state.hoverId) return 0.01;
-  if (findGuide(feature)) return 0.004;
+  if (isVisited(dest)) return 0.008;
+  if (findGuide(dest) || (state.view === 'bloggers' && hasBlogger(dest))) return 0.004;
   return 0.001;
+}
+
+function destFromFeature(feature) {
+  const p = feature.properties;
+  return destByKey.get(p.iso2) || destByKey.get(p.iso3) || {
+    iso2: p.iso2,
+    iso3: p.iso3,
+    nameZh: p.nameZh,
+    nameEn: p.nameEn,
+    continent: p.continent,
+    feature,
+  };
 }
 
 function paint() {
@@ -212,11 +298,36 @@ function featureCenter(feature) {
   return { lat: lat / count, lng: lng / count, altitude: 1.45 };
 }
 
+function destCamera(dest) {
+  const guide = findGuide(dest);
+  if (guide?.camera) return { ...guide.camera };
+  if (dest.lat != null && dest.lng != null) {
+    return { lat: dest.lat, lng: dest.lng, altitude: dest.micro ? 0.78 : 1.42 };
+  }
+  if (dest.feature) return featureCenter(dest.feature);
+  return HOME;
+}
+
 function markerData() {
+  const list = [];
+  destinations.filter((dest) => dest.micro && !isActiveDest(dest)).forEach((dest) => {
+    list.push({
+      kind: 'micro',
+      name: dest.nameZh,
+      label: dest.nameZh,
+      lat: dest.lat,
+      lng: dest.lng,
+      dest,
+      showLabel: true,
+      active: false,
+    });
+  });
+
   if (!state.active?.guide) {
-    return guides.map((guide) => {
+    guides.forEach((guide) => {
+      if (guide.iso2 === 'SG' || guide.iso2 === 'MC') return;
       const city = guide.cities[0];
-      return {
+      list.push({
         kind: 'city',
         name: city.name,
         label: `[ ${city.name} ]`,
@@ -226,11 +337,12 @@ function markerData() {
         city,
         showLabel: false,
         active: false,
-      };
+      });
     });
+    return list;
   }
+
   const guide = state.active.guide;
-  const list = [];
   guide.cities.forEach((city) => {
     const cityActive = city.id === state.active.cityId && !state.active.attractionId;
     list.push({
@@ -241,7 +353,7 @@ function markerData() {
       lng: city.lng,
       guide,
       city,
-      showLabel: true,
+      showLabel: cityActive,
       active: cityActive,
     });
     if (city.id !== state.active.cityId) return;
@@ -258,6 +370,21 @@ function markerData() {
         showLabel: false,
         active: attraction.id === state.active.attractionId,
       });
+    });
+  });
+
+  nicheSpots(state.active).forEach((spot) => {
+    if (!Number.isFinite(spot.lat) || !Number.isFinite(spot.lng)) return;
+    list.push({
+      kind: 'niche',
+      name: spot.name,
+      label: spot.name,
+      lat: spot.lat,
+      lng: spot.lng,
+      dest: state.active,
+      spot,
+      showLabel: false,
+      active: state.active.nicheId === spot.id,
     });
   });
   return list;
@@ -286,11 +413,91 @@ function syncRings() {
 
 function highlightChips() {
   document.querySelectorAll('.chip').forEach((button) => {
-    const on = state.active?.guide?.iso2 === button.dataset.iso;
+    const on = state.view === 'bloggers'
+      ? state.bloggerId === button.dataset.blogger
+      : (state.active?.iso2 === button.dataset.iso || state.active?.iso3 === button.dataset.iso);
     button.classList.toggle('is-on', on);
     button.setAttribute('aria-pressed', String(on));
     if (on) button.scrollIntoView({ inline: 'center', block: 'nearest', behavior: motion.matches ? 'auto' : 'smooth' });
   });
+}
+
+function splitCaption(caption) {
+  const text = String(caption || '').trim();
+  const idx = text.search(/[。！？]/);
+  if (idx >= 8 && idx <= 42 && idx < text.length - 1) {
+    return { title: text.slice(0, idx + 1), rest: text.slice(idx + 1).trim() };
+  }
+  return { title: text, rest: '' };
+}
+
+function nearbyGuides(active) {
+  const same = guides.filter((guide) => guide.continent === active.continent && guide.iso2 !== active.iso2);
+  return (same.length ? same : guides).slice(0, 4);
+}
+
+function nicheHtml(active) {
+  const spots = nicheSpots(active);
+  if (!spots.length) return '';
+  const cards = spots.map((spot) => `
+    <li>
+      <button type="button" class="niche-card ${active.nicheId === spot.id ? 'is-on' : ''}" data-action="niche" data-niche="${esc(spot.id)}">
+        <strong>${esc(spot.name)}</strong>
+        <em>${esc(spot.nameEn)}</em>
+        <span class="region">${esc(spot.region)}</span>
+        <span class="desc">${esc(spot.desc)}</span>
+      </button>
+    </li>
+  `).join('');
+  return `
+    <h3>小众景点</h3>
+    <p class="section-lead">离开最拥挤的那条线之后，这些地方更能看见当地自己的节奏。</p>
+    <ul class="niche-list">${cards}</ul>
+  `;
+}
+
+function bloggerHtml(active) {
+  const cards = bloggerCards(active);
+  if (!cards.length) return '';
+  const html = cards.map((entry) => {
+    const copy = splitCaption(entry.caption);
+    return `
+    <article class="blogger-card">
+      <div class="blogger-card-top">
+        <button type="button" class="blogger-badge" data-action="blogger" data-blogger="${esc(entry.bloggerId)}">${esc(entry.blogger)}</button>
+        <span class="dest-tag">${esc(entry.spotZh)}</span>
+      </div>
+      <h4>${esc(copy.title)}</h4>
+      ${copy.rest ? `<p class="caption">${esc(copy.rest)}</p>` : ''}
+      <p class="video-title">原视频：${esc(entry.videoTitle)}</p>
+      <a class="watch-link" href="${esc(entry.videoUrl)}" target="_blank" rel="noopener">去 B 站观看</a>
+    </article>
+  `;
+  }).join('');
+  return `
+    <h3>B站博主足迹</h3>
+    <p class="section-lead">镜头下的这里。点博主名字，可以在地球上只看他拍过的地方。</p>
+    <div class="blogger-list">${html}</div>
+  `;
+}
+
+function nearbyHtml(active) {
+  const picks = nearbyGuides(active);
+  if (!picks.length) return '';
+  const links = picks.map((guide) => `
+    <button type="button" data-action="open" data-iso="${esc(guide.iso2)}">${esc(guide.name)}</button>
+  `).join('');
+  return `
+    <h3>附近已有攻略</h3>
+    <div class="soon-links">${links}</div>
+  `;
+}
+
+function badgesHtml(guide, dest) {
+  const bits = [];
+  if (guide?.visited || dest?.visited) bits.push('<span class="visited-badge">已去过</span>');
+  if (guide) bits.push('<span class="guide-badge">完整攻略</span>');
+  return bits.length ? `<div class="badge-row">${bits.join('')}</div>` : '';
 }
 
 function guideHtml(active) {
@@ -318,6 +525,7 @@ function guideHtml(active) {
       <p class="eyebrow">${esc(guide.continent)} · 建议停留 ${esc(guide.stay)}</p>
       <h2 id="panel-title">${esc(guide.name)}</h2>
       <p class="en">${esc(guide.nameEn)}</p>
+      ${badgesHtml(guide, active)}
       <p class="tagline">${esc(guide.tagline)}</p>
     </div>
     <div class="panel-body">
@@ -334,31 +542,28 @@ function guideHtml(active) {
       <ol class="sights">${sights}</ol>
       <h3>旅行贴士</h3>
       <ul class="tips">${tips}</ul>
-      <p class="fine">开放时间、预约和票价会变，出发前再核对官方信息。</p>
+      ${nicheHtml(active)}
+      ${bloggerHtml(active)}
+      <p class="fine">开放时间、预约和票价会变，出发前再核对官方信息。博主视频来自已核对的公开链接。</p>
     </div>
   `;
 }
 
-function soonHtml(active) {
-  const same = guides.filter((guide) => guide.continent === active.continent);
-  const picks = (same.length ? same : guides).slice(0, 4);
-  const links = picks.map((guide) => `
-    <button type="button" data-action="open" data-iso="${esc(guide.iso2)}">${esc(guide.name)}</button>
-  `).join('');
-  const lead = same.length
-    ? `${esc(active.name)}的城市、景点和出行贴士还在整理。可以先看看同在${esc(active.continent)}、已经写好的目的地。`
-    : `${esc(active.name)}的指南还在整理。可以先从这些已经上线的目的地看起。`;
+function placeHtml(active) {
   return `
     <div class="panel-head">
       <button type="button" class="close" data-action="close" aria-label="关闭">×</button>
       <p class="eyebrow">${esc(active.continent || '世界')}</p>
       <h2 id="panel-title">${esc(active.name)}</h2>
       <p class="en">${esc(active.nameEn || '')}</p>
+      ${badgesHtml(null, active)}
+      <p class="tagline">先看小众去处，再决定要不要走近。</p>
     </div>
-    <div class="panel-body soon">
-      <p class="soon-mark">指南即将上线</p>
-      <p>${lead}</p>
-      <div class="soon-links">${links}</div>
+    <div class="panel-body">
+      ${nicheHtml(active)}
+      ${bloggerHtml(active)}
+      ${nearbyHtml(active)}
+      <p class="fine">这些推荐用来打开方向，开放时间和交通出发前再核对。</p>
     </div>
   `;
 }
@@ -366,7 +571,7 @@ function soonHtml(active) {
 function renderPanel({ keepScroll = false } = {}) {
   const previous = els.panel.querySelector('.panel-body');
   const top = keepScroll ? previous?.scrollTop || 0 : 0;
-  els.panel.innerHTML = state.active.guide ? guideHtml(state.active) : soonHtml(state.active);
+  els.panel.innerHTML = state.active.guide ? guideHtml(state.active) : placeHtml(state.active);
   els.panel.classList.add('open');
   els.panel.inert = false;
   els.panel.setAttribute('aria-hidden', 'false');
@@ -374,20 +579,25 @@ function renderPanel({ keepScroll = false } = {}) {
   if (body) body.scrollTop = top;
 }
 
-function openGuide(guide, { cityId, attractionId, fly = 'country' } = {}) {
+function openGuide(guide, { cityId, attractionId, fly = 'country', nicheId = null } = {}) {
   const city = guide.cities.find((item) => item.id === cityId) || guide.cities[0];
   const attraction = city.attractions.find((item) => item.id === attractionId) || null;
   const previous = state.active;
   const keep = previous?.guide?.iso2 === guide.iso2 && previous?.cityId === city.id;
+  const dest = findDest(guide.iso2) || findDest(guide.iso3);
   state.active = {
     iso2: guide.iso2,
     iso3: guide.iso3,
     guide,
     cityId: city.id,
     attractionId: attraction?.id || null,
+    nicheId,
     name: guide.name,
     nameEn: guide.nameEn,
     continent: guide.continent,
+    visited: Boolean(guide.visited),
+    lat: dest?.lat,
+    lng: dest?.lng,
   };
   stopRotate();
   document.body.classList.add('has-panel');
@@ -401,18 +611,31 @@ function openGuide(guide, { cityId, attractionId, fly = 'country' } = {}) {
   announce(`已打开${guide.name}的旅行指南`);
   if (fly === 'sight' && attraction) flyTo({ lat: attraction.lat, lng: attraction.lng, altitude: 0.46 });
   else if (fly === 'city') flyTo({ lat: city.lat, lng: city.lng, altitude: 0.72 });
-  else flyTo({ ...guide.camera });
+  else if (fly === 'niche' && nicheId) {
+    const spot = nicheSpots(guide).find((item) => item.id === nicheId);
+    if (spot) flyTo({ lat: spot.lat, lng: spot.lng, altitude: 0.7 });
+    else flyTo({ ...guide.camera });
+  } else flyTo({ ...guide.camera });
 }
 
-function openSoon(feature, coords) {
+function openPlace(dest, coords) {
+  const guide = findGuide(dest);
+  if (guide) {
+    openGuide(guide, { fly: 'country' });
+    return;
+  }
   state.active = {
-    iso2: feature.properties.iso2,
-    iso3: feature.properties.iso3,
+    iso2: dest.iso2,
+    iso3: dest.iso3,
     guide: null,
-    name: displayName(feature),
-    nameEn: feature.properties.nameEn,
-    continent: continentOf(feature),
-    click: coords,
+    name: displayName(dest),
+    nameEn: dest.nameEn,
+    continent: continentOf(dest),
+    visited: false,
+    click: coords || (dest.lat != null ? { lat: dest.lat, lng: dest.lng } : null),
+    lat: dest.lat,
+    lng: dest.lng,
+    nicheId: null,
   };
   stopRotate();
   document.body.classList.add('has-panel');
@@ -423,10 +646,10 @@ function openSoon(feature, coords) {
   paint();
   highlightChips();
   syncHash();
-  announce(`已打开${state.active.name}，指南即将上线`);
+  announce(`已打开${state.active.name}`);
   const target = coords
-    ? { lat: coords.lat, lng: coords.lng, altitude: 1.42 }
-    : featureCenter(feature);
+    ? { lat: coords.lat, lng: coords.lng, altitude: dest.micro ? 0.82 : 1.42 }
+    : destCamera(dest);
   if (target) flyTo(target);
 }
 
@@ -446,17 +669,58 @@ function closePanel({ flyHome = false } = {}) {
   if (flyHome) flyTo(HOME);
 }
 
+function setView(view, { bloggerId = null } = {}) {
+  state.view = view;
+  state.bloggerId = view === 'bloggers' ? bloggerId : null;
+  document.querySelectorAll('.filter-btn').forEach((button) => {
+    const on = button.dataset.view === view;
+    button.classList.toggle('is-on', on);
+    button.setAttribute('aria-selected', String(on));
+  });
+  renderChips();
+  paint();
+  highlightChips();
+  if (view === 'visited') announce('正在查看已去过的 21 国');
+  else if (view === 'guides') announce('正在查看全部攻略');
+  else announce(bloggerId ? `正在查看${bloggers.find((item) => item.id === bloggerId)?.name || '博主'}的路线` : '正在查看 B 站博主路线');
+}
+
+function focusBlogger(bloggerId) {
+  setView('bloggers', { bloggerId });
+  const keys = new Set(
+    bloggerEntries.filter((entry) => entry.bloggerId === bloggerId).map((entry) => entry.iso2 || entry.iso3),
+  );
+  const first = destinations.find((dest) => keys.has(dest.iso2) || keys.has(dest.iso3));
+  if (first) flyTo(destCamera(first));
+}
+
 function buildSearch() {
   const items = [];
-  guides.forEach((guide) => {
+  destinations.forEach((dest) => {
+    const guide = findGuide(dest);
     items.push({
       type: '国家',
-      title: guide.name,
-      titleEn: guide.nameEn,
-      subtitle: guide.continent,
-      hay: [guide.name, guide.nameEn, ...(guide.aliases || []), guide.tagline].join(' '),
+      title: displayName(dest),
+      titleEn: dest.nameEn,
+      subtitle: `${continentOf(dest)}${guide?.visited ? ' · 已去过' : ''}`,
+      hay: [displayName(dest), dest.nameZh, dest.nameEn, dest.iso2, dest.iso3, guide?.tagline, ...(guide?.aliases || [])].join(' '),
+      dest,
       guide,
     });
+    nicheSpots(dest).forEach((spot) => {
+      items.push({
+        type: '小众',
+        title: spot.name,
+        titleEn: spot.nameEn,
+        subtitle: `${displayName(dest)} · ${spot.region}`,
+        hay: [spot.name, spot.nameEn, spot.region, dest.nameZh, dest.nameEn].join(' '),
+        dest,
+        guide,
+        spot,
+      });
+    });
+  });
+  guides.forEach((guide) => {
     guide.cities.forEach((city) => {
       items.push({
         type: '城市',
@@ -465,6 +729,7 @@ function buildSearch() {
         subtitle: `${guide.name} · ${guide.continent}`,
         hay: [city.name, city.nameEn, ...(city.aliases || []), guide.name, guide.nameEn].join(' '),
         guide,
+        dest: findDest(guide.iso2),
         city,
       });
       city.attractions.forEach((attraction) => {
@@ -475,10 +740,21 @@ function buildSearch() {
           subtitle: `${city.name} · ${guide.name}`,
           hay: [attraction.name, attraction.nameEn, ...(attraction.aliases || []), city.name, guide.name].join(' '),
           guide,
+          dest: findDest(guide.iso2),
           city,
           attraction,
         });
       });
+    });
+  });
+  bloggers.forEach((blogger) => {
+    items.push({
+      type: '博主',
+      title: blogger.name,
+      titleEn: blogger.id,
+      subtitle: 'B站旅行博主',
+      hay: [blogger.name, blogger.id].join(' '),
+      blogger,
     });
   });
   searchItems = items;
@@ -507,7 +783,7 @@ function updateSearch() {
   const query = els.search.value.trim();
   let results;
   if (!query) {
-    results = QUICK.map((iso) => searchItems.find((item) => item.type === '国家' && item.guide.iso2 === iso)).filter(Boolean);
+    results = QUICK.map((iso) => searchItems.find((item) => item.type === '国家' && (item.dest?.iso2 === iso || item.dest?.iso3 === iso))).filter(Boolean);
   } else if (!canSearch(query)) {
     results = [];
   } else {
@@ -532,14 +808,14 @@ function renderSearch(query) {
   els.results.hidden = false;
   els.search.setAttribute('aria-expanded', 'true');
   if (!query && !state.results.length) {
-    els.results.innerHTML = '<li class="result-hint">输入国家、城市或景点</li>';
+    els.results.innerHTML = '<li class="result-hint">输入国家、城市、小众景点或博主</li>';
     return;
   }
   if (query && !state.results.length) {
-    els.results.innerHTML = `<li class="result-empty">没有找到「${esc(query)}」。试试「京都」「冰岛」或「泰姬陵」。</li>`;
+    els.results.innerHTML = `<li class="result-empty">没有找到「${esc(query)}」。试试「新加坡」「挪威」或「Linksphotograph」。</li>`;
     return;
   }
-  const hint = query ? '' : '<li class="result-hint">已上线目的地，继续输入可搜城市和景点</li>';
+  const hint = query ? '' : '<li class="result-hint">可搜国家、城市、小众景点和博主</li>';
   els.results.innerHTML = hint + state.results.map((item, index) => `
     <li>
       <button type="button" class="result ${index === state.cursor ? 'is-active' : ''}" role="option" data-index="${index}" aria-selected="${index === state.cursor}">
@@ -560,10 +836,24 @@ function closeSearch() {
 
 function choose(item) {
   closeSearch();
+  els.search.value = '';
   els.search.blur();
+  if (item.blogger) {
+    focusBlogger(item.blogger.id);
+    return;
+  }
   if (item.attraction) openGuide(item.guide, { cityId: item.city.id, attractionId: item.attraction.id, fly: 'sight' });
   else if (item.city) openGuide(item.guide, { cityId: item.city.id, fly: 'city' });
-  else openGuide(item.guide, { fly: 'country' });
+  else if (item.spot) {
+    if (item.guide) openGuide(item.guide, { fly: 'niche', nicheId: item.spot.id });
+    else {
+      openPlace(item.dest, { lat: item.spot.lat, lng: item.spot.lng });
+      state.active.nicheId = item.spot.id;
+      renderPanel();
+      flyTo({ lat: item.spot.lat, lng: item.spot.lng, altitude: 0.85 });
+    }
+  } else if (item.guide) openGuide(item.guide, { fly: 'country' });
+  else if (item.dest) openPlace(item.dest);
 }
 
 function applyHash() {
@@ -573,8 +863,8 @@ function applyHash() {
   const key = iso.toUpperCase();
   const guide = byIso2.get(key) || byIso3.get(key);
   if (!guide) {
-    const feature = features.find((item) => item.properties.iso2 === key || item.properties.iso3 === key);
-    if (feature) openSoon(feature, null);
+    const dest = findDest(key);
+    if (dest) openPlace(dest, null);
     return;
   }
   const city = guide.cities.find((item) => item.id === cityId);
@@ -590,11 +880,22 @@ function markerElement(d) {
   const button = document.createElement('button');
   button.type = 'button';
   button.className = `marker ${d.kind}${d.showLabel ? ' show-label' : ''}${d.active ? ' is-active' : ''}`;
-  button.setAttribute('aria-label', `${d.name}，${d.guide.name}`);
+  const owner = d.guide?.name || d.dest?.nameZh || d.name;
+  button.setAttribute('aria-label', `${d.name}，${owner}`);
   button.innerHTML = `<span class="dot"></span><span class="name">${esc(d.label)}</span>`;
   button.addEventListener('click', (event) => {
     event.stopPropagation();
-    if (d.attraction) openGuide(d.guide, { cityId: d.city.id, attractionId: d.attraction.id, fly: 'sight' });
+    if (d.kind === 'micro') openPlace(d.dest, { lat: d.lat, lng: d.lng });
+    else if (d.kind === 'niche') {
+      if (d.dest?.guide || findGuide(d.dest)) {
+        const guide = d.dest.guide || findGuide(d.dest);
+        openGuide(guide, { fly: 'niche', nicheId: d.spot.id });
+      } else {
+        openPlace(d.dest, { lat: d.lat, lng: d.lng });
+        state.active.nicheId = d.spot.id;
+        renderPanel();
+      }
+    } else if (d.attraction) openGuide(d.guide, { cityId: d.city.id, attractionId: d.attraction.id, fly: 'sight' });
     else openGuide(d.guide, { cityId: d.city.id, fly: 'city' });
   });
   return button;
@@ -622,7 +923,7 @@ function addClouds() {
         map: texture,
         transparent: true,
         depthWrite: false,
-        opacity: 0.78,
+        opacity: 0.52,
       }),
     );
     cloudsMesh.renderOrder = 2;
@@ -635,6 +936,45 @@ function spinClouds() {
   requestAnimationFrame(spinClouds);
 }
 
+function paintAtlasOceans() {
+  const material = globe.globeMaterial();
+  const image = material.map?.image;
+  if (!image || material.userData.atlasPainted) return false;
+  const canvas = document.createElement('canvas');
+  canvas.width = image.width || image.videoWidth;
+  canvas.height = image.height || image.videoHeight;
+  if (!canvas.width || !canvas.height) return false;
+  const ctx = canvas.getContext('2d');
+  ctx.drawImage(image, 0, 0, canvas.width, canvas.height);
+  const frame = ctx.getImageData(0, 0, canvas.width, canvas.height);
+  const px = frame.data;
+  for (let i = 0; i < px.length; i += 4) {
+    const r = px[i];
+    const g = px[i + 1];
+    const b = px[i + 2];
+    const ice = r > 190 && g > 190 && b > 190;
+    const ocean = !ice && b > r + 14 && b > g + 2 && r < 150;
+    if (ocean) {
+      px[i] = Math.min(255, r * 0.35 + 46);
+      px[i + 1] = Math.min(255, g * 0.55 + 118);
+      px[i + 2] = Math.min(255, b * 0.45 + 150);
+    } else if (!ice) {
+      px[i] = Math.min(255, r * 1.04 + 10);
+      px[i + 1] = Math.min(255, g * 1.03 + 8);
+      px[i + 2] = Math.min(255, b * 0.9 + 4);
+    }
+  }
+  ctx.putImageData(frame, 0, 0);
+  const texture = new THREE.CanvasTexture(canvas);
+  texture.colorSpace = THREE.SRGBColorSpace;
+  texture.anisotropy = globe.renderer().capabilities.getMaxAnisotropy();
+  material.map = texture;
+  material.color = new THREE.Color('#ffffff');
+  material.needsUpdate = true;
+  material.userData.atlasPainted = true;
+  return true;
+}
+
 function tuneLights() {
   globe.lights().forEach((light) => {
     if (light.isAmbientLight) light.intensity = Math.PI * 1.25;
@@ -645,31 +985,64 @@ function tuneLights() {
   });
   const material = globe.globeMaterial();
   const maxAniso = globe.renderer().capabilities.getMaxAnisotropy();
-  if (material.bumpScale !== undefined) material.bumpScale = 5;
-  if (material.shininess !== undefined) material.shininess = 6;
+  if (material.bumpScale !== undefined) material.bumpScale = 3.2;
+  if (material.shininess !== undefined) material.shininess = 2;
   if (material.map) material.map.anisotropy = maxAniso;
   if (material.bumpMap) material.bumpMap.anisotropy = maxAniso;
+  if (!paintAtlasOceans()) {
+    const wait = () => {
+      if (!paintAtlasOceans()) requestAnimationFrame(wait);
+    };
+    requestAnimationFrame(wait);
+  }
 }
 
 function renderChips() {
+  if (state.view === 'visited') {
+    const visited = guides.filter((guide) => guide.visited);
+    els.dockLabel.textContent = `已去过 ${visited.length} 国`;
+    els.chips.innerHTML = visited.map((guide) => `
+      <button type="button" class="chip is-visited" data-iso="${esc(guide.iso2)}" aria-pressed="false">${esc(guide.name)}</button>
+    `).join('');
+    return;
+  }
+  if (state.view === 'bloggers') {
+    els.dockLabel.textContent = state.bloggerId ? '博主路线' : 'B站博主';
+    els.chips.innerHTML = bloggers.map((blogger) => `
+      <button type="button" class="chip" data-blogger="${esc(blogger.id)}" aria-pressed="false">${esc(blogger.name)}</button>
+    `).join('');
+    return;
+  }
   els.dockLabel.textContent = `${guides.length} 国已上线`;
   els.chips.innerHTML = guides.map((guide) => `
-    <button type="button" class="chip" data-iso="${esc(guide.iso2)}" aria-pressed="false">${esc(guide.name)}</button>
+    <button type="button" class="chip ${guide.visited ? 'is-visited' : ''}" data-iso="${esc(guide.iso2)}" aria-pressed="false">${esc(guide.name)}</button>
   `).join('');
 }
 
 function bindUi() {
+  els.filters.addEventListener('click', (event) => {
+    const button = event.target.closest('[data-view]');
+    if (!button) return;
+    setView(button.dataset.view);
+  });
+
   els.chips.addEventListener('click', (event) => {
     const button = event.target.closest('.chip');
     if (!button) return;
+    if (button.dataset.blogger) {
+      focusBlogger(button.dataset.blogger);
+      return;
+    }
     const guide = byIso2.get(button.dataset.iso);
     if (guide) openGuide(guide, { fly: 'country' });
   });
 
   els.panel.addEventListener('click', (event) => {
+    const link = event.target.closest('a.watch-link');
+    if (link) return;
     const button = event.target.closest('[data-action]');
     if (!button) return;
-    const { action, city, sight, iso } = button.dataset;
+    const { action, city, sight, iso, niche, blogger } = button.dataset;
     if (action === 'close') closePanel();
     if (action === 'city') openGuide(state.active.guide, { cityId: city, fly: 'city' });
     if (action === 'sight') openGuide(state.active.guide, { cityId: city, attractionId: sight, fly: 'sight' });
@@ -677,6 +1050,17 @@ function bindUi() {
       const guide = byIso2.get(iso);
       if (guide) openGuide(guide, { fly: 'country' });
     }
+    if (action === 'niche') {
+      const spot = nicheSpots(state.active).find((item) => item.id === niche);
+      if (!spot) return;
+      state.active.nicheId = spot.id;
+      renderPanel({ keepScroll: true });
+      syncMarkers();
+      if (Number.isFinite(spot.lat) && Number.isFinite(spot.lng)) {
+        flyTo({ lat: spot.lat, lng: spot.lng, altitude: 0.78 });
+      }
+    }
+    if (action === 'blogger') focusBlogger(blogger);
   });
 
   els.rotate.addEventListener('click', () => {
@@ -770,17 +1154,19 @@ function setupGlobe() {
     .bumpImageUrl(asset('textures/earth-topology.png'))
     .backgroundColor('rgba(0,0,0,0)')
     .showAtmosphere(true)
-    .atmosphereColor('#d7e8f2')
-    .atmosphereAltitude(0.22)
+    .atmosphereColor('#f6d7a4')
+    .atmosphereAltitude(0.24)
     .polygonsData(features)
     .polygonCapCurvatureResolution(4)
-    .polygonSideColor(() => 'rgba(120, 84, 32, 0.28)')
+    .polygonSideColor(() => 'rgba(91, 70, 54, 0.28)')
     .polygonsTransitionDuration(motion.matches ? 0 : 280)
     .polygonLabel((feature) => {
-      const guide = findGuide(feature);
-      const name = displayName(feature);
-      const sub = guide ? '查看旅行指南' : '指南即将上线';
-      return `<div class="tip"><strong>${esc(name)}</strong><span>${sub}</span></div>`;
+      const dest = destFromFeature(feature);
+      const name = displayName(dest);
+      const bits = [];
+      if (isVisited(dest)) bits.push('已去过');
+      bits.push(findGuide(dest) ? '查看旅行指南' : '小众景点与博主足迹');
+      return `<div class="tip"><strong>${esc(name)}</strong><span>${esc(bits.join(' · '))}</span></div>`;
     })
     .onPolygonHover((feature) => {
       const next = feature ? featureId(feature) : null;
@@ -789,9 +1175,7 @@ function setupGlobe() {
       paint();
     })
     .onPolygonClick((feature, _event, coords) => {
-      const guide = findGuide(feature);
-      if (guide) openGuide(guide, { fly: 'country' });
-      else openSoon(feature, coords);
+      openPlace(destFromFeature(feature), coords);
     })
     .htmlLat('lat')
     .htmlLng('lng')
@@ -806,7 +1190,7 @@ function setupGlobe() {
     .ringLat('lat')
     .ringLng('lng')
     .ringAltitude(0.003)
-    .ringColor(() => ['rgba(196, 132, 42, 0.65)', 'rgba(196, 132, 42, 0)'])
+    .ringColor(() => ['rgba(214, 104, 67, 0.7)', 'rgba(224, 164, 59, 0)'])
     .ringMaxRadius(2.4)
     .ringPropagationSpeed(1.5)
     .ringRepeatPeriod(1500)
@@ -835,23 +1219,70 @@ function setupGlobe() {
   setTimeout(revealLoader, 8000);
 }
 
+function indexDestinations(geoFeatures, microstates) {
+  destinations = [];
+  destByKey.clear();
+  geoFeatures.forEach((feature) => {
+    const p = feature.properties;
+    const dest = {
+      iso2: p.iso2 || '',
+      iso3: p.iso3,
+      nameZh: SHORT[p.iso2] || SHORT[p.iso3] || p.nameZh,
+      nameEn: p.nameEn,
+      continent: p.continent,
+      feature,
+      micro: false,
+    };
+    destinations.push(dest);
+    if (dest.iso2) destByKey.set(dest.iso2, dest);
+    if (dest.iso3) destByKey.set(dest.iso3, dest);
+  });
+  microstates.forEach((item) => {
+    const dest = {
+      iso2: item.iso2,
+      iso3: item.iso3,
+      nameZh: item.nameZh,
+      nameEn: item.nameEn,
+      continent: item.continent,
+      lat: item.lat,
+      lng: item.lng,
+      micro: true,
+    };
+    destinations.push(dest);
+    destByKey.set(dest.iso2, dest);
+    destByKey.set(dest.iso3, dest);
+  });
+}
+
 async function main() {
   bindUi();
   syncRotate();
   try {
-    const [geoRes, guideRes] = await Promise.all([
+    const [geoRes, guideRes, nicheRes, bloggerRes, microRes] = await Promise.all([
       fetch(asset('data/countries.geojson')),
       fetch(asset('data/guides.json')),
+      fetch(asset('data/niche-spots.json')),
+      fetch(asset('data/bloggers.json')),
+      fetch(asset('data/microstates.json')),
     ]);
-    if (!geoRes.ok || !guideRes.ok) throw new Error('bad status');
+    if (![geoRes, guideRes, nicheRes, bloggerRes, microRes].every((res) => res.ok)) {
+      throw new Error('bad status');
+    }
     const geo = await geoRes.json();
     const guideData = await guideRes.json();
+    const nicheData = await nicheRes.json();
+    const bloggerData = await bloggerRes.json();
+    const microData = await microRes.json();
     features = geo.features || [];
     guides = guideData.countries || [];
+    bloggers = bloggerData.bloggers || [];
+    bloggerEntries = bloggerData.entries || [];
+    Object.entries(nicheData).forEach(([key, value]) => nicheByKey.set(key, value));
     guides.forEach((guide) => {
       byIso2.set(guide.iso2, guide);
       byIso3.set(guide.iso3, guide);
     });
+    indexDestinations(features, microData.countries || []);
     buildSearch();
     renderChips();
     setupGlobe();

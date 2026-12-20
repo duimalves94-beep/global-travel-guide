@@ -6,19 +6,30 @@
     <title>全球旅行指南</title>
     <meta
       name="description"
-      content="在一颗可以旋转的地球上查看各国城市、景点、最佳时节和旅行贴士。"
+      content="在一颗可以旋转的地球上查看已去过的足迹、各国小众景点，以及 B 站旅行博主镜头下的目的地。"
     />
-    <meta name="theme-color" content="#8eacbe" />
+    <meta name="theme-color" content="#7eb7d8" />
     <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
     <link rel="stylesheet" href="./src/style.css" />
   </head>
   <body>
     <div id="sky" aria-hidden="true">
-      <span class="cloud c1"></span>
-      <span class="cloud c2"></span>
-      <span class="cloud c3"></span>
-      <span class="cloud c4"></span>
-      <span class="cloud c5"></span>
+      <div class="sun"></div>
+      <svg class="cloud-art c1" viewBox="0 0 320 140">
+        <path d="M48 92c-18 0-32-12-32-28 0-15 12-27 28-28 6-18 24-30 44-30 16 0 30 8 38 20 6-4 14-6 22-6 20 0 36 14 38 33 16 2 28 15 28 31 0 18-15 32-34 32H48z" />
+      </svg>
+      <svg class="cloud-art c2" viewBox="0 0 280 120">
+        <path d="M42 82c-16 0-28-11-28-25 0-13 10-24 24-25 5-16 21-27 39-27 14 0 27 7 34 18 5-3 12-5 19-5 18 0 32 13 34 30 14 2 25 13 25 28 0 16-13 28-30 28H42z" />
+      </svg>
+      <svg class="cloud-art c3" viewBox="0 0 360 150">
+        <path d="M54 104c-20 0-36-14-36-32 0-17 14-31 32-32 7-20 27-34 50-34 18 0 34 9 43 23 7-4 15-7 24-7 22 0 40 16 43 37 18 2 32 17 32 35 0 20-17 36-38 36H54z" />
+      </svg>
+      <svg class="cloud-art c4" viewBox="0 0 240 110">
+        <path d="M36 74c-14 0-24-9-24-21 0-11 9-20 21-21 4-13 18-22 33-22 12 0 23 6 29 15 5-3 10-4 16-4 15 0 27 11 29 25 12 2 21 11 21 23 0 13-11 24-25 24H36z" />
+      </svg>
+      <svg class="cloud-art c5" viewBox="0 0 260 120">
+        <path d="M40 80c-15 0-26-10-26-23 0-12 10-22 23-23 5-14 19-24 36-24 13 0 25 6 32 16 5-3 11-5 18-5 16 0 30 12 32 27 13 2 23 12 23 25 0 14-12 26-27 26H40z" />
+      </svg>
       <svg class="grain" aria-hidden="true">
         <filter id="grain">
           <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="4" stitchTiles="stitch" />
@@ -27,17 +38,25 @@
       </svg>
     </div>
 
-    <div id="globe" role="img" aria-label="可旋转的三维地球。拖拽旋转，滚轮缩放，点击国家打开旅行指南。"></div>
+    <div id="globe" role="img" aria-label="可旋转的三维地球。拖拽旋转，滚轮缩放，点击国家打开目的地。"></div>
     <div id="vignette" aria-hidden="true"></div>
 
     <header class="topbar">
-      <div class="brand glass">
-        <p class="eyebrow">Global Travel Guide</p>
-        <h1>全球旅行指南</h1>
+      <div class="brand paper">
+        <svg class="brand-mark" viewBox="0 0 48 48" aria-hidden="true">
+          <circle cx="24" cy="24" r="16" fill="none" stroke="#5b4636" stroke-width="1.4" />
+          <path d="M24 8v6M24 34v6M8 24h6M34 24h6" stroke="#5b4636" stroke-width="1.4" stroke-linecap="round" />
+          <path d="M24 14l3.2 8.2L24 34l-3.2-11.8z" fill="#d66843" />
+          <circle cx="24" cy="24" r="2.2" fill="#e0a43b" />
+        </svg>
+        <div>
+          <p class="eyebrow">手绘旅行图鉴</p>
+          <h1>全球旅行指南</h1>
+        </div>
       </div>
 
-      <form class="search glass" role="search" id="search-form">
-        <label class="sr-only" for="q">搜索国家、城市或景点</label>
+      <form class="search paper" role="search" id="search-form">
+        <label class="sr-only" for="q">搜索国家、城市、小众景点或博主</label>
         <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="11" cy="11" r="6.25" fill="none" stroke="currentColor" stroke-width="1.7" />
           <path d="M16 16.5 20 20.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
@@ -45,7 +64,7 @@
         <input
           id="q"
           type="search"
-          placeholder="搜索国家、城市或景点"
+          placeholder="搜索国家、景点或博主"
           autocomplete="off"
           role="combobox"
           aria-expanded="false"
@@ -56,31 +75,37 @@
       </form>
 
       <div class="actions">
-        <button type="button" id="rotate" class="glass-btn is-on" aria-pressed="true">自转</button>
-        <button type="button" id="reset" class="glass-btn" title="回到全球视角">全球</button>
+        <button type="button" id="rotate" class="paper-btn is-on" aria-pressed="true">自转</button>
+        <button type="button" id="reset" class="paper-btn" title="回到全球视角">全球</button>
       </div>
     </header>
 
-    <nav class="dock glass" aria-label="已上线目的地">
+    <div class="filters paper" role="tablist" aria-label="地球视图">
+      <button type="button" class="filter-btn" data-view="visited" role="tab" aria-selected="false">我去过的 21 国</button>
+      <button type="button" class="filter-btn is-on" data-view="guides" role="tab" aria-selected="true">全部攻略</button>
+      <button type="button" class="filter-btn" data-view="bloggers" role="tab" aria-selected="false">B站博主路线</button>
+    </div>
+
+    <nav class="dock paper" aria-label="目的地与博主">
       <p class="dock-label" id="dock-label">已上线</p>
       <div class="chips" id="chips"></div>
     </nav>
 
     <footer class="hud">
-      <p>拖拽旋转 · 滚轮缩放 · 点击国家</p>
-      <p class="legend"><i></i>暖色国家已有指南</p>
+      <p>拖拽旋转 · 滚轮缩放 · 点击国家或图钉</p>
+      <p class="legend"><i class="visited"></i>已去过 <i class="guide"></i>已有攻略 <i class="pin"></i>新加坡 / 摩纳哥</p>
       <p class="credit">国界 Natural Earth · 地表影像 NASA</p>
     </footer>
 
-    <aside id="panel" class="panel glass" aria-hidden="true" inert aria-labelledby="panel-title"></aside>
+    <aside id="panel" class="panel paper" aria-hidden="true" inert aria-labelledby="panel-title"></aside>
     <p id="live" class="sr-only" aria-live="polite"></p>
 
     <div id="loader" role="status">
-      <div class="loader-card glass">
+      <div class="loader-card paper">
         <div class="mini-planet" aria-hidden="true"><span></span></div>
         <p id="loader-title">正在把云层拨开</p>
-        <p id="loader-sub" class="loader-sub">地球、国界与二十国指南</p>
-        <button type="button" id="retry" class="glass-btn" hidden>重新加载</button>
+        <p id="loader-sub" class="loader-sub">地球、足迹、小众景点与博主镜头</p>
+        <button type="button" id="retry" class="paper-btn" hidden>重新加载</button>
       </div>
     </div>
 
