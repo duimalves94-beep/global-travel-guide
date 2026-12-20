@@ -6,7 +6,7 @@
     <title>全球旅行指南</title>
     <meta
       name="description"
-      content="在一颗可以旋转的地球上查看各国城市、景点、最佳时节和旅行贴士。"
+      content="在一颗可以旋转的地球上查看已去过的足迹、各国小众景点，以及 B 站旅行博主镜头下的目的地。"
     />
     <meta name="theme-color" content="#8eacbe" />
     <link rel="icon" href="%BASE_URL%favicon.svg" type="image/svg+xml" />
@@ -27,17 +27,17 @@
       </svg>
     </div>
 
-    <div id="globe" role="img" aria-label="可旋转的三维地球。拖拽旋转，滚轮缩放，点击国家打开旅行指南。"></div>
+    <div id="globe" role="img" aria-label="可旋转的三维地球。拖拽旋转，滚轮缩放，点击国家打开目的地。"></div>
     <div id="vignette" aria-hidden="true"></div>
 
     <header class="topbar">
       <div class="brand glass">
-        <p class="eyebrow">Global Travel Guide</p>
+        <p class="eyebrow">Personal Travel Footprint</p>
         <h1>全球旅行指南</h1>
       </div>
 
       <form class="search glass" role="search" id="search-form">
-        <label class="sr-only" for="q">搜索国家、城市或景点</label>
+        <label class="sr-only" for="q">搜索国家、城市、小众景点或博主</label>
         <svg class="search-icon" viewBox="0 0 24 24" aria-hidden="true">
           <circle cx="11" cy="11" r="6.25" fill="none" stroke="currentColor" stroke-width="1.7" />
           <path d="M16 16.5 20 20.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" />
@@ -45,7 +45,7 @@
         <input
           id="q"
           type="search"
-          placeholder="搜索国家、城市或景点"
+          placeholder="搜索国家、景点或博主"
           autocomplete="off"
           role="combobox"
           aria-expanded="false"
@@ -61,14 +61,20 @@
       </div>
     </header>
 
-    <nav class="dock glass" aria-label="已上线目的地">
+    <div class="filters glass" role="tablist" aria-label="地球视图">
+      <button type="button" class="filter-btn" data-view="visited" role="tab" aria-selected="false">我去过的 21 国</button>
+      <button type="button" class="filter-btn is-on" data-view="guides" role="tab" aria-selected="true">全部攻略</button>
+      <button type="button" class="filter-btn" data-view="bloggers" role="tab" aria-selected="false">B站博主路线</button>
+    </div>
+
+    <nav class="dock glass" aria-label="目的地与博主">
       <p class="dock-label" id="dock-label">已上线</p>
       <div class="chips" id="chips"></div>
     </nav>
 
     <footer class="hud">
-      <p>拖拽旋转 · 滚轮缩放 · 点击国家</p>
-      <p class="legend"><i></i>暖色国家已有指南</p>
+      <p>拖拽旋转 · 滚轮缩放 · 点击国家或图钉</p>
+      <p class="legend"><i class="visited"></i>已去过 <i class="guide"></i>已有攻略 <i class="pin"></i>新加坡 / 摩纳哥</p>
       <p class="credit">国界 Natural Earth · 地表影像 NASA</p>
     </footer>
 
@@ -79,7 +85,7 @@
       <div class="loader-card glass">
         <div class="mini-planet" aria-hidden="true"><span></span></div>
         <p id="loader-title">正在把云层拨开</p>
-        <p id="loader-sub" class="loader-sub">地球、国界与二十国指南</p>
+        <p id="loader-sub" class="loader-sub">地球、足迹、小众景点与博主镜头</p>
         <button type="button" id="retry" class="glass-btn" hidden>重新加载</button>
       </div>
     </div>

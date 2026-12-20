@@ -1,0 +1,6088 @@
+{
+  "FJ": {
+    "iso2": "FJ",
+    "iso3": "FJI",
+    "name": "斐济",
+    "spots": [
+      {
+        "id": "bouma",
+        "name": "Bouma 国家遗产公园",
+        "nameEn": "Bouma National Heritage Park",
+        "region": "塔韦乌尼岛",
+        "lat": -16.83,
+        "lng": -179.87,
+        "desc": "塔韦乌尼岛东岸的雨林保护区，步道通向几层瀑布。这里比主岛的度假海滩安静得多，能听到的多半是水和鸟。"
+      },
+      {
+        "id": "levuka",
+        "name": "莱武卡历史港口",
+        "nameEn": "Levuka Historical Port Town",
+        "region": "奥瓦劳岛",
+        "lat": -17.68,
+        "lng": 178.83,
+        "desc": "斐济从前的殖民首都，木屋和教堂还贴着山坡。它不是海滩明信片，却能看见这个岛国更早的一层。"
+      },
+      {
+        "id": "sawa-i-lau",
+        "name": "萨瓦劳石灰岩洞",
+        "nameEn": "Sawa-i-Lau Caves",
+        "region": "亚萨瓦群岛",
+        "lat": -16.85,
+        "lng": 177.47,
+        "desc": "石灰岩岛上的海水洞穴，要趁潮水合适时游进去。洞顶漏下的光打在水面上，和外面的潟湖完全是两种颜色。"
+      }
+    ]
+  },
+  "TZ": {
+    "iso2": "TZ",
+    "iso3": "TZA",
+    "name": "坦桑尼亚",
+    "spots": [
+      {
+        "id": "mafia-island",
+        "name": "马菲亚岛",
+        "nameEn": "Mafia Island",
+        "region": "滨海区",
+        "lat": -7.85,
+        "lng": 39.78,
+        "desc": "比桑给巴尔更安静的印度洋岛屿，鲸鲨季节会有潜水客专程过来。岛上没有大型度假城，潮间带和红树林才是主角。"
+      },
+      {
+        "id": "usambara",
+        "name": "西乌桑巴拉山",
+        "nameEn": "West Usambara Mountains",
+        "region": "坦噶区",
+        "lat": -4.75,
+        "lng": 38.3,
+        "desc": "东非少有的凉爽山地，村里种着咖啡和蔬菜。从卢绍托往山谷走，能看到云雾在梯田上慢慢散开。"
+      },
+      {
+        "id": "kitulo",
+        "name": "基图洛国家公园",
+        "nameEn": "Kitulo National Park",
+        "region": "伊林加与姆贝亚",
+        "lat": -9.05,
+        "lng": 33.9,
+        "desc": "高原草甸在雨季开满兰花，当地人叫它上帝的花园。这里没有大型兽群，看的是花、雾和很少有人走的土路。"
+      }
+    ]
+  },
+  "EH": {
+    "iso2": "EH",
+    "iso3": "ESH",
+    "name": "西撒哈拉",
+    "spots": [
+      {
+        "id": "dakhla-lagoon",
+        "name": "达赫拉潟湖",
+        "nameEn": "Dakhla Lagoon",
+        "region": "达赫拉",
+        "lat": 23.72,
+        "lng": -15.93,
+        "desc": "大西洋伸进沙漠的狭长潟湖，风筝冲浪的人把它当作稳定的风场。岸上是沙丘，水里却是另一种蓝。"
+      },
+      {
+        "id": "white-cape",
+        "name": "白角",
+        "nameEn": "Cap Blanc / Ras Nouadhibou 附近海岸",
+        "region": "南部海岸",
+        "lat": 21,
+        "lng": -17.05,
+        "desc": "靠近毛里塔尼亚边界的荒凉岬角，海豹和渔船比游客更常见。这里几乎没有设施，去之前要确认通行与安全状况。"
+      },
+      {
+        "id": "smara-oasis",
+        "name": "斯马拉周边绿洲",
+        "nameEn": "Smara oasis fringe",
+        "region": "斯马拉",
+        "lat": 26.74,
+        "lng": -11.67,
+        "desc": "内陆城镇周围仍有椰枣和井泉的痕迹。它提醒人：西撒哈拉不只是海岸线，内陆也有自己的定居点。"
+      }
+    ]
+  },
+  "CA": {
+    "iso2": "CA",
+    "iso3": "CAN",
+    "name": "加拿大",
+    "spots": [
+      {
+        "id": "gwaii-haanas",
+        "name": "瓜伊哈纳斯",
+        "nameEn": "Gwaii Haanas",
+        "region": "不列颠哥伦比亚省海达瓜依",
+        "lat": 52.4,
+        "lng": -131.5,
+        "desc": "海达人守护的群岛国家公园保护区，图腾柱立在被森林收回的村落里。进出多半靠船或水上飞机，天气说了算。"
+      },
+      {
+        "id": "torngat",
+        "name": "托恩盖特山脉",
+        "nameEn": "Torngat Mountains",
+        "region": "纽芬兰与拉布拉多 / 魁北克",
+        "lat": 59,
+        "lng": -64,
+        "desc": "拉布拉多北端的锯齿山脉，因纽特向导会带人走进峡湾和苔原。这里几乎没有道路，夏天也短得像借来的。"
+      },
+      {
+        "id": "dinosaur-pp",
+        "name": "恐龙省立公园",
+        "nameEn": "Dinosaur Provincial Park",
+        "region": "艾伯塔省",
+        "lat": 50.76,
+        "lng": -111.49,
+        "desc": "恶地地形里露出大量恐龙化石层。傍晚砂岩被照成红色，比任何博物馆的骨架都更接近它们被发现的现场。"
+      }
+    ]
+  },
+  "US": {
+    "iso2": "US",
+    "iso3": "USA",
+    "name": "美国",
+    "spots": [
+      {
+        "id": "white-pocket",
+        "name": "白口袋",
+        "nameEn": "White Pocket",
+        "region": "亚利桑那州朱红悬崖",
+        "lat": 36.95,
+        "lng": -111.9,
+        "desc": "朱红悬崖国家纪念地里的脑纹砂岩，颜色像被拧过的奶油。普通轿车到不了，需要高底盘车或当地向导。"
+      },
+      {
+        "id": "wave-coyote",
+        "name": "波浪谷",
+        "nameEn": "The Wave",
+        "region": "亚利桑那州 / 犹他州交界",
+        "lat": 36.995,
+        "lng": -112.006,
+        "desc": "层叠砂岩被风磨成波浪。每日名额极少，要抽签或提前申请，没有许可不能进入。"
+      },
+      {
+        "id": "dry-tortugas",
+        "name": "干龟国家公园",
+        "nameEn": "Dry Tortugas National Park",
+        "region": "佛罗里达州",
+        "lat": 24.63,
+        "lng": -82.87,
+        "desc": "基韦斯特以西的珊瑚岛，杰斐逊堡占了几乎整座岛。只能坐船或水上飞机，夜里的星空比白天的砖墙更让人记住。"
+      }
+    ]
+  },
+  "KZ": {
+    "iso2": "KZ",
+    "iso3": "KAZ",
+    "name": "哈萨克斯坦",
+    "spots": [
+      {
+        "id": "charyn",
+        "name": "恰伦峡谷",
+        "nameEn": "Charyn Canyon",
+        "region": "阿拉木图州",
+        "lat": 43.35,
+        "lng": 79.08,
+        "desc": "被称作小科罗拉多的红色峡谷，谷底有一条细河。从阿拉木图过去要几个小时，傍晚岩壁的颜色最深。"
+      },
+      {
+        "id": "altyn-emel",
+        "name": "阿尔滕埃梅尔",
+        "nameEn": "Altyn-Emel National Park",
+        "region": "阿拉木图州",
+        "lat": 44.2,
+        "lng": 78.7,
+        "desc": "会唱歌的沙丘和彩色丘陵在同一座国家公园里。风吹过沙脊时真的会发出低鸣，要赶上合适的风向。"
+      },
+      {
+        "id": "kaindy",
+        "name": "凯恩迪湖",
+        "nameEn": "Kaindy Lake",
+        "region": "阿拉木图州",
+        "lat": 42.98,
+        "lng": 78.47,
+        "desc": "地震后云杉仍立在湖水里，树干一半在水上、一半在水下。湖水冷而清，倒木像沉船的桅杆。"
+      }
+    ]
+  },
+  "UZ": {
+    "iso2": "UZ",
+    "iso3": "UZB",
+    "name": "乌兹别克斯坦",
+    "spots": [
+      {
+        "id": "savitsky",
+        "name": "萨维茨基博物馆",
+        "nameEn": "Savitsky Museum",
+        "region": "努库斯",
+        "lat": 42.46,
+        "lng": 59.61,
+        "desc": "卡拉卡尔帕克斯坦首府里收藏着大量苏联时期被禁的先锋派作品。它远离撒马尔罕的旅行团，却是中亚最意外的一座美术馆。"
+      },
+      {
+        "id": "moynaq",
+        "name": "穆伊纳克船坟",
+        "nameEn": "Moynaq ship graveyard",
+        "region": "卡拉卡尔帕克斯坦",
+        "lat": 43.77,
+        "lng": 59.03,
+        "desc": "咸海退走后，渔船搁浅在沙地上。锈蚀的船体对着从前的湖岸，是中亚最清楚的环境现场之一。"
+      },
+      {
+        "id": "nurata-yurt",
+        "name": "努拉套山村",
+        "nameEn": "Nuratau mountain villages",
+        "region": "纳沃伊州",
+        "lat": 40.55,
+        "lng": 66.7,
+        "desc": "撒马尔罕北边的山村可以住进家庭旅馆，走牧道、看岩画。它比丝绸之路名城更接近日常的乌兹别克乡村。"
+      }
+    ]
+  },
+  "PG": {
+    "iso2": "PG",
+    "iso3": "PNG",
+    "name": "巴布亚新几内亚",
+    "spots": [
+      {
+        "id": "kokoda",
+        "name": "科科达小径",
+        "nameEn": "Kokoda Track",
+        "region": "北部省 / 中央省",
+        "lat": -8.88,
+        "lng": 147.73,
+        "desc": "二战时期的山地小径，现在是艰难的多日徒步。泥、坡和村庄比任何纪念碑都更能说明这条路。"
+      },
+      {
+        "id": "tufi",
+        "name": "图菲峡湾",
+        "nameEn": "Tufi Fjords",
+        "region": "奥罗省",
+        "lat": -9.08,
+        "lng": 149.32,
+        "desc": "火山海岸被海水切成峡湾，村里仍用独木舟往来。这里几乎没有公路，安静是它最大的特点。"
+      },
+      {
+        "id": "sepik",
+        "name": "塞皮克河中游村落",
+        "nameEn": "Middle Sepik villages",
+        "region": "东塞皮克省",
+        "lat": -4.2,
+        "lng": 143.2,
+        "desc": "鳄鱼木雕和灵屋仍在河边生活里。坐船进村要尊重当地规矩，拍照前先问。"
+      }
+    ]
+  },
+  "ID": {
+    "iso2": "ID",
+    "iso3": "IDN",
+    "name": "印度尼西亚",
+    "spots": [
+      {
+        "id": "tana-toraja",
+        "name": "塔纳托拉雅",
+        "nameEn": "Tana Toraja",
+        "region": "南苏拉威西",
+        "lat": -3.1,
+        "lng": 119.85,
+        "desc": "船形屋顶的祖屋和悬崖墓穴构成独特的丧葬文化。葬礼季非常隆重，参观时要跟随向导，不要把仪式当成表演。"
+      },
+      {
+        "id": "wae-rebo",
+        "name": "瓦雷博村",
+        "nameEn": "Wae Rebo",
+        "region": "东努沙登加拉 弗洛勒斯岛",
+        "lat": -8.77,
+        "lng": 120.28,
+        "desc": "火山口附近的高山村落，锥形茅屋围成一圈。上山要走几个小时，村里接待有规矩，过夜比当天来回更合适。"
+      },
+      {
+        "id": "kelimutu",
+        "name": "克利穆图火山湖",
+        "nameEn": "Kelimutu",
+        "region": "弗洛勒斯岛",
+        "lat": -8.77,
+        "lng": 121.82,
+        "desc": "三座火山口湖会随矿物变化呈现不同颜色。日出前上山，雾散开时颜色最清楚。"
+      }
+    ]
+  },
+  "AR": {
+    "iso2": "AR",
+    "iso3": "ARG",
+    "name": "阿根廷",
+    "spots": [
+      {
+        "id": "quebrada-humahuaca",
+        "name": "乌马瓦卡峡谷",
+        "nameEn": "Quebrada de Humahuaca",
+        "region": "胡胡伊省",
+        "lat": -23.2,
+        "lng": -65.35,
+        "desc": "安第斯东麓的彩色峡谷，村落仍过着高原节奏。从普尔马马卡的七色山往北走，海拔和光线都在变。"
+      },
+      {
+        "id": "ibera",
+        "name": "伊比利亚湿地",
+        "nameEn": "Esteros del Iberá",
+        "region": "科连特斯省",
+        "lat": -28.1,
+        "lng": -57.1,
+        "desc": "南美最大的淡水湿地之一，可以坐小船看凯门鳄、水豚和鸟。它不像伊瓜苏那样轰鸣，却更适合慢慢看。"
+      },
+      {
+        "id": "cueva-manos",
+        "name": "手洞",
+        "nameEn": "Cueva de las Manos",
+        "region": "圣克鲁斯省",
+        "lat": -47.15,
+        "lng": -70.66,
+        "desc": "巴塔哥尼亚峡谷岩壁上的史前手印，有的超过九千年。去那里的路很长，岩画本身却安静得像刚印上去。"
+      }
+    ]
+  },
+  "CL": {
+    "iso2": "CL",
+    "iso3": "CHL",
+    "name": "智利",
+    "spots": [
+      {
+        "id": "marble-caves",
+        "name": "大理石洞穴",
+        "nameEn": "Marble Caves",
+        "region": "将军湖 艾森大区",
+        "lat": -46.66,
+        "lng": -72.62,
+        "desc": "湖水把大理石岸磨出蓝色洞穴，只能坐小船进去。水位和风决定当天能不能靠近。"
+      },
+      {
+        "id": "chiloe-churches",
+        "name": "奇洛埃木结构教堂",
+        "nameEn": "Chiloé wooden churches",
+        "region": "湖大区 奇洛埃岛",
+        "lat": -42.48,
+        "lng": -73.76,
+        "desc": "岛上散落着木瓦教堂，有的仍在做礼拜。雨、海和木头的气味，是奇洛埃和智利本土很不一样的地方。"
+      },
+      {
+        "id": "elqui",
+        "name": "埃尔基山谷",
+        "nameEn": "Elqui Valley",
+        "region": "科金博大区",
+        "lat": -30.03,
+        "lng": -70.7,
+        "desc": "沙漠边缘的河谷，夜里空气极干，适合看星。白天则是葡萄园、皮斯科酒庄和被太阳晒白的山。"
+      }
+    ]
+  },
+  "CD": {
+    "iso2": "CD",
+    "iso3": "COD",
+    "name": "刚果民主共和国",
+    "spots": [
+      {
+        "id": "nyiragongo",
+        "name": "尼拉贡戈火山",
+        "nameEn": "Mount Nyiragongo",
+        "region": "北基伍省",
+        "lat": -1.52,
+        "lng": 29.25,
+        "desc": "火山口里有持续的熔岩湖，夜里会把云照成红色。攀登是否开放取决于当地安全与公园通知，必须跟官方向导。"
+      },
+      {
+        "id": "lola-ya-bonobo",
+        "name": "洛拉雅倭黑猩猩保护区",
+        "nameEn": "Lola ya Bonobo",
+        "region": "金沙萨近郊",
+        "lat": -4.45,
+        "lng": 15.28,
+        "desc": "救助孤儿倭黑猩猩的保护区，参观是为了理解保育，而不是投喂表演。开放时间以园区为准。"
+      },
+      {
+        "id": "kahuzi-biega",
+        "name": "卡胡兹-别加国家公园",
+        "nameEn": "Kahuzi-Biéga National Park",
+        "region": "南基伍省",
+        "lat": -2.3,
+        "lng": 28.75,
+        "desc": "东部低地大猩猩的栖息地之一。进入需要许可和向导，行程必须把安全评估放在第一位。"
+      }
+    ]
+  },
+  "SO": {
+    "iso2": "SO",
+    "iso3": "SOM",
+    "name": "索马里",
+    "spots": [
+      {
+        "id": "laas-geel",
+        "name": "拉斯吉尔岩画",
+        "nameEn": "Laas Geel",
+        "region": "哈尔格萨附近（索马里兰一侧）",
+        "lat": 9.78,
+        "lng": 44.43,
+        "desc": "花岗岩洞穴里保存着色彩鲜明的新石器岩画，牛和人物仍能辨认。参观通常从哈尔格萨出发，并需当地许可。"
+      },
+      {
+        "id": "mogadishu-lido",
+        "name": "摩加迪沙利多海滩",
+        "nameEn": "Lido Beach, Mogadishu",
+        "region": "摩加迪沙",
+        "lat": 2.03,
+        "lng": 45.32,
+        "desc": "城市北边的沙滩，近年重新成为本地人傍晚散步的地方。安全局势变化快，任何行程都要以最新官方建议为准。"
+      },
+      {
+        "id": "banaadir-old",
+        "name": "摩加迪沙老城石巷",
+        "nameEn": "Hamar Weyne old town",
+        "region": "摩加迪沙",
+        "lat": 2.03,
+        "lng": 45.34,
+        "desc": "哈马尔温一带仍有珊瑚石老屋和窄巷，能看见这座港口城市更早的贸易层。进入老城需有可靠的当地安排。"
+      }
+    ]
+  },
+  "KE": {
+    "iso2": "KE",
+    "iso3": "KEN",
+    "name": "肯尼亚",
+    "spots": [
+      {
+        "id": "loiyangalani",
+        "name": "洛伊安加拉尼",
+        "nameEn": "Loiyangalani",
+        "region": "图尔卡纳湖",
+        "lat": 2.76,
+        "lng": 36.72,
+        "desc": "碧玉般的沙漠湖岸小镇，风极大，夜里能看到对岸的火山轮廓。路况差，适合作为北部长线的一站。"
+      },
+      {
+        "id": "chyulu",
+        "name": "丘卢山",
+        "nameEn": "Chyulu Hills",
+        "region": "马库埃尼 / 卡贾多",
+        "lat": -2.6,
+        "lng": 37.85,
+        "desc": "年轻的火山丘陵，熔岩管和云雾草原连在一起。天气好时能远看乞力马扎罗，却比国家公园安静。"
+      },
+      {
+        "id": "lamu",
+        "name": "拉穆老城",
+        "nameEn": "Lamu Old Town",
+        "region": "拉穆县",
+        "lat": -2.27,
+        "lng": 40.9,
+        "desc": "斯瓦希里石头城，巷子窄到汽车进不去，驴是日常交通。潮汐、宣礼和木门雕花构成这座岛的节奏。"
+      }
+    ]
+  },
+  "SD": {
+    "iso2": "SD",
+    "iso3": "SDN",
+    "name": "苏丹",
+    "spots": [
+      {
+        "id": "meroe",
+        "name": "麦罗埃金字塔",
+        "nameEn": "Pyramids of Meroë",
+        "region": "尼罗省",
+        "lat": 16.94,
+        "lng": 33.75,
+        "desc": "努比亚库施王国留下的尖顶金字塔，比埃及的更瘦、更密。沙漠风把它们衬得很孤立，游客却常常很少。"
+      },
+      {
+        "id": "jebel-barkal",
+        "name": "巴卡尔山",
+        "nameEn": "Jebel Barkal",
+        "region": "北方省",
+        "lat": 18.53,
+        "lng": 31.83,
+        "desc": "平顶圣山脚下有神庙和金字塔遗迹。傍晚爬到山腰，尼罗河会在沙漠里拐一个清楚的弯。"
+      },
+      {
+        "id": "suakin",
+        "name": "萨瓦金岛城",
+        "nameEn": "Suakin",
+        "region": "红海省",
+        "lat": 19.11,
+        "lng": 37.33,
+        "desc": "红海边的珊瑚石港城，许多房子已经坍成骨架。它曾经是朝觐和贸易的门户，现在安静得几乎只剩风。"
+      }
+    ]
+  },
+  "TD": {
+    "iso2": "TD",
+    "iso3": "TCD",
+    "name": "乍得",
+    "spots": [
+      {
+        "id": "ennedi",
+        "name": "恩内迪高原",
+        "nameEn": "Ennedi Massif",
+        "region": "东北部",
+        "lat": 17,
+        "lng": 22,
+        "desc": "撒哈拉中的砂岩迷宫，拱门、峡谷和岩画藏在干谷里。进入需要向导和周密补给，不是普通自驾线。"
+      },
+      {
+        "id": "zakouma",
+        "name": "扎库马国家公园",
+        "nameEn": "Zakouma National Park",
+        "region": "萨拉马特区",
+        "lat": 10.85,
+        "lng": 19.65,
+        "desc": "中非少有的、保护工作见效的稀树草原公园，象群在旱季聚集到水边。开放季节和安全安排必须提前确认。"
+      },
+      {
+        "id": "lakes-ounianga",
+        "name": "乌尼昂加湖群",
+        "nameEn": "Lakes of Ounianga",
+        "region": "恩内迪西",
+        "lat": 19.05,
+        "lng": 20.5,
+        "desc": "沙漠里一串颜色不同的湖泊，有的咸、有的被芦苇围住。它们是世界遗产，也几乎是乍得最不像沙漠的画面。"
+      }
+    ]
+  },
+  "HT": {
+    "iso2": "HT",
+    "iso3": "HTI",
+    "name": "海地",
+    "spots": [
+      {
+        "id": "citadelle",
+        "name": "拉斐里耶尔城堡",
+        "nameEn": "Citadelle Laferrière",
+        "region": "北部省",
+        "lat": 19.57,
+        "lng": -72.24,
+        "desc": "独立后建在山顶的巨型要塞，炮口对着可能回来的殖民舰队。上山的路陡，城堡本身却像一座石头船。"
+      },
+      {
+        "id": "sans-souci",
+        "name": "无忧宫遗址",
+        "nameEn": "Sans-Souci Palace",
+        "region": "米洛",
+        "lat": 19.6,
+        "lng": -72.22,
+        "desc": "亨利·克里斯托夫国王的宫殿废墟，在城堡山脚。台阶和拱廊还在，屋顶已经交给天空。"
+      },
+      {
+        "id": "bassin-bleu",
+        "name": "蓝盆地",
+        "nameEn": "Bassin Bleu",
+        "region": "雅克梅勒附近",
+        "lat": 18.32,
+        "lng": -72.55,
+        "desc": "南部山里的三叠瀑布潭，水色从青绿到深蓝。路不好走，当地向导能避开湿滑的捷径。"
+      }
+    ]
+  },
+  "DO": {
+    "iso2": "DO",
+    "iso3": "DOM",
+    "name": "多米尼加",
+    "spots": [
+      {
+        "id": "los-haitises",
+        "name": "海地西斯国家公园",
+        "nameEn": "Los Haitises National Park",
+        "region": "萨马纳湾",
+        "lat": 19.05,
+        "lng": -69.6,
+        "desc": "喀斯特小岛从红树林里冒出来，洞里有泰诺岩画。坐船进湾，比任何全包酒店都更接近这座岛的原貌。"
+      },
+      {
+        "id": "jarabacoa",
+        "name": "哈拉瓦科阿山地",
+        "nameEn": "Jarabacoa",
+        "region": "拉贝加省",
+        "lat": 19.12,
+        "lng": -70.64,
+        "desc": "中央山脉里的凉爽小镇，瀑布和松林就在城外。它是多米尼加很少被海滩行程写进去的一面。"
+      },
+      {
+        "id": "bahia-aguilas",
+        "name": "鹰湾",
+        "nameEn": "Bahía de las Águilas",
+        "region": "佩德纳莱斯省",
+        "lat": 17.85,
+        "lng": -71.65,
+        "desc": "西南端几乎没有建筑的长滩，海水浅而清。进出通常要坐船或走土路，补给要自己带够。"
+      }
+    ]
+  },
+  "RU": {
+    "iso2": "RU",
+    "iso3": "RUS",
+    "name": "俄罗斯",
+    "spots": [
+      {
+        "id": "ruskeala",
+        "name": "鲁斯克阿拉大理石峡谷",
+        "nameEn": "Ruskeala Marble Canyon",
+        "region": "卡累利阿共和国",
+        "lat": 61.95,
+        "lng": 30.58,
+        "desc": "废弃大理石采石场灌成碧绿湖水，岩壁上还能看到切割痕迹。冬天湖面会结冰，夏天则适合绕湖走一圈。"
+      },
+      {
+        "id": "divnogorye",
+        "name": "迪夫诺戈里耶",
+        "nameEn": "Divnogorye",
+        "region": "沃罗涅日州",
+        "lat": 50.97,
+        "lng": 39.3,
+        "desc": "白垩柱和开凿在岩壁里的教堂立在顿河支流边。草原风很大，白柱在傍晚几乎发光。"
+      },
+      {
+        "id": "curonian-spit",
+        "name": "库尔斯沙嘴",
+        "nameEn": "Curonian Spit",
+        "region": "加里宁格勒州",
+        "lat": 55.15,
+        "lng": 20.85,
+        "desc": "波罗的海里的狭长沙洲，一边是潟湖、一边是海，沙丘会移动。它和立陶宛一侧共享同一条沙嘴。"
+      }
+    ]
+  },
+  "BS": {
+    "iso2": "BS",
+    "iso3": "BHS",
+    "name": "巴哈马",
+    "spots": [
+      {
+        "id": "exuma-pigs",
+        "name": "埃克苏马猪岛一带",
+        "nameEn": "Exuma cays sandbars",
+        "region": "埃克苏马",
+        "lat": 24.2,
+        "lng": -76.45,
+        "desc": "除了著名的游泳猪，埃克苏马真正好看的是沙洲、潮汐水道和几乎透明的浅海。坐船时选小团，比追着动物拍照更合适。"
+      },
+      {
+        "id": "andros-blue-holes",
+        "name": "安德罗斯蓝洞",
+        "nameEn": "Andros blue holes",
+        "region": "安德罗斯岛",
+        "lat": 24.7,
+        "lng": -77.8,
+        "desc": "加勒比最大的岛，内陆和近海有许多石灰岩蓝洞。这里人少、路少，适合愿意请向导的潜水或观鸟行程。"
+      },
+      {
+        "id": "harbour-island",
+        "name": "哈勃岛粉红沙滩",
+        "nameEn": "Harbour Island pink sand beach",
+        "region": "伊柳塞拉附近",
+        "lat": 25.5,
+        "lng": -76.63,
+        "desc": "沙子因有孔虫壳呈现淡粉色。小镇房子刷成糖果色，高尔夫球车是主要交通。"
+      }
+    ]
+  },
+  "FK": {
+    "iso2": "FK",
+    "iso3": "FLK",
+    "name": "福克兰群岛",
+    "spots": [
+      {
+        "id": "volunteer-point",
+        "name": "志愿者角",
+        "nameEn": "Volunteer Point",
+        "region": "东福克兰",
+        "lat": -51.48,
+        "lng": -57.84,
+        "desc": "国王企鹅在白沙滩上成群站立，背后是南大西洋。路是泥炭土路，通常要四驱车和向导。"
+      },
+      {
+        "id": "saunders-island",
+        "name": "桑德斯岛",
+        "nameEn": "Saunders Island",
+        "region": "西福克兰以北",
+        "lat": -51.37,
+        "lng": -60.1,
+        "desc": "私人岛屿上同时能看到信天翁、跳岩企鹅和海滩。访客很少，停留往往按航班和天气排。"
+      },
+      {
+        "id": "west-point",
+        "name": "西点岛",
+        "nameEn": "West Point Island",
+        "region": "西福克兰",
+        "lat": -51.35,
+        "lng": -60.68,
+        "desc": "悬崖上的黑眉信天翁巢区，步行就能靠近观鸟点。风极大，岛上的农场生活比任何纪念品店都真实。"
+      }
+    ]
+  },
+  "NO": {
+    "iso2": "NO",
+    "iso3": "NOR",
+    "name": "挪威",
+    "spots": [
+      {
+        "id": "reinebringen",
+        "name": "雷讷布林根",
+        "nameEn": "Reinebringen",
+        "region": "罗弗敦群岛",
+        "lat": 67.93,
+        "lng": 13.09,
+        "desc": "从雷讷村后山爬上去，能看见峡湾、渔村和尖峰叠在一起。石阶很陡，雨后湿滑，却是罗弗敦最完整的一张俯视图。"
+      },
+      {
+        "id": "senja",
+        "name": "塞尼亚岛",
+        "nameEn": "Senja",
+        "region": "特罗姆斯郡",
+        "lat": 69.3,
+        "lng": 17.5,
+        "desc": "比罗弗敦更少旅行团的岛，公路贴着峡湾和锯齿山。冬天有极光，夏天则是午夜太阳下的空路。"
+      },
+      {
+        "id": "trolltunga-alt",
+        "name": "分段山脊步道 奥达一带",
+        "nameEn": "Hardanger ridge trails near Odda",
+        "region": "哈当厄尔",
+        "lat": 60.07,
+        "lng": 6.55,
+        "desc": "除了热门的巨魔之舌，哈当厄尔还有更安静的山脊和果园村落。峡湾在脚下，瀑布从农庄旁边掉下去。"
+      }
+    ]
+  },
+  "GL": {
+    "iso2": "GL",
+    "iso3": "GRL",
+    "name": "格陵兰",
+    "spots": [
+      {
+        "id": "ilulissat",
+        "name": "伊卢利萨特冰峡湾",
+        "nameEn": "Ilulissat Icefjord",
+        "region": "迪斯科湾",
+        "lat": 69.22,
+        "lng": -51.1,
+        "desc": "冰山从峡湾里慢慢挤向大海，夜里也能听见冰裂。木栈道可以走到观景点，出海则要看浮冰密度。"
+      },
+      {
+        "id": "uummannaq",
+        "name": "乌玛那克",
+        "nameEn": "Uummannaq",
+        "region": "西北格陵兰",
+        "lat": 70.67,
+        "lng": -52.13,
+        "desc": "心形山峰守着的小岛镇，冬天海面结冰后可以坐雪橇往来。它比首府努克更接近猎人与渔民的格陵兰。"
+      },
+      {
+        "id": "kulusuk",
+        "name": "库卢苏克与东岸村落",
+        "nameEn": "Kulusuk and East Greenland villages",
+        "region": "东南格陵兰",
+        "lat": 65.57,
+        "lng": -37.18,
+        "desc": "东岸被冰山封锁的时间更长，村落更小。从冰岛飞过来的人，常在这里第一次看见真正的格陵兰海岸。"
+      }
+    ]
+  },
+  "TF": {
+    "iso2": "TF",
+    "iso3": "ATF",
+    "name": "法属南部和南极领地",
+    "spots": [
+      {
+        "id": "port-aux-francais",
+        "name": "法兰西港科研站一带",
+        "nameEn": "Port-aux-Français, Kerguelen",
+        "region": "凯尔盖朗群岛",
+        "lat": -49.35,
+        "lng": 70.22,
+        "desc": "南印度洋上的科研站，周围是风、玄武岩和企鹅群落。普通旅行几乎到不了，补给船是主要通道。"
+      },
+      {
+        "id": "amsterdam-island",
+        "name": "阿姆斯特丹岛",
+        "nameEn": "Amsterdam Island",
+        "region": "南印度洋",
+        "lat": -37.83,
+        "lng": 77.55,
+        "desc": "火山岛上有一座小型科研站，特有的阿姆斯特丹信天翁在此繁殖。登陆受严格管制。"
+      },
+      {
+        "id": "crozet",
+        "name": "克罗泽群岛",
+        "nameEn": "Crozet Islands",
+        "region": "南印度洋",
+        "lat": -46.43,
+        "lng": 51.86,
+        "desc": "国王企鹅和漂泊信天翁的重要繁殖地。这里没有旅游设施，只有科考与特许航行才可能靠近。"
+      }
+    ]
+  },
+  "TL": {
+    "iso2": "TL",
+    "iso3": "TLS",
+    "name": "东帝汶",
+    "spots": [
+      {
+        "id": "atauro",
+        "name": "阿陶罗岛",
+        "nameEn": "Atauro Island",
+        "region": "帝力以北",
+        "lat": -8.22,
+        "lng": 125.58,
+        "desc": "从帝力坐船就能到的干燥岛屿，珊瑚礁离岸很近。村里的节奏比首都慢，适合浮潜和住一晚。"
+      },
+      {
+        "id": "cristo-rei",
+        "name": "基督像海滩",
+        "nameEn": "Cristo Rei of Dili",
+        "region": "帝力",
+        "lat": -8.52,
+        "lng": 125.61,
+        "desc": "山岬上的巨型基督像俯看着帝力湾。爬台阶上去，能同时看到城市、港口和对面的阿陶罗。"
+      },
+      {
+        "id": "maubisse",
+        "name": "毛比塞高地",
+        "nameEn": "Maubisse",
+        "region": "艾纳罗县",
+        "lat": -8.84,
+        "lng": 125.6,
+        "desc": "中央高地的凉爽小镇，咖啡园和葡萄牙时期的 pousada 还在。云雾常把山谷填满。"
+      }
+    ]
+  },
+  "ZA": {
+    "iso2": "ZA",
+    "iso3": "ZAF",
+    "name": "南非",
+    "spots": [
+      {
+        "id": "cederberg",
+        "name": "塞德伯格",
+        "nameEn": "Cederberg",
+        "region": "西开普省",
+        "lat": -32.4,
+        "lng": 19.1,
+        "desc": "砂岩拱门、岩画和 rooibos 茶田在同一片山地。狼岩拱门要走一段石路，夜里星空非常干净。"
+      },
+      {
+        "id": "maboneng-or-nieuwoudtville",
+        "name": "尼乌沃特维尔花季",
+        "nameEn": "Nieuwoudtville wildflowers",
+        "region": "北开普省",
+        "lat": -31.37,
+        "lng": 19.11,
+        "desc": "每年冬春，高原上会开出大片野花，被称作野花之都。花期短，要跟着当年的降雨走。"
+      },
+      {
+        "id": "wild-coast",
+        "name": "狂野海岸徒步",
+        "nameEn": "Wild Coast",
+        "region": "东开普省",
+        "lat": -31.9,
+        "lng": 29.2,
+        "desc": "没有被度假村铺满的海岸线，村落、河口和悬崖交替出现。多日徒步要请当地向导，潮汐决定能不能过河。"
+      }
+    ]
+  },
+  "LS": {
+    "iso2": "LS",
+    "iso3": "LSO",
+    "name": "莱索托",
+    "spots": [
+      {
+        "id": "sani-pass",
+        "name": "萨尼山口",
+        "nameEn": "Sani Pass",
+        "region": "塔巴-采卡附近",
+        "lat": -29.58,
+        "lng": 29.29,
+        "desc": "从南非爬上高原的著名土路，尽头是非洲最高的酒吧之一。天气和路况变化快，通常需要四驱。"
+      },
+      {
+        "id": "maletsunyane",
+        "name": "马莱楚尼亚内瀑布",
+        "nameEn": "Maletsunyane Falls",
+        "region": "塞蒙孔",
+        "lat": -29.85,
+        "lng": 28.05,
+        "desc": "单级落差很大的瀑布，雨季水量惊人。塞蒙孔小镇是骑马进入高地的起点。"
+      },
+      {
+        "id": "katse",
+        "name": "卡齐大坝与高地公路",
+        "nameEn": "Katse Dam",
+        "region": "塔巴-采卡",
+        "lat": -29.33,
+        "lng": 28.5,
+        "desc": "高山水库嵌在玄武岩山谷里。盘山公路本身就是风景，冬天可能积雪。"
+      }
+    ]
+  },
+  "MX": {
+    "iso2": "MX",
+    "iso3": "MEX",
+    "name": "墨西哥",
+    "spots": [
+      {
+        "id": "hierve-el-agua",
+        "name": "沸水岩",
+        "nameEn": "Hierve el Agua",
+        "region": "瓦哈卡州",
+        "lat": 16.87,
+        "lng": -96.28,
+        "desc": "矿物泉水在山崖上结成白色钙华瀑布，池子可以下水。清晨去，旅行团还没到，山谷是安静的。"
+      },
+      {
+        "id": "real-de-catorce",
+        "name": "十四行省镇",
+        "nameEn": "Real de Catorce",
+        "region": "圣路易斯波托西州",
+        "lat": 23.69,
+        "lng": -100.89,
+        "desc": "沙漠里的旧银矿镇，石街和废弃矿场还在。进镇要穿过长隧道，夜里冷、安静。"
+      },
+      {
+        "id": "bacalar",
+        "name": "巴卡拉湖",
+        "nameEn": "Laguna de Bacalar",
+        "region": "金塔纳罗奥州",
+        "lat": 18.68,
+        "lng": -88.39,
+        "desc": "七色潟湖，水色从浅青到深蓝分层。它比坎昆安静，适合划桨和早起看雾。"
+      }
+    ]
+  },
+  "UY": {
+    "iso2": "UY",
+    "iso3": "URY",
+    "name": "乌拉圭",
+    "spots": [
+      {
+        "id": "cabo-pollo",
+        "name": "卡沃波洛尼奥",
+        "nameEn": "Cabo Polonio",
+        "region": "罗恰省",
+        "lat": -34.4,
+        "lng": -53.78,
+        "desc": "没有电网的沙丘村落，进出要坐越野卡车。夜里只有灯塔和海，海狮在岬角上叫。"
+      },
+      {
+        "id": "colonia-barrio",
+        "name": "科洛尼亚老城石街",
+        "nameEn": "Barrio Histórico, Colonia",
+        "region": "科洛尼亚省",
+        "lat": -34.47,
+        "lng": -57.85,
+        "desc": "葡萄牙和西班牙叠在一起的河港老城。从布宜诺斯艾利斯坐船过来，石街在傍晚最干净。"
+      },
+      {
+        "id": "quebracho",
+        "name": "克夫拉乔草原庄园",
+        "nameEn": "Estancia stays in the interior",
+        "region": "内陆草原",
+        "lat": -32.5,
+        "lng": -56,
+        "desc": "离开海岸之后，乌拉圭是大片牧场和庄园旅馆。骑马、烤肉和几乎没有车的土路，是另一面国家。"
+      }
+    ]
+  },
+  "BR": {
+    "iso2": "BR",
+    "iso3": "BRA",
+    "name": "巴西",
+    "spots": [
+      {
+        "id": "lencois",
+        "name": "伦索伊斯马拉赫塞斯",
+        "nameEn": "Lençóis Maranhenses",
+        "region": "马拉尼昂州",
+        "lat": -2.53,
+        "lng": -43.12,
+        "desc": "白色沙丘之间在雨季积成蓝色潟湖。要坐四驱车进去，水位每年不同，最满的月份通常在年中。"
+      },
+      {
+        "id": "jalapao",
+        "name": "哈拉帕昂",
+        "nameEn": "Jalapão",
+        "region": "托坎廷斯州",
+        "lat": -10.4,
+        "lng": -46.8,
+        "desc": "金色沙丘、清澈泉眼和 cerrado 草原。路途遥远，适合愿意把几天交给土路的人。"
+      },
+      {
+        "id": "chapada-diamantina",
+        "name": "迪亚曼蒂纳高地",
+        "nameEn": "Chapada Diamantina",
+        "region": "巴伊亚州",
+        "lat": -12.56,
+        "lng": -41.39,
+        "desc": "桌山、瀑布和洞穴组成的内陆国家公园。伦索伊斯小镇是基地，夜里能听见的多半是虫鸣。"
+      }
+    ]
+  },
+  "BO": {
+    "iso2": "BO",
+    "iso3": "BOL",
+    "name": "玻利维亚",
+    "spots": [
+      {
+        "id": "torotoro",
+        "name": "托罗托罗国家公园",
+        "nameEn": "Torotoro National Park",
+        "region": "波托西省",
+        "lat": -18.13,
+        "lng": -65.76,
+        "desc": "峡谷、洞穴和恐龙足迹在同一座公园里。它比乌尤尼盐沼少人，却更能看见安第斯东坡的地质。"
+      },
+      {
+        "id": "samaipata",
+        "name": "萨迈帕塔要塞",
+        "nameEn": "El Fuerte de Samaipata",
+        "region": "圣克鲁斯省",
+        "lat": -18.18,
+        "lng": -63.82,
+        "desc": "刻满沟槽的巨石祭坛，俯看着山谷。小镇本身适合住下，气候比高原舒服。"
+      },
+      {
+        "id": "madidi",
+        "name": "马迪迪国家公园边缘",
+        "nameEn": "Madidi National Park fringe",
+        "region": "拉巴斯省 鲁雷纳瓦克",
+        "lat": -14.45,
+        "lng": -67.53,
+        "desc": "从安第斯掉进亚马孙的过渡带，生物多样性极高。社区生态旅馆是常见的进入方式。"
+      }
+    ]
+  },
+  "PE": {
+    "iso2": "PE",
+    "iso3": "PER",
+    "name": "秘鲁",
+    "spots": [
+      {
+        "id": "kuelap",
+        "name": "库埃拉普",
+        "nameEn": "Kuélap",
+        "region": "亚马孙大区",
+        "lat": -6.42,
+        "lng": -77.92,
+        "desc": "云雾森林里的查查波亚石城，城墙比马丘比丘更早、也更少人。缆车可以省下一段山路。"
+      },
+      {
+        "id": "gocta",
+        "name": "戈克塔瀑布",
+        "nameEn": "Gocta Cataracts",
+        "region": "亚马孙大区",
+        "lat": -6.02,
+        "lng": -77.89,
+        "desc": "两级瀑布藏在峡谷里，徒步要穿过咖啡田和云雾林。雨季水量大，路上会湿。"
+      },
+      {
+        "id": "choquequirao",
+        "name": "乔克基拉奥",
+        "nameEn": "Choquequirao",
+        "region": "库斯科大区",
+        "lat": -13.39,
+        "lng": -72.87,
+        "desc": "被称为马丘比丘姐妹城的山脊遗址，进出几乎只能靠多日徒步。累，但废墟上常常只有很少的人。"
+      }
+    ]
+  },
+  "CO": {
+    "iso2": "CO",
+    "iso3": "COL",
+    "name": "哥伦比亚",
+    "spots": [
+      {
+        "id": "canon-chicamocha",
+        "name": "奇卡莫查峡谷",
+        "nameEn": "Chicamocha Canyon",
+        "region": "桑坦德省",
+        "lat": 6.8,
+        "lng": -73,
+        "desc": "哥伦比亚最深的峡谷之一，缆车从一边跨到另一边。公路贴着崖壁，视野非常开阔。"
+      },
+      {
+        "id": "tatacoa",
+        "name": "塔塔科阿沙漠",
+        "nameEn": "Tatacoa Desert",
+        "region": "乌伊拉省",
+        "lat": 3.23,
+        "lng": -75.17,
+        "desc": "其实是干燥热带森林，红色和灰色沟壑在傍晚最立体。夜里适合看星，白天则要防晒。"
+      },
+      {
+        "id": "mompox",
+        "name": "蒙波斯",
+        "nameEn": "Santa Cruz de Mompox",
+        "region": "玻利瓦尔省",
+        "lat": 9.24,
+        "lng": -74.43,
+        "desc": "马格达莱纳河边的殖民老城，时间过得很慢。它远离加勒比旅行团，金银细工仍是本地手艺。"
+      }
+    ]
+  },
+  "PA": {
+    "iso2": "PA",
+    "iso3": "PAN",
+    "name": "巴拿马",
+    "spots": [
+      {
+        "id": "san-blas",
+        "name": "圣布拉斯群岛",
+        "nameEn": "Guna Yala / San Blas",
+        "region": "古纳雅拉",
+        "lat": 9.55,
+        "lng": -78.95,
+        "desc": "古纳族自治的珊瑚岛链，海水浅、岛更小。进入要遵守社区规定，住宿多半是简单的岛上小屋。"
+      },
+      {
+        "id": "boquete",
+        "name": "博克特山谷",
+        "nameEn": "Boquete",
+        "region": "奇里基省",
+        "lat": 8.78,
+        "lng": -82.43,
+        "desc": "火山脚下的咖啡镇，云雾林步道就在城外。比海滩凉快，适合走一段失落的小路。"
+      },
+      {
+        "id": "darién-fringe",
+        "name": "波托韦洛要塞",
+        "nameEn": "Portobelo",
+        "region": "科隆省",
+        "lat": 9.55,
+        "lng": -79.65,
+        "desc": "加勒比岸的西班牙要塞遗址，曾是白银转运港。炮台对着海湾，雨林已经长进石头缝。"
+      }
+    ]
+  },
+  "CR": {
+    "iso2": "CR",
+    "iso3": "CRI",
+    "name": "哥斯达黎加",
+    "spots": [
+      {
+        "id": "rio-celeste",
+        "name": "天空蓝河",
+        "nameEn": "Río Celeste",
+        "region": "阿拉胡埃拉省 特诺里奥",
+        "lat": 10.7,
+        "lng": -84.99,
+        "desc": "火山矿物让河水呈现不透明的青蓝色。国家公园步道会走到瀑布，雨后路滑。"
+      },
+      {
+        "id": "tortuguero",
+        "name": "托尔图格罗",
+        "nameEn": "Tortuguero",
+        "region": "利蒙省",
+        "lat": 10.54,
+        "lng": -83.5,
+        "desc": "加勒比岸的运河村落，几乎没有公路。夜里看海龟产卵要跟许可向导，白天则是船行红树林。"
+      },
+      {
+        "id": "chirripo",
+        "name": "奇里波山",
+        "nameEn": "Cerro Chirripó",
+        "region": "圣何塞省",
+        "lat": 9.48,
+        "lng": -83.49,
+        "desc": "哥斯达黎加最高峰，要提前申请床位并徒步上山。山顶能同时望见太平洋和加勒比的方向。"
+      }
+    ]
+  },
+  "NI": {
+    "iso2": "NI",
+    "iso3": "NIC",
+    "name": "尼加拉瓜",
+    "spots": [
+      {
+        "id": "ometepe",
+        "name": "奥梅特佩岛",
+        "nameEn": "Ometepe Island",
+        "region": "尼加拉瓜湖",
+        "lat": 11.5,
+        "lng": -85.58,
+        "desc": "湖中的双火山岛，公路绕着咖啡园和黑色沙滩。康塞普西翁火山可以请向导登顶。"
+      },
+      {
+        "id": "corn-islands",
+        "name": "玉米群岛",
+        "nameEn": "Corn Islands",
+        "region": "加勒比岸",
+        "lat": 12.17,
+        "lng": -83.05,
+        "desc": "加勒比海上的两座小岛，英语和克里奥尔语比西班牙语更常听到。节奏慢，适合浮潜。"
+      },
+      {
+        "id": "somoto",
+        "name": "索莫托峡谷",
+        "nameEn": "Somoto Canyon",
+        "region": "马德里斯省",
+        "lat": 13.48,
+        "lng": -86.58,
+        "desc": "北部边境的峡谷，可以漂流或沿岩壁走。它远离格拉纳达的殖民街，是尼加拉瓜更野的一面。"
+      }
+    ]
+  },
+  "HN": {
+    "iso2": "HN",
+    "iso3": "HND",
+    "name": "洪都拉斯",
+    "spots": [
+      {
+        "id": "celaque",
+        "name": "塞拉凯国家公园",
+        "nameEn": "Celaque National Park",
+        "region": "伦皮拉省",
+        "lat": 14.55,
+        "lng": -88.68,
+        "desc": "云雾林覆盖的最高峰地区，步道湿、凉、安静。格拉西亚斯小镇是进出的基地。"
+      },
+      {
+        "id": "pico-bonito",
+        "name": "美丽峰",
+        "nameEn": "Pico Bonito",
+        "region": "阿特兰蒂达省",
+        "lat": 15.63,
+        "lng": -86.87,
+        "desc": "加勒比岸背后突然升起的山，瀑布和雨林离海滩并不远。观鸟的人比登山客更多。"
+      },
+      {
+        "id": "cayos-cochinos",
+        "name": "猪岛礁",
+        "nameEn": "Cayos Cochinos",
+        "region": "海湾群岛以南",
+        "lat": 15.97,
+        "lng": -86.48,
+        "desc": "比罗阿坦更小的海洋保护区，加利富纳社区仍在岛上生活。浮潜要遵守保护区规定。"
+      }
+    ]
+  },
+  "SV": {
+    "iso2": "SV",
+    "iso3": "SLV",
+    "name": "萨尔瓦多",
+    "spots": [
+      {
+        "id": "joya-ceren",
+        "name": "霍亚-德塞伦",
+        "nameEn": "Joya de Cerén",
+        "region": "拉利伯塔德省",
+        "lat": 13.83,
+        "lng": -89.36,
+        "desc": "火山灰保存下来的玛雅农耕村落，被称为美洲的庞贝。遗址不大，却能看见日常生活而不是神庙。"
+      },
+      {
+        "id": "suchitoto",
+        "name": "苏奇托托",
+        "nameEn": "Suchitoto",
+        "region": "库斯卡特兰省",
+        "lat": 13.94,
+        "lng": -89.03,
+        "desc": "湖边的殖民小镇，石街、靛蓝工坊和缓慢的下午。它离圣萨尔瓦多不远，气氛却完全不同。"
+      },
+      {
+        "id": "el-imposible",
+        "name": "不可能国家公园",
+        "nameEn": "El Imposible National Park",
+        "region": "阿瓦查潘省",
+        "lat": 13.83,
+        "lng": -89.97,
+        "desc": "西部山地的雨林公园，名字来自从前难走的骡道。现在有步道，但仍需要向导。"
+      }
+    ]
+  },
+  "GT": {
+    "iso2": "GT",
+    "iso3": "GTM",
+    "name": "危地马拉",
+    "spots": [
+      {
+        "id": "semuc-champey",
+        "name": "塞穆克钱佩",
+        "nameEn": "Semuc Champey",
+        "region": "上维拉帕斯省",
+        "lat": 15.53,
+        "lng": -89.96,
+        "desc": "石灰岩桥上叠着一串碧绿水潭，河水从桥下穿过。路途颠簸，到了之后值得住一晚。"
+      },
+      {
+        "id": "todos-santos",
+        "name": "全圣库丘马坦",
+        "nameEn": "Todos Santos Cuchumatán",
+        "region": "韦韦特南戈省",
+        "lat": 15.51,
+        "lng": -91.6,
+        "desc": "高地玛雅小镇，男子仍穿条纹长裤和绣花领。11 月的赛马节非常特别，平时则安静而冷。"
+      },
+      {
+        "id": "yaxha",
+        "name": "亚斯哈",
+        "nameEn": "Yaxhá",
+        "region": "佩滕省",
+        "lat": 17.07,
+        "lng": -89.4,
+        "desc": "湖边的玛雅城邦，金字塔可以爬，游客却比蒂卡尔少。傍晚从神庙上看湖，光线很好。"
+      }
+    ]
+  },
+  "BZ": {
+    "iso2": "BZ",
+    "iso3": "BLZ",
+    "name": "伯利兹",
+    "spots": [
+      {
+        "id": "caracol",
+        "name": "卡拉科尔",
+        "nameEn": "Caracol",
+        "region": "卡约区",
+        "lat": 16.76,
+        "lng": -89.12,
+        "desc": "藏在松林保护区里的玛雅大城，金字塔曾经高过今天的许多现代建筑。路远，到了却常常很安静。"
+      },
+      {
+        "id": "cockscomb",
+        "name": "鸡冠盆地美洲豹保护区",
+        "nameEn": "Cockscomb Basin Wildlife Sanctuary",
+        "region": "斯坦克里克区",
+        "lat": 16.78,
+        "lng": -88.46,
+        "desc": "为美洲豹设立的保护区，步道穿过雨林和瀑布。看见大型猫科要靠运气，森林本身已经值得走。"
+      },
+      {
+        "id": "tobacco-caye",
+        "name": "烟草岛",
+        "nameEn": "Tobacco Caye",
+        "region": "南方堡礁",
+        "lat": 16.9,
+        "lng": -88.06,
+        "desc": "堡礁上的小岛，走路几分钟就能绕完。浮潜出门就是珊瑚，夜里几乎没有车声。"
+      }
+    ]
+  },
+  "VE": {
+    "iso2": "VE",
+    "iso3": "VEN",
+    "name": "委内瑞拉",
+    "spots": [
+      {
+        "id": "choroni",
+        "name": "乔罗尼海岸",
+        "nameEn": "Choroní",
+        "region": "阿拉瓜州",
+        "lat": 10.5,
+        "lng": -67.61,
+        "desc": "翻过亨利皮蒂耶国家公园就能到的加勒比渔村，可可种植仍在山谷里。公路弯多，海边却很慢。"
+      },
+      {
+        "id": "canaima-kavak",
+        "name": "卡奈马与卡瓦克峡谷",
+        "nameEn": "Canaima and Kavac",
+        "region": "玻利瓦尔州",
+        "lat": 6.24,
+        "lng": -62.85,
+        "desc": "除了安赫尔瀑布，卡奈马还有桌山、潟湖和可以游泳的峡谷。进出几乎都靠小飞机或船。"
+      },
+      {
+        "id": "los-roques",
+        "name": "洛斯罗克斯群岛",
+        "nameEn": "Los Roques",
+        "region": "联邦属地",
+        "lat": 11.85,
+        "lng": -66.75,
+        "desc": "加勒比海上的珊瑚群岛国家公园，沙洲和红树林比酒店更重要。航班班次有限，要提前安排。"
+      }
+    ]
+  },
+  "GY": {
+    "iso2": "GY",
+    "iso3": "GUY",
+    "name": "圭亚那",
+    "spots": [
+      {
+        "id": "kaieteur",
+        "name": "凯厄图尔瀑布",
+        "nameEn": "Kaieteur Falls",
+        "region": "波塔罗-锡帕鲁尼",
+        "lat": 5.18,
+        "lng": -59.48,
+        "desc": "单级落差极大的瀑布，藏在几乎没有人烟的高原边缘。多数人坐小飞机进出，水雾能打到观景台。"
+      },
+      {
+        "id": "iwokrama",
+        "name": "伊沃克拉玛森林",
+        "nameEn": "Iwokrama Forest",
+        "region": "中部",
+        "lat": 4.67,
+        "lng": -58.68,
+        "desc": "受保护的雨林，树冠走道和夜间观兽是常见项目。美洲豹的踪迹比游客的脚印更多。"
+      },
+      {
+        "id": "orinduik",
+        "name": "奥林杜克瀑布",
+        "nameEn": "Orinduik Falls",
+        "region": "波塔罗-锡帕鲁尼",
+        "lat": 4.72,
+        "lng": -60.03,
+        "desc": "伊伦河上的阶梯瀑布，碧玉色的水从岩阶上滑下去。它靠近巴西边境，安静而开阔。"
+      }
+    ]
+  },
+  "SR": {
+    "iso2": "SR",
+    "iso3": "SUR",
+    "name": "苏里南",
+    "spots": [
+      {
+        "id": "galibi",
+        "name": "加利比自然保护区",
+        "nameEn": "Galibi Nature Reserve",
+        "region": "马罗韦讷区",
+        "lat": 5.75,
+        "lng": -54,
+        "desc": "河口的海龟产卵地，夜里跟向导看棱皮龟上岸。进出常要坐船，村落仍是原住民社区。"
+      },
+      {
+        "id": "brownsberg",
+        "name": "布朗斯伯格",
+        "nameEn": "Brownsberg Nature Park",
+        "region": "布罗科蓬多",
+        "lat": 4.95,
+        "lng": -55.18,
+        "desc": "水库边的高原公园，瀑布和观景台能看到大片雨林。猴子和鸟比大型兽更容易遇见。"
+      },
+      {
+        "id": "joni",
+        "name": "乔尼村与上苏里南河",
+        "nameEn": "Upper Suriname River villages",
+        "region": "锡帕利维尼",
+        "lat": 4,
+        "lng": -55.5,
+        "desc": "马龙人社区沿河分布，独木舟是交通。住进村里比一日游更能理解这段逃奴后裔的历史。"
+      }
+    ]
+  },
+  "FR": {
+    "iso2": "FR",
+    "iso3": "FRA",
+    "name": "法国",
+    "spots": [
+      {
+        "id": "navacelles",
+        "name": "纳瓦塞尔冰斗",
+        "nameEn": "Cirque de Navacelles",
+        "region": "加尔 / 埃罗",
+        "lat": 43.89,
+        "lng": 3.51,
+        "desc": "河流改道后留下的巨大马蹄形峡谷，谷底还有一座小村。观景台在高原边缘，风很大。"
+      },
+      {
+        "id": "saint-cirq",
+        "name": "圣锡尔拉普皮",
+        "nameEn": "Saint-Cirq-Lapopie",
+        "region": "洛特省",
+        "lat": 44.46,
+        "lng": 1.67,
+        "desc": "洛特河谷悬崖上的石头村，艺术家曾在这里住下。清晨的巷子比中午的旅行团更接近它本来的样子。"
+      },
+      {
+        "id": "ouessant",
+        "name": "韦桑岛",
+        "nameEn": "Ouessant / Ushant",
+        "region": "布列塔尼",
+        "lat": 48.46,
+        "lng": -5.09,
+        "desc": "法国本土最西的岛之一，灯塔、羊和大西洋的风构成全部。天气决定船班，岛上适合走路。"
+      }
+    ]
+  },
+  "EC": {
+    "iso2": "EC",
+    "iso3": "ECU",
+    "name": "厄瓜多尔",
+    "spots": [
+      {
+        "id": "quilotoa",
+        "name": "基洛托阿火山湖",
+        "nameEn": "Quilotoa",
+        "region": "科托帕希省",
+        "lat": -0.86,
+        "lng": -78.9,
+        "desc": "火山口里的碧绿湖水，环湖步道要几个小时。海拔高，风大，湖边村落可以住下。"
+      },
+      {
+        "id": "mindo",
+        "name": "明多云雾林",
+        "nameEn": "Mindo",
+        "region": "皮钦查省",
+        "lat": -0.05,
+        "lng": -78.77,
+        "desc": "从基多下到西坡的观鸟小镇，蜂鸟、瀑布和巧克力农园挤在同一条山谷。雨衣比伞更有用。"
+      },
+      {
+        "id": "ingapirca",
+        "name": "因加皮尔卡",
+        "nameEn": "Ingapirca",
+        "region": "卡尼亚尔省",
+        "lat": -2.55,
+        "lng": -78.87,
+        "desc": "厄瓜多尔最重要的印加遗址，椭圆神庙建在更早的卡尼亚里基座上。高原风把石头吹得很干净。"
+      }
+    ]
+  },
+  "PR": {
+    "iso2": "PR",
+    "iso3": "PRI",
+    "name": "波多黎各",
+    "spots": [
+      {
+        "id": "culebra",
+        "name": "库莱布拉岛",
+        "nameEn": "Culebra",
+        "region": "外岛",
+        "lat": 18.31,
+        "lng": -65.3,
+        "desc": "比主岛安静的小岛，弗拉门戈海滩水色很浅。渡轮班次有限，岛上适合骑车。"
+      },
+      {
+        "id": "camuy-caves",
+        "name": "卡穆伊洞穴",
+        "nameEn": "Río Camuy Cave Park",
+        "region": "卡穆伊",
+        "lat": 18.34,
+        "lng": -66.83,
+        "desc": "地下河切开的石灰岩洞穴系统，部分洞穴可随导览进入。开放区域以公园当日安排为准。"
+      },
+      {
+        "id": "cabo-rojo",
+        "name": "红角盐田与灯塔",
+        "nameEn": "Cabo Rojo salt flats and lighthouse",
+        "region": "西南端",
+        "lat": 17.93,
+        "lng": -67.19,
+        "desc": "粉色盐田、石灰岩悬崖和 Los Morrillos 灯塔在同一段海岸。傍晚光线把盐田照得很暖。"
+      }
+    ]
+  },
+  "JM": {
+    "iso2": "JM",
+    "iso3": "JAM",
+    "name": "牙买加",
+    "spots": [
+      {
+        "id": "blue-mountains",
+        "name": "蓝山咖啡产区",
+        "nameEn": "Blue Mountains",
+        "region": "圣安德鲁 / 波特兰",
+        "lat": 18.08,
+        "lng": -76.63,
+        "desc": "金斯敦背后的山地，咖啡园和云雾步道可以走到峰顶看日出。夜里冷，和海边完全不同。"
+      },
+      {
+        "id": "reach-falls",
+        "name": "里奇瀑布",
+        "nameEn": "Reach Falls",
+        "region": "波特兰区",
+        "lat": 18.04,
+        "lng": -76.32,
+        "desc": "东北岸雨林里的多级瀑布，可以在向导带领下溯溪。它比邓恩河瀑布少人，水也更野。"
+      },
+      {
+        "id": "treasure-beach",
+        "name": "宝藏海滩",
+        "nameEn": "Treasure Beach",
+        "region": "圣伊丽莎白区",
+        "lat": 17.89,
+        "lng": -77.76,
+        "desc": "南岸一串渔村海湾，没有大型度假城。渔船、黑沙和缓慢的晚饭构成这里的日常。"
+      }
+    ]
+  },
+  "CU": {
+    "iso2": "CU",
+    "iso3": "CUB",
+    "name": "古巴",
+    "spots": [
+      {
+        "id": "baracoa",
+        "name": "巴拉科阿",
+        "nameEn": "Baracoa",
+        "region": "关塔那摩省",
+        "lat": 20.35,
+        "lng": -74.5,
+        "desc": "古巴最东的老城，被山和可可林围住。公路翻过 Farola 之后，气候和食物都变得更加勒比。"
+      },
+      {
+        "id": "remedíos",
+        "name": "雷梅迪奥斯",
+        "nameEn": "Remedios",
+        "region": "比亚克拉拉省",
+        "lat": 22.49,
+        "lng": -79.55,
+        "desc": "比附近的海滩钥匙更老的殖民小镇，教堂广场在夜里很安静。圣诞 Parrandas 是本地最热闹的时候。"
+      },
+      {
+        "id": "topes-de-collantes",
+        "name": "托佩斯-德科扬特斯",
+        "nameEn": "Topes de Collantes",
+        "region": "圣斯皮里图斯省",
+        "lat": 21.92,
+        "lng": -80.02,
+        "desc": "埃斯坎布拉伊山里的自然公园，瀑布和咖啡田藏在云雾里。从特立尼达上山，温度会掉一截。"
+      }
+    ]
+  },
+  "ZW": {
+    "iso2": "ZW",
+    "iso3": "ZWE",
+    "name": "津巴布韦",
+    "spots": [
+      {
+        "id": "matobo",
+        "name": "马托博丘陵",
+        "nameEn": "Matobo Hills",
+        "region": "南马塔贝莱兰",
+        "lat": -20.55,
+        "lng": 28.5,
+        "desc": "花岗岩蛋形巨石堆成的丘陵，岩画和犀牛都在这片世界遗产里。傍晚石头会变成暖红色。"
+      },
+      {
+        "id": "chinhoyi",
+        "name": "奇诺伊洞穴",
+        "nameEn": "Chinhoyi Caves",
+        "region": "西马绍纳兰",
+        "lat": -17.35,
+        "lng": 30.13,
+        "desc": "石灰岩洞里有一池深蓝的水，当地叫沉睡池。光线从洞口打下来时，水色几乎发光。"
+      },
+      {
+        "id": "nyanga",
+        "name": "尼扬加高地",
+        "nameEn": "Nyanga Highlands",
+        "region": "马尼卡兰",
+        "lat": -18.28,
+        "lng": 32.75,
+        "desc": "津巴布韦东部的凉爽山地，有瀑布、松林和古代梯田遗迹。它和维多利亚瀑布完全不是同一种旅行。"
+      }
+    ]
+  },
+  "BW": {
+    "iso2": "BW",
+    "iso3": "BWA",
+    "name": "博茨瓦纳",
+    "spots": [
+      {
+        "id": "makgadikgadi",
+        "name": "马卡迪卡迪盐沼",
+        "nameEn": "Makgadikgadi Pans",
+        "region": "中部",
+        "lat": -20.7,
+        "lng": 25.4,
+        "desc": "雨季过后盐沼边缘会聚集火烈鸟和斑马，旱季则是几乎没有参照物的白。夜里星空极低。"
+      },
+      {
+        "id": "tsodilo",
+        "name": "措迪洛丘陵",
+        "nameEn": "Tsodilo Hills",
+        "region": "西北区",
+        "lat": -18.75,
+        "lng": 21.73,
+        "desc": "卡拉哈里里突然升起的石英岩丘，岩画数量惊人。当地人视它为圣地，参观要跟随向导。"
+      },
+      {
+        "id": "khama-rhino",
+        "name": "卡马犀牛保护区",
+        "nameEn": "Khama Rhino Sanctuary",
+        "region": "中央区 塞罗韦",
+        "lat": -22.23,
+        "lng": 26.72,
+        "desc": "社区经营的犀牛保护区，可以自驾或跟车看犀牛和鸟。它比乔贝更小，却更接近本地保育现场。"
+      }
+    ]
+  },
+  "NA": {
+    "iso2": "NA",
+    "iso3": "NAM",
+    "name": "纳米比亚",
+    "spots": [
+      {
+        "id": "kolmanskop",
+        "name": "科尔曼斯科普",
+        "nameEn": "Kolmanskop",
+        "region": "卡拉斯区",
+        "lat": -26.7,
+        "lng": 15.23,
+        "desc": "钻石热留下的鬼城，沙已经灌进客厅和浴缸。清晨光线斜切过门框，比中午更适合看这些被放弃的房间。"
+      },
+      {
+        "id": "spitzkoppe",
+        "name": "斯皮茨科普",
+        "nameEn": "Spitzkoppe",
+        "region": "埃龙戈区",
+        "lat": -21.82,
+        "lng": 15.19,
+        "desc": "沙漠里的花岗岩峰，岩画藏在 overhang 下。夜里几乎没有光污染，适合露营。"
+      },
+      {
+        "id": "epupa",
+        "name": "埃普帕瀑布",
+        "nameEn": "Epupa Falls",
+        "region": "库内内区",
+        "lat": -17,
+        "lng": 13.25,
+        "desc": "库内内河在安哥拉边境跌成多股瀑布，棕榈和猴面包树长在岸边。路途遥远，到了却非常开阔。"
+      }
+    ]
+  },
+  "SN": {
+    "iso2": "SN",
+    "iso3": "SEN",
+    "name": "塞内加尔",
+    "spots": [
+      {
+        "id": "saint-louis",
+        "name": "圣路易岛城",
+        "nameEn": "Saint-Louis",
+        "region": "圣路易区",
+        "lat": 16.03,
+        "lng": -16.5,
+        "desc": "塞内加尔河北支上的殖民岛城，铁桥和褪色阳台还在。渔船从河口进出，傍晚光线很软。"
+      },
+      {
+        "id": "djoudj",
+        "name": "朱贾国家鸟类保护区",
+        "nameEn": "Djoudj National Bird Sanctuary",
+        "region": "圣路易附近",
+        "lat": 16.4,
+        "lng": -16.3,
+        "desc": "西非重要的候鸟湿地，鹈鹕和火烈鸟按季节聚集。坐小船进芦苇荡，比在岸上用望远镜更近。"
+      },
+      {
+        "id": "bandia-or-sine",
+        "name": "萨卢姆三角洲",
+        "nameEn": "Saloum Delta",
+        "region": "法蒂克区",
+        "lat": 13.8,
+        "lng": -16.6,
+        "desc": "红树林、沙洲和渔村组成的三角洲，可以坐独木舟进水道。它比达喀尔的城市节奏慢很多。"
+      }
+    ]
+  },
+  "ML": {
+    "iso2": "ML",
+    "iso3": "MLI",
+    "name": "马里",
+    "spots": [
+      {
+        "id": "djenne",
+        "name": "杰内大清真寺",
+        "nameEn": "Great Mosque of Djenné",
+        "region": "莫普提区",
+        "lat": 13.91,
+        "lng": -4.55,
+        "desc": "世界上最大的泥砖建筑之一，每年要重新抹泥。周一市集时，广场上全是牲畜和布匹。"
+      },
+      {
+        "id": "bandiagara",
+        "name": "邦贾加拉悬崖",
+        "nameEn": "Bandiagara Escarpment",
+        "region": "莫普提区",
+        "lat": 14.35,
+        "lng": -3.4,
+        "desc": "多贡人把村落建在砂岩悬崖下，谷仓和祭坛贴着岩壁。进入需要当地向导，并尊重村落规矩。"
+      },
+      {
+        "id": "segou",
+        "name": "塞古河岸",
+        "nameEn": "Ségou riverfront",
+        "region": "塞古区",
+        "lat": 13.45,
+        "lng": -6.27,
+        "desc": "尼日尔河边的旧都，泥砖建筑和渡船构成日常。它比廷巴克图更容易到达，也更生活化。"
+      }
+    ]
+  },
+  "MR": {
+    "iso2": "MR",
+    "iso3": "MRT",
+    "name": "毛里塔尼亚",
+    "spots": [
+      {
+        "id": "chinguetti",
+        "name": "欣盖提",
+        "nameEn": "Chinguetti",
+        "region": "阿德拉尔",
+        "lat": 20.46,
+        "lng": -12.36,
+        "desc": "撒哈拉商路上的古城，图书馆里仍保存着手抄本。沙丘已经逼近石屋，风一来街道就变浅。"
+      },
+      {
+        "id": "banc-darguin",
+        "name": "阿尔金沙洲国家公园",
+        "nameEn": "Banc d'Arguin",
+        "region": "大西洋岸",
+        "lat": 20.2,
+        "lng": -16.3,
+        "desc": "候鸟在浅滩和沙洲上越冬，渔民用三角帆船作业。进入公园需要许可，景观却几乎没有建筑。"
+      },
+      {
+        "id": "terjit",
+        "name": "泰尔吉特绿洲",
+        "nameEn": "Terjit Oasis",
+        "region": "阿德拉尔",
+        "lat": 20.25,
+        "lng": -13.08,
+        "desc": "峡谷里的小绿洲，泉水和棕榈突然出现在岩壁之间。从阿塔尔过去不远，适合作为沙漠线的停顿。"
+      }
+    ]
+  },
+  "BJ": {
+    "iso2": "BJ",
+    "iso3": "BEN",
+    "name": "贝宁",
+    "spots": [
+      {
+        "id": "ganvie",
+        "name": "冈维埃水上村",
+        "nameEn": "Ganvié",
+        "region": "大西洋省 诺奎湖",
+        "lat": 6.47,
+        "lng": 2.42,
+        "desc": "建在湖上的村庄，房屋立在木桩上，独木舟是街道。清晨渔网还没收，水面最安静。"
+      },
+      {
+        "id": "abomey",
+        "name": "阿波美王宫",
+        "nameEn": "Royal Palaces of Abomey",
+        "region": "祖省",
+        "lat": 7.19,
+        "lng": 1.99,
+        "desc": "达荷美王国的宫殿群，浮雕记录着战争和仪式。它是理解贝宁历史最直接的现场。"
+      },
+      {
+        "id": "pendjari",
+        "name": "彭贾里国家公园",
+        "nameEn": "Pendjari National Park",
+        "region": "阿塔科拉省",
+        "lat": 11.3,
+        "lng": 1.5,
+        "desc": "西非少有的、仍能看到象和大型羚羊的稀树草原公园。开放与安全状况要以最新通知为准。"
+      }
+    ]
+  },
+  "NE": {
+    "iso2": "NE",
+    "iso3": "NER",
+    "name": "尼日尔",
+    "spots": [
+      {
+        "id": "agadez",
+        "name": "阿加德兹大清真寺",
+        "nameEn": "Agadez Grand Mosque",
+        "region": "阿加德兹",
+        "lat": 16.97,
+        "lng": 7.99,
+        "desc": "萨赫勒的泥砖宣礼塔，木梁从塔身伸出。老城巷子仍按商队时代的尺度展开。"
+      },
+      {
+        "id": "air-mountains",
+        "name": "阿伊尔山脉",
+        "nameEn": "Aïr Mountains",
+        "region": "北部",
+        "lat": 18,
+        "lng": 8.5,
+        "desc": "沙漠中的花岗岩山地，绿洲和岩画藏在干谷里。进入需要向导，安全评估必须放在行程之前。"
+      },
+      {
+        "id": "w-national",
+        "name": "W 国家公园尼日尔段",
+        "nameEn": "W National Park, Niger",
+        "region": "西南边境",
+        "lat": 12.4,
+        "lng": 2.4,
+        "desc": "尼日尔河拐成 W 形的跨境公园，河马和鸟类沿河分布。开放情况随地区局势变化。"
+      }
+    ]
+  },
+  "NG": {
+    "iso2": "NG",
+    "iso3": "NGA",
+    "name": "尼日利亚",
+    "spots": [
+      {
+        "id": "osun-osogbo",
+        "name": "奥孙-奥索博圣林",
+        "nameEn": "Osun-Osogbo Sacred Grove",
+        "region": "奥孙州",
+        "lat": 7.76,
+        "lng": 4.55,
+        "desc": "约鲁巴女神奥孙的圣林，雕塑立在河边树荫里。每年的奥孙节非常隆重，平时则适合安静地走。"
+      },
+      {
+        "id": "sukur",
+        "name": "苏库尔文化景观",
+        "nameEn": "Sukur Cultural Landscape",
+        "region": "阿达马瓦州",
+        "lat": 10.74,
+        "lng": 13.57,
+        "desc": "曼达拉山地的石砌村落和梯田，被列为世界遗产。上山要走路，村子仍按传统方式生活。"
+      },
+      {
+        "id": "yankari",
+        "name": "扬卡里保护区",
+        "nameEn": "Yankari Game Reserve",
+        "region": "包奇州",
+        "lat": 9.75,
+        "lng": 10.5,
+        "desc": "东北部的稀树草原保护区，温泉和象群是它最有名的两件事。行程需结合当地安全信息。"
+      }
+    ]
+  },
+  "CM": {
+    "iso2": "CM",
+    "iso3": "CMR",
+    "name": "喀麦隆",
+    "spots": [
+      {
+        "id": "rhumsiki",
+        "name": "鲁姆西基峰",
+        "nameEn": "Rhumsiki Peak",
+        "region": "极北区",
+        "lat": 10.52,
+        "lng": 13.62,
+        "desc": "火山颈突然立在平原上，村里有传统占卜和徒步路线。旱季天空干净，山形非常清楚。"
+      },
+      {
+        "id": "limbe-black",
+        "name": "林贝黑沙滩",
+        "nameEn": "Limbe black sand beaches",
+        "region": "西南区",
+        "lat": 4.02,
+        "lng": 9.21,
+        "desc": "喀麦隆火山脚下的黑色沙滩，植物园和渔港就在旁边。雨季潮湿，山却更绿。"
+      },
+      {
+        "id": "dzanga-alt-campo",
+        "name": "坎波马安国家公园",
+        "nameEn": "Campo Ma'an National Park",
+        "region": "南部区",
+        "lat": 2.3,
+        "lng": 10.2,
+        "desc": "大西洋岸的雨林公园，林象和海龟都在同一片保护地里。路况和向导安排要提前确认。"
+      }
+    ]
+  },
+  "TG": {
+    "iso2": "TG",
+    "iso3": "TGO",
+    "name": "多哥",
+    "spots": [
+      {
+        "id": "koutammakou",
+        "name": "库塔马库",
+        "nameEn": "Koutammakou",
+        "region": "卡拉区",
+        "lat": 10.07,
+        "lng": 1.13,
+        "desc": "塔贝姆人的土楼村落，塔楼既是住房也是粮仓。世界遗产，参观要尊重仍在居住的家庭。"
+      },
+      {
+        "id": "tamberma-alt-aneho",
+        "name": "阿内霍老城",
+        "nameEn": "Aného",
+        "region": "滨海区",
+        "lat": 6.23,
+        "lng": 1.6,
+        "desc": "从前的殖民首府，潟湖和大西洋夹着老街。它比洛美安静，适合看海边的旧建筑。"
+      },
+      {
+        "id": "fazao",
+        "name": "法扎奥-马尔法卡萨",
+        "nameEn": "Fazao-Malfakassa National Park",
+        "region": "中部",
+        "lat": 8.7,
+        "lng": 0.8,
+        "desc": "多哥最大的国家公园，山地和稀树草原连在一起。设施简单，适合有准备的观兽行程。"
+      }
+    ]
+  },
+  "GH": {
+    "iso2": "GH",
+    "iso3": "GHA",
+    "name": "加纳",
+    "spots": [
+      {
+        "id": "nzulezu",
+        "name": "恩祖莱祖水上村",
+        "nameEn": "Nzulezu",
+        "region": "西部区",
+        "lat": 5.02,
+        "lng": -2.6,
+        "desc": "建在阿玛湖上的木桩村落，进出要坐独木舟。村里仍按自己的规矩接待访客。"
+      },
+      {
+        "id": "larabanga",
+        "name": "拉拉邦加清真寺",
+        "nameEn": "Larabanga Mosque",
+        "region": "萨凡纳区",
+        "lat": 9.22,
+        "lng": -1.86,
+        "desc": "西非最古老的泥清真寺之一，白色塔楼立在去 Mole 的路上。参观要遵守宗教场所的规矩。"
+      },
+      {
+        "id": "wli",
+        "name": "威利瀑布",
+        "nameEn": "Wli Waterfalls",
+        "region": "沃尔特区",
+        "lat": 7.12,
+        "lng": 0.59,
+        "desc": "加纳最高的瀑布之一，步道穿过农田和森林。雨季水量大，蝙蝠会从崖壁上飞出来。"
+      }
+    ]
+  },
+  "CI": {
+    "iso2": "CI",
+    "iso3": "CIV",
+    "name": "科特迪瓦",
+    "spots": [
+      {
+        "id": "grand-bassam",
+        "name": "大巴萨姆",
+        "nameEn": "Grand-Bassam",
+        "region": "东南",
+        "lat": 5.2,
+        "lng": -3.74,
+        "desc": "从前的殖民首都，海边还留着褪色的行政建筑。周末阿比让人会来这里吹风，平时更安静。"
+      },
+      {
+        "id": "man-mountains",
+        "name": "马恩山地与面具村",
+        "nameEn": "Man region",
+        "region": "西部山地",
+        "lat": 7.41,
+        "lng": -7.55,
+        "desc": "西部的瀑布、牙桥和丹族面具传统都在这一带。山地比沿海凉快，村落礼仪要先问向导。"
+      },
+      {
+        "id": "tai-np",
+        "name": "塔伊国家公园",
+        "nameEn": "Taï National Park",
+        "region": "西南",
+        "lat": 5.75,
+        "lng": -7,
+        "desc": "西非保存较好的原始雨林之一，黑猩猩和侏儒河马生活其中。进入需要许可和向导。"
+      }
+    ]
+  },
+  "GN": {
+    "iso2": "GN",
+    "iso3": "GIN",
+    "name": "几内亚",
+    "spots": [
+      {
+        "id": "fouta-djallon",
+        "name": "富塔贾隆高原",
+        "nameEn": "Fouta Djallon",
+        "region": "中西部",
+        "lat": 11.3,
+        "lng": -12.3,
+        "desc": "西非许多大河的源头高原，瀑布、峡谷和富拉尼村落散在草坡上。达尔小镇是常见的徒步基地。"
+      },
+      {
+        "id": "iles-de-los",
+        "name": "洛斯群岛",
+        "nameEn": "Îles de Los",
+        "region": "科纳克里外海",
+        "lat": 9.47,
+        "lng": -13.79,
+        "desc": "首都外海的小岛，坐船就能离开城市的热。海滩不大，却适合看日落。"
+      },
+      {
+        "id": "nimba",
+        "name": "宁巴山严格自然保护区",
+        "nameEn": "Mount Nimba",
+        "region": "东南边境",
+        "lat": 7.62,
+        "lng": -8.42,
+        "desc": "几内亚、利比里亚和科特迪瓦交界的山地，特有物种很多。进入受严格管制。"
+      }
+    ]
+  },
+  "GW": {
+    "iso2": "GW",
+    "iso3": "GNB",
+    "name": "几内亚比绍",
+    "spots": [
+      {
+        "id": "bijagos",
+        "name": "比热戈斯群岛",
+        "nameEn": "Bijagós Archipelago",
+        "region": "大西洋",
+        "lat": 11.3,
+        "lng": -16,
+        "desc": "八十多座岛屿组成的生物圈保护区，红树林、河马和渔村散布其间。船期和潮汐决定行程。"
+      },
+      {
+        "id": "orango",
+        "name": "奥兰戈国家公园",
+        "nameEn": "Orango National Park",
+        "region": "比热戈斯",
+        "lat": 11.1,
+        "lng": -16.1,
+        "desc": "以咸水河马闻名的岛屿公园。访客很少，住宿简单，节奏完全跟着潮水走。"
+      },
+      {
+        "id": "cacheu",
+        "name": "卡谢乌红树林",
+        "nameEn": "Cacheu Mangroves",
+        "region": "西北",
+        "lat": 12.27,
+        "lng": -16.17,
+        "desc": "西非较大的红树林之一，可以坐船看鸟和潮沟。它靠近从前的奴隶贸易港口，历史也很沉。"
+      }
+    ]
+  },
+  "LR": {
+    "iso2": "LR",
+    "iso3": "LBR",
+    "name": "利比里亚",
+    "spots": [
+      {
+        "id": "sapo",
+        "name": "萨波国家公园",
+        "nameEn": "Sapo National Park",
+        "region": "锡诺 / 大吉德",
+        "lat": 5.4,
+        "lng": -8.5,
+        "desc": "利比里亚最大的雨林公园，侏儒河马和林象生活其中。路难走，进入需要向导和许可。"
+      },
+      {
+        "id": "robertsport",
+        "name": "罗伯茨波特",
+        "nameEn": "Robertsport",
+        "region": "大角山县",
+        "lat": 6.75,
+        "lng": -11.37,
+        "desc": "西北角的冲浪小镇，潟湖和大西洋夹着渔村。它比蒙罗维亚慢，也更接近海。"
+      },
+      {
+        "id": "providence",
+        "name": "普罗维登斯岛",
+        "nameEn": "Providence Island",
+        "region": "蒙罗维亚",
+        "lat": 6.32,
+        "lng": -10.8,
+        "desc": "梅苏拉多河口的小岛，被释放的奴隶曾在此登陆。岛不大，却是这个国家名字故事的起点。"
+      }
+    ]
+  },
+  "SL": {
+    "iso2": "SL",
+    "iso3": "SLE",
+    "name": "塞拉利昂",
+    "spots": [
+      {
+        "id": "tacugama",
+        "name": "塔库加马黑猩猩保护区",
+        "nameEn": "Tacugama Chimpanzee Sanctuary",
+        "region": "西部区",
+        "lat": 8.42,
+        "lng": -13.2,
+        "desc": "弗里敦近郊的黑猩猩救助中心，参观是为了理解保育。森林步道本身也值得走。"
+      },
+      {
+        "id": "banana-islands",
+        "name": "香蕉群岛",
+        "nameEn": "Banana Islands",
+        "region": "西部区外海",
+        "lat": 8.12,
+        "lng": -13.21,
+        "desc": "首都外海的小岛，奴隶贸易和后来的渔村历史叠在一起。坐船过去，海滩很安静。"
+      },
+      {
+        "id": "tingi-hills",
+        "name": "廷吉丘陵",
+        "nameEn": "Tingi Hills",
+        "region": "东部省",
+        "lat": 8.9,
+        "lng": -10.8,
+        "desc": "东部的非火山最高峰地区，草坡和村落适合徒步。设施很少，向导很重要。"
+      }
+    ]
+  },
+  "BF": {
+    "iso2": "BF",
+    "iso3": "BFA",
+    "name": "布基纳法索",
+    "spots": [
+      {
+        "id": "tiebele",
+        "name": "铁贝雷彩绘屋",
+        "nameEn": "Tiébélé royal court",
+        "region": "中南区",
+        "lat": 11.1,
+        "lng": -1.2,
+        "desc": "卡塞纳人把几何图案画在泥屋外墙上，王宫庭院尤其完整。参观要跟随当地讲解。"
+      },
+      {
+        "id": "sindou",
+        "name": "辛杜峰",
+        "nameEn": "Pics de Sindou",
+        "region": "西南",
+        "lat": 10.67,
+        "lng": -5.17,
+        "desc": "被侵蚀成针状的砂岩峰林，傍晚剪影非常清楚。附近村落可以安排向导。"
+      },
+      {
+        "id": "loropeni",
+        "name": "洛罗佩尼遗址",
+        "nameEn": "Ruins of Loropéni",
+        "region": "西南",
+        "lat": 10.25,
+        "lng": -3.58,
+        "desc": "西非少见的石砌围墙遗址，与古代黄金贸易有关。它远离城市，现场几乎只有石头和草。"
+      }
+    ]
+  },
+  "CF": {
+    "iso2": "CF",
+    "iso3": "CAF",
+    "name": "中非共和国",
+    "spots": [
+      {
+        "id": "dzanga-sangha",
+        "name": "赞加-桑加",
+        "nameEn": "Dzanga-Sangha",
+        "region": "桑加-姆巴埃雷",
+        "lat": 2.95,
+        "lng": 16.25,
+        "desc": "森林象会聚集到赞加盐沼，树冠上也能看到灵长类。这是中非最重要的雨林保护区之一，进入需许可。"
+      },
+      {
+        "id": "boali",
+        "name": "博阿利瀑布",
+        "nameEn": "Boali Falls",
+        "region": "翁贝拉-姆波科",
+        "lat": 4.9,
+        "lng": 18.03,
+        "desc": "首都西北的瀑布，雨季水量可观。它是班吉周边少数容易理解的自然景点，出行仍要看安全状况。"
+      },
+      {
+        "id": "manovo",
+        "name": "马诺沃-贡达圣弗洛里斯",
+        "nameEn": "Manovo-Gounda St Floris",
+        "region": "北部",
+        "lat": 9,
+        "lng": 21.3,
+        "desc": "曾以大型哺乳动物闻名的国家公园，现被列入濒危世界遗产。实地开放与安全高度不确定。"
+      }
+    ]
+  },
+  "CG": {
+    "iso2": "CG",
+    "iso3": "COG",
+    "name": "刚果共和国",
+    "spots": [
+      {
+        "id": "odzala",
+        "name": "奥扎拉-科库阿",
+        "nameEn": "Odzala-Kokoua National Park",
+        "region": "西部",
+        "lat": 0.8,
+        "lng": 14.9,
+        "desc": "刚果盆地的雨林公园，森林象和西部低地大猩猩是保护重点。营地进出通常要包机或长途车。"
+      },
+      {
+        "id": "diosso",
+        "name": "迪奥索峡谷",
+        "nameEn": "Diosso Gorge",
+        "region": "黑角附近",
+        "lat": -4.65,
+        "lng": 11.85,
+        "desc": "大西洋岸边的红色峡谷，当地称其为上帝的伤口。从黑角过去不远，傍晚颜色最深。"
+      },
+      {
+        "id": "lesio-louna",
+        "name": "莱西奥-卢纳保护区",
+        "nameEn": "Lésio-Louna Reserve",
+        "region": "普尔省",
+        "lat": -3.3,
+        "lng": 15.5,
+        "desc": "布拉柴维尔北边的大猩猩放归地，可以坐船或徒步接近观察点。参观以保护区安排为准。"
+      }
+    ]
+  },
+  "GA": {
+    "iso2": "GA",
+    "iso3": "GAB",
+    "name": "加蓬",
+    "spots": [
+      {
+        "id": "lope",
+        "name": "洛佩国家公园",
+        "nameEn": "Lopé National Park",
+        "region": "奥果韦-伊温多",
+        "lat": -0.5,
+        "lng": 11.6,
+        "desc": "雨林和稀树草原交错的世界遗产，森林象、大猩猩和古老岩刻都在这里。火车可以到达公园边缘。"
+      },
+      {
+        "id": "loango",
+        "name": "洛安果国家公园",
+        "nameEn": "Loango National Park",
+        "region": "奥果韦-滨海",
+        "lat": -2.2,
+        "lng": 9.6,
+        "desc": "森林一直长到大西洋沙滩，河马和象有时会走到海边。这是加蓬最特别的海岸画面。"
+      },
+      {
+        "id": "pongo-or-ivindo",
+        "name": "伊温多国家公园",
+        "nameEn": "Ivindo National Park",
+        "region": "奥果韦-伊温多",
+        "lat": 0.1,
+        "lng": 12.6,
+        "desc": "刚果盆地的瀑布和雨林，国会瀑布是其中最有名的一处。进出需要船和向导。"
+      }
+    ]
+  },
+  "GQ": {
+    "iso2": "GQ",
+    "iso3": "GNQ",
+    "name": "赤道几内亚",
+    "spots": [
+      {
+        "id": "moka",
+        "name": "莫卡河谷",
+        "nameEn": "Moka Valley",
+        "region": "比奥科岛",
+        "lat": 3.35,
+        "lng": 8.67,
+        "desc": "比奥科岛高地上的火山湖和茶园，云雾常年不散。它和马拉博的城市完全不同。"
+      },
+      {
+        "id": "ureca",
+        "name": "乌雷卡海滩",
+        "nameEn": "Ureka",
+        "region": "比奥科岛南岸",
+        "lat": 3.25,
+        "lng": 8.55,
+        "desc": "岛南端的海龟产卵海滩，路难走，夜里要跟向导。雨林几乎接到沙滩。"
+      },
+      {
+        "id": "monte-alen",
+        "name": "蒙特艾伦国家公园",
+        "nameEn": "Monte Alén National Park",
+        "region": "大陆 中南",
+        "lat": 1.5,
+        "lng": 10.2,
+        "desc": "大陆部分的雨林公园，灵长类和森林象是观察重点。设施有限，许可要提前办。"
+      }
+    ]
+  },
+  "ZM": {
+    "iso2": "ZM",
+    "iso3": "ZMB",
+    "name": "赞比亚",
+    "spots": [
+      {
+        "id": "shiwa",
+        "name": "希瓦恩甘杜",
+        "nameEn": "Shiwa Ng'andu",
+        "region": "穆钦加省",
+        "lat": -11.2,
+        "lng": 31.75,
+        "desc": "英国人在高原上建起的庄园，湖、图书馆和花园还在。它远离维多利亚瀑布的旅行团。"
+      },
+      {
+        "id": "kasanka",
+        "name": "卡桑卡国家公园",
+        "nameEn": "Kasanka National Park",
+        "region": "中央省",
+        "lat": -12.55,
+        "lng": 30.2,
+        "desc": "每年秋末，数百万果蝠飞到沼泽森林。场面极大，季节却只有几周。"
+      },
+      {
+        "id": "mutinondo",
+        "name": "穆蒂农多荒野",
+        "nameEn": "Mutinondo Wilderness",
+        "region": "穆钦加省",
+        "lat": -12.4,
+        "lng": 31.3,
+        "desc": "花岗岩穹丘和 miombo 林地组成的私人保护区，步道可以走到瀑布。夜里非常安静。"
+      }
+    ]
+  },
+  "MW": {
+    "iso2": "MW",
+    "iso3": "MWI",
+    "name": "马拉维",
+    "spots": [
+      {
+        "id": "mulanje",
+        "name": "姆兰杰山",
+        "nameEn": "Mount Mulanje",
+        "region": "南部区",
+        "lat": -15.95,
+        "lng": 35.6,
+        "desc": "南部非洲孤立的花岗岩高原，茶园在山脚，云海在山顶。多日徒步要请向导。"
+      },
+      {
+        "id": "likoma",
+        "name": "利科马岛",
+        "nameEn": "Likoma Island",
+        "region": "马拉维湖",
+        "lat": -12.07,
+        "lng": 34.73,
+        "desc": "湖中的岛，巨大的圣彼得大教堂和沙滩叠在一起。进出靠船或小飞机。"
+      },
+      {
+        "id": "nyika",
+        "name": "尼卡高原",
+        "nameEn": "Nyika Plateau",
+        "region": "北部区",
+        "lat": -10.6,
+        "lng": 33.8,
+        "desc": "高海拔草原国家公园，斑马和兰花在同一片坡上。夜里冷，白天视野极开阔。"
+      }
+    ]
+  },
+  "MZ": {
+    "iso2": "MZ",
+    "iso3": "MOZ",
+    "name": "莫桑比克",
+    "spots": [
+      {
+        "id": "ilha-mozambique",
+        "name": "莫桑比克岛",
+        "nameEn": "Ilha de Moçambique",
+        "region": "楠普拉省",
+        "lat": -15.03,
+        "lng": 40.73,
+        "desc": "印度洋上的石头城，葡萄牙堡垒和斯瓦希里老城叠在一起。退潮时可以看见更宽的礁盘。"
+      },
+      {
+        "id": "bazaruto",
+        "name": "巴扎鲁托群岛",
+        "nameEn": "Bazaruto Archipelago",
+        "region": "伊尼扬巴内省",
+        "lat": -21.7,
+        "lng": 35.45,
+        "desc": "沙丘从海里升起来的群岛国家公园，儒艮和清澈浅滩是保护重点。进出靠船或小飞机。"
+      },
+      {
+        "id": "chimanimani",
+        "name": "希马尼马尼",
+        "nameEn": "Chimanimani",
+        "region": "马尼卡省",
+        "lat": -19.8,
+        "lng": 33.05,
+        "desc": "与津巴布韦交界的山地，瀑布和石英岩峰适合徒步。边境地区出行要先确认通行。"
+      }
+    ]
+  },
+  "SZ": {
+    "iso2": "SZ",
+    "iso3": "SWZ",
+    "name": "斯威士兰",
+    "spots": [
+      {
+        "id": "sibebe",
+        "name": "西贝贝岩",
+        "nameEn": "Sibebe Rock",
+        "region": "霍霍",
+        "lat": -26.25,
+        "lng": 31.18,
+        "desc": "世界最大的花岗岩穹丘之一，可以徒步上到岩顶看姆巴巴内。岩面光滑，雨后要小心。"
+      },
+      {
+        "id": "malolotja",
+        "name": "马洛洛贾自然保护区",
+        "nameEn": "Malolotja Nature Reserve",
+        "region": "霍霍",
+        "lat": -26.1,
+        "lng": 31.12,
+        "desc": "山地草原和瀑布，有一条较长的高空滑索。步道可以走到峡谷边缘。"
+      },
+      {
+        "id": "mlilwane",
+        "name": "姆利尔瓦内",
+        "nameEn": "Mlilwane Wildlife Sanctuary",
+        "region": "曼齐尼附近",
+        "lat": -26.48,
+        "lng": 31.18,
+        "desc": "可以骑车或骑马看斑马和羚羊的保护区，离两座主要城市都不远。它适合作为不赶路的一天。"
+      }
+    ]
+  },
+  "AO": {
+    "iso2": "AO",
+    "iso3": "AGO",
+    "name": "安哥拉",
+    "spots": [
+      {
+        "id": "kalandula",
+        "name": "卡兰杜拉瀑布",
+        "nameEn": "Kalandula Falls",
+        "region": "马兰热省",
+        "lat": -9.07,
+        "lng": 16,
+        "desc": "宽阔的马蹄形瀑布，雨季声势很大。从罗安达过去要一整天，现场却几乎没有商业设施。"
+      },
+      {
+        "id": "tundavala",
+        "name": "通达瓦拉裂谷",
+        "nameEn": "Tundavala Gap",
+        "region": "威拉省",
+        "lat": -14.82,
+        "lng": 13.38,
+        "desc": "高原突然断开的观景裂口，云从下面涌上来。卢班戈附近，傍晚最壮观。"
+      },
+      {
+        "id": "kissama-alt-welwitschia",
+        "name": "纳米布边缘的千岁兰",
+        "nameEn": "Welwitschia plains near Namibe",
+        "region": "纳米贝省",
+        "lat": -15,
+        "lng": 12.2,
+        "desc": "沙漠里的千岁兰可以活上千年，叶片贴着沙面。它是安哥拉西南最不像非洲热带的画面。"
+      }
+    ]
+  },
+  "BI": {
+    "iso2": "BI",
+    "iso3": "BDI",
+    "name": "布隆迪",
+    "spots": [
+      {
+        "id": "kibira",
+        "name": "基比拉国家公园",
+        "nameEn": "Kibira National Park",
+        "region": "西北山地",
+        "lat": -2.9,
+        "lng": 29.4,
+        "desc": "山地雨林，黑猩猩和茶园在同一条山脊上。步道湿滑，向导很重要。"
+      },
+      {
+        "id": "rusizi",
+        "name": "鲁济济国家公园",
+        "nameEn": "Rusizi National Park",
+        "region": "布琼布拉附近",
+        "lat": -3.25,
+        "lng": 29.25,
+        "desc": "首都北边的河三角洲，河马和鸟类就在纸莎草边。半天就能从城里过来。"
+      },
+      {
+        "id": "karera",
+        "name": "卡雷拉瀑布",
+        "nameEn": "Karera Waterfalls",
+        "region": "鲁塔纳省",
+        "lat": -3.85,
+        "lng": 30.05,
+        "desc": "南部的多级瀑布，周围是农田和丘陵。它很少出现在东非的常规行程里。"
+      }
+    ]
+  },
+  "IL": {
+    "iso2": "IL",
+    "iso3": "ISR",
+    "name": "以色列",
+    "spots": [
+      {
+        "id": "makhtesh",
+        "name": "拉蒙坑",
+        "nameEn": "Makhtesh Ramon",
+        "region": "内盖夫",
+        "lat": 30.6,
+        "lng": 34.8,
+        "desc": "侵蚀形成的巨大地质坑，不是陨石坑。夜里星空干净，白天岩层颜色一层层分开。"
+      },
+      {
+        "id": "ein-gedi",
+        "name": "隐基底",
+        "nameEn": "Ein Gedi",
+        "region": "死海西岸",
+        "lat": 31.46,
+        "lng": 35.39,
+        "desc": "沙漠里的泉水绿洲，瀑布和岩狸就在步道边。早上去，热和旅行团都会少一些。"
+      },
+      {
+        "id": "akko-tunnels",
+        "name": "阿卡骑士大厅与地道",
+        "nameEn": "Akko Hospitaller halls",
+        "region": "北部海岸",
+        "lat": 32.92,
+        "lng": 35.07,
+        "desc": "十字军地道和港口老城叠在一起。从城墙上能看到地中海，巷子里则是市场的气味。"
+      }
+    ]
+  },
+  "LB": {
+    "iso2": "LB",
+    "iso3": "LBN",
+    "name": "黎巴嫩",
+    "spots": [
+      {
+        "id": "qadisha",
+        "name": "卡迪沙圣谷",
+        "nameEn": "Qadisha Valley",
+        "region": "北部",
+        "lat": 34.25,
+        "lng": 35.95,
+        "desc": "深谷里的修道院和隐修洞，雪松就在谷顶。步道陡，却是黎巴嫩最安静的一段山。"
+      },
+      {
+        "id": "baatara",
+        "name": "巴塔拉峡谷瀑布",
+        "nameEn": "Baatara Gorge Waterfall",
+        "region": "北部 坦诺林",
+        "lat": 34.17,
+        "lng": 35.87,
+        "desc": "瀑布穿过三层天然石桥掉进竖井。春天融雪时水量最大，夏天则可能只剩细流。"
+      },
+      {
+        "id": "mzaar-alt-byblos-hinterland",
+        "name": "巴鲁克雪松林",
+        "nameEn": "Barouk Cedar Reserve",
+        "region": "舒夫",
+        "lat": 33.69,
+        "lng": 35.7,
+        "desc": "比北部名气较小的雪松保护区，步道平缓，适合看老树和山谷。周末本地家庭也常来。"
+      }
+    ]
+  },
+  "MG": {
+    "iso2": "MG",
+    "iso3": "MDG",
+    "name": "马达加斯加",
+    "spots": [
+      {
+        "id": "tsingy",
+        "name": "贝马拉哈钦吉",
+        "nameEn": "Tsingy de Bemaraha",
+        "region": "梅拉基",
+        "lat": -18.7,
+        "lng": 44.77,
+        "desc": "刀锋一样的石灰岩针林，要戴安全带走吊桥。雨季路断，旱季才适合进入。"
+      },
+      {
+        "id": "avenue-baobabs",
+        "name": "猴面包树大道",
+        "nameEn": "Avenue of the Baobabs",
+        "region": "梅纳贝 穆龙达瓦",
+        "lat": -20.25,
+        "lng": 44.42,
+        "desc": "土路两侧立着巨大的猴面包树，日落时剪影最清楚。它已经出名，却仍远离首都的节奏。"
+      },
+      {
+        "id": "andasibe-alt-ankarana",
+        "name": "安卡拉那特别保护区",
+        "nameEn": "Ankarana Reserve",
+        "region": "北部",
+        "lat": -12.9,
+        "lng": 49.1,
+        "desc": "北部的钦吉、洞穴和狐猴在同一座保护区。地下河洞要跟向导，头盔是必要的。"
+      }
+    ]
+  },
+  "PS": {
+    "iso2": "PS",
+    "iso3": "PSE",
+    "name": "巴勒斯坦",
+    "spots": [
+      {
+        "id": "jericho-hisham",
+        "name": "希沙姆宫",
+        "nameEn": "Hisham's Palace",
+        "region": "杰里科",
+        "lat": 31.88,
+        "lng": 35.46,
+        "desc": "倭马亚时期的宫殿遗址，马赛克地坪保存得很好。杰里科本身就是极古老的定居点。"
+      },
+      {
+        "id": "battir",
+        "name": "巴蒂尔梯田",
+        "nameEn": "Battir",
+        "region": "伯利恒省",
+        "lat": 31.72,
+        "lng": 35.14,
+        "desc": "仍在耕作的古代灌溉梯田，世界遗产。村里的水渠和菜园比任何观景台都更说明这里为什么被保护。"
+      },
+      {
+        "id": "nablus-old",
+        "name": "纳布卢斯老城",
+        "nameEn": "Nablus Old City",
+        "region": "纳布卢斯",
+        "lat": 32.22,
+        "lng": 35.26,
+        "desc": "肥皂工坊、甜点和石巷构成的老城。kunafa 是这里的味道，市场比景点更值得慢慢走。"
+      }
+    ]
+  },
+  "GM": {
+    "iso2": "GM",
+    "iso3": "GMB",
+    "name": "冈比亚",
+    "spots": [
+      {
+        "id": "kunta-kinteh",
+        "name": "昆塔金特岛",
+        "nameEn": "Kunta Kinteh Island",
+        "region": "冈比亚河",
+        "lat": 13.32,
+        "lng": -16.36,
+        "desc": "从前的詹姆斯岛，奴隶贸易的据点。坐船过去，岛很小，历史却很重。"
+      },
+      {
+        "id": "tanji",
+        "name": "坦吉鱼市与鸟类保护区",
+        "nameEn": "Tanji fishing village and bird reserve",
+        "region": "西海岸",
+        "lat": 13.35,
+        "lng": -16.8,
+        "desc": "傍晚渔船回来，烟熏鱼的气味充满海滩。旁边的保护区适合看水鸟。"
+      },
+      {
+        "id": "makasutu",
+        "name": "马卡苏图文化森林",
+        "nameEn": "Makasutu Culture Forest",
+        "region": "西海岸内陆",
+        "lat": 13.3,
+        "lng": -16.6,
+        "desc": "红树林和棕榈林里的文化园区，可以坐船、看鼓乐。它比海滩酒店更接近内河的冈比亚。"
+      }
+    ]
+  },
+  "TN": {
+    "iso2": "TN",
+    "iso3": "TUN",
+    "name": "突尼斯",
+    "spots": [
+      {
+        "id": "chenini",
+        "name": "舍尼尼",
+        "nameEn": "Chenini",
+        "region": "泰塔温省",
+        "lat": 32.91,
+        "lng": 10.26,
+        "desc": "柏柏尔人建在山脊上的粮仓村，白色清真寺俯看着干谷。南部的光非常硬，建筑却很安静。"
+      },
+      {
+        "id": "ksar-ouled",
+        "name": "奥拉德苏丹堡垒村",
+        "nameEn": "Ksar Ouled Soltane",
+        "region": "泰塔温省",
+        "lat": 32.78,
+        "lng": 10.5,
+        "desc": "多层粮仓围成的 fortified granary，拱门一层叠一层。它比电影取景地的标签更值得细看结构。"
+      },
+      {
+        "id": "ichkeul",
+        "name": "伊其克乌尔国家公园",
+        "nameEn": "Ichkeul National Park",
+        "region": "比塞大附近",
+        "lat": 37.16,
+        "lng": 9.67,
+        "desc": "湖泊、湿地和山地连在一起的候鸟天堂。冬天水鸟最多，适合带望远镜。"
+      }
+    ]
+  },
+  "DZ": {
+    "iso2": "DZ",
+    "iso3": "DZA",
+    "name": "阿尔及利亚",
+    "spots": [
+      {
+        "id": "tassili",
+        "name": "阿杰尔的塔西利",
+        "nameEn": "Tassili n'Ajjer",
+        "region": "东南撒哈拉",
+        "lat": 25.5,
+        "lng": 9,
+        "desc": "砂岩迷宫和史前岩画组成的巨大高原。进入需要特许向导，不是普通观光线。"
+      },
+      {
+        "id": "mzab",
+        "name": "姆扎卜山谷",
+        "nameEn": "M'zab Valley",
+        "region": "盖尔达耶省",
+        "lat": 32.48,
+        "lng": 3.68,
+        "desc": "五座设防的沙漠城镇，建筑规则严格而优美。盖尔达耶的市场和屋顶视野最容易到达。"
+      },
+      {
+        "id": "djémila",
+        "name": "杰米拉",
+        "nameEn": "Djémila",
+        "region": "塞提夫省",
+        "lat": 36.32,
+        "lng": 5.74,
+        "desc": "山坡上的罗马古城，剧场和铺石街道保存完整。它比海边度假地更能说明北非的罗马层。"
+      }
+    ]
+  },
+  "JO": {
+    "iso2": "JO",
+    "iso3": "JOR",
+    "name": "约旦",
+    "spots": [
+      {
+        "id": "dana",
+        "name": "达纳生物圈保护区",
+        "nameEn": "Dana Biosphere Reserve",
+        "region": "塔菲拉省",
+        "lat": 30.67,
+        "lng": 35.61,
+        "desc": "从高原掉进裂谷的保护区，旧村和步道连在一起。夜里能听见山谷里的风。"
+      },
+      {
+        "id": "azraq",
+        "name": "阿兹拉克湿地",
+        "nameEn": "Azraq Wetland Reserve",
+        "region": "东部",
+        "lat": 31.83,
+        "lng": 36.82,
+        "desc": "沙漠中重新恢复的绿洲湿地，候鸟在此停留。它和佩特拉完全是两种约旦。"
+      },
+      {
+        "id": "um-qais",
+        "name": "乌姆盖斯",
+        "nameEn": "Umm Qais",
+        "region": "伊尔比德省",
+        "lat": 32.65,
+        "lng": 35.68,
+        "desc": "古代加达拉城，玄武岩石柱立在能看见加利利湖和戈兰的山坡上。日落时视野极开阔。"
+      }
+    ]
+  },
+  "AE": {
+    "iso2": "AE",
+    "iso3": "ARE",
+    "name": "阿拉伯联合酋长国",
+    "spots": [
+      {
+        "id": "mleiha",
+        "name": "姆莱哈考古与沙漠",
+        "nameEn": "Mleiha",
+        "region": "沙迦酋长国",
+        "lat": 25.12,
+        "lng": 55.85,
+        "desc": "内陆的考古遗址和砂岩山，夜里可以看星。它比迪拜海岸更接近半岛腹地。"
+      },
+      {
+        "id": "jebel-jais",
+        "name": "杰贝勒杰斯",
+        "nameEn": "Jebel Jais",
+        "region": "哈伊马角",
+        "lat": 25.95,
+        "lng": 56.15,
+        "desc": "阿联酋最高峰一带，盘山公路通向凉爽的观景台。冬天山顶甚至可能接近冰点。"
+      },
+      {
+        "id": "al-ain-oases",
+        "name": "艾因绿洲",
+        "nameEn": "Al Ain Oasis",
+        "region": "阿布扎比酋长国",
+        "lat": 24.22,
+        "lng": 55.77,
+        "desc": "仍在使用的 falaj 灌溉棕榈林，世界遗产。走进去，城市的热会突然降下来。"
+      }
+    ]
+  },
+  "QA": {
+    "iso2": "QA",
+    "iso3": "QAT",
+    "name": "卡塔尔",
+    "spots": [
+      {
+        "id": "zubarah",
+        "name": "祖巴拉城堡与古城",
+        "nameEn": "Al Zubarah",
+        "region": "西北海岸",
+        "lat": 25.98,
+        "lng": 51.03,
+        "desc": "十八世纪的珍珠贸易城镇遗址，世界遗产。沙漠一直铺到海边，城堡是后来加上的。"
+      },
+      {
+        "id": "khor-al-adaid",
+        "name": "内海",
+        "nameEn": "Khor Al Adaid",
+        "region": "东南",
+        "lat": 24.63,
+        "lng": 51.32,
+        "desc": "沙丘直接伸进波斯湾的内海。四驱车才能靠近，潮水和风决定当天的颜色。"
+      },
+      {
+        "id": "al-thakira",
+        "name": "扎基拉红树林",
+        "nameEn": "Al Thakira mangroves",
+        "region": "东海岸",
+        "lat": 25.72,
+        "lng": 51.55,
+        "desc": "可以划皮划艇进去的红树林水道。清晨水面平，鸟比船多。"
+      }
+    ]
+  },
+  "KW": {
+    "iso2": "KW",
+    "iso3": "KWT",
+    "name": "科威特",
+    "spots": [
+      {
+        "id": "failaka",
+        "name": "费莱凯岛",
+        "nameEn": "Failaka Island",
+        "region": "科威特湾",
+        "lat": 29.44,
+        "lng": 48.33,
+        "desc": "湾中的岛，有希腊化时期遗迹和被遗弃的度假屋。坐船过去，风比城里更大。"
+      },
+      {
+        "id": "al-jahra-reserve",
+        "name": "贾赫拉红树林与保护区",
+        "nameEn": "Jahra Pools Nature Reserve",
+        "region": "贾赫拉",
+        "lat": 29.35,
+        "lng": 47.7,
+        "desc": "候鸟停歇的湿地保护区，开放时间和观鸟屋以管理方安排为准。它是科威特少有的自然停留点。"
+      },
+      {
+        "id": "mutla-ridge",
+        "name": "穆特拉脊",
+        "nameEn": "Mutla Ridge",
+        "region": "贾赫拉",
+        "lat": 29.45,
+        "lng": 47.6,
+        "desc": "城市西北的低缓山脊，本地人傍晚来看开阔的沙漠地平线。它不是经典景点，却是真实的周末去处。"
+      }
+    ]
+  },
+  "IQ": {
+    "iso2": "IQ",
+    "iso3": "IRQ",
+    "name": "伊拉克",
+    "spots": [
+      {
+        "id": "marsh-arabs",
+        "name": "美索不达米亚湿地",
+        "nameEn": "Mesopotamian Marshes",
+        "region": "济加尔 / 巴士拉",
+        "lat": 31,
+        "lng": 47,
+        "desc": "芦苇船和泥屋仍在部分恢复的湿地里。坐船进去，能看见底格里斯与幼发拉底之间最古老的生活层。"
+      },
+      {
+        "id": "hatra",
+        "name": "哈特拉",
+        "nameEn": "Hatra",
+        "region": "尼尼微省",
+        "lat": 35.59,
+        "lng": 42.73,
+        "desc": "沙漠中的帕提亚古城，神庙石雕融合了多种传统。开放与安全要以最新状况为准。"
+      },
+      {
+        "id": "alqosh",
+        "name": "阿尔科什",
+        "nameEn": "Alqosh",
+        "region": "尼尼微省",
+        "lat": 36.73,
+        "lng": 43.1,
+        "desc": "山坡上的亚述人城镇，修道院和石屋还在。它靠近库尔德斯坦，气质和南部湿地完全不同。"
+      }
+    ]
+  },
+  "OM": {
+    "iso2": "OM",
+    "iso3": "OMN",
+    "name": "阿曼",
+    "spots": [
+      {
+        "id": "misfat",
+        "name": "米斯法特阿布里因",
+        "nameEn": "Misfat al Abriyeen",
+        "region": "内政省",
+        "lat": 23.14,
+        "lng": 57.31,
+        "desc": "山腰上的泥砖村，falaj 水渠穿过椰枣园。巷子窄，适合慢慢走，不要只在观景台停一下。"
+      },
+      {
+        "id": "wadi-shab",
+        "name": "沙卜干河",
+        "nameEn": "Wadi Shab",
+        "region": "东部省",
+        "lat": 22.84,
+        "lng": 59.25,
+        "desc": "需要游泳穿过一段水潭才能到达尽头的洞穴瀑布。水位高时不要勉强，向导能判断当天条件。"
+      },
+      {
+        "id": "majlis-al-jinn",
+        "name": "辛吉洞一带高原",
+        "nameEn": "Selma Plateau sinkholes",
+        "region": "东部 塞勒迈高原",
+        "lat": 22.9,
+        "lng": 59.1,
+        "desc": "石灰岩高原上有巨大的天坑，其中 Majlis al Jinn 深不见底。没有专业装备不要靠近边缘。"
+      }
+    ]
+  },
+  "VU": {
+    "iso2": "VU",
+    "iso3": "VUT",
+    "name": "瓦努阿图",
+    "spots": [
+      {
+        "id": "yasur",
+        "name": "亚苏尔火山",
+        "nameEn": "Mount Yasur",
+        "region": "塔纳岛",
+        "lat": -19.53,
+        "lng": 169.44,
+        "desc": "可以走到火山口边缘看岩浆喷发的活火山。开放等级每天变化，必须听从向导和现场管制。"
+      },
+      {
+        "id": "millenium-cave",
+        "name": "千禧洞穴",
+        "nameEn": "Millennium Cave",
+        "region": "圣埃斯皮里图岛",
+        "lat": -15.4,
+        "lng": 167,
+        "desc": "要溯溪、爬绳才能进入的洞穴系统。体力要求高，雨季水位会让路线关闭。"
+      },
+      {
+        "id": "champagne-beach",
+        "name": "香槟海滩",
+        "nameEn": "Champagne Beach",
+        "region": "圣埃斯皮里图岛",
+        "lat": -15.15,
+        "lng": 167.12,
+        "desc": "气泡从沙里冒出来的白沙滩，名字就来自这种香槟感。工作日比邮轮日安静。"
+      }
+    ]
+  },
+  "KH": {
+    "iso2": "KH",
+    "iso3": "KHM",
+    "name": "柬埔寨",
+    "spots": [
+      {
+        "id": "banteay-chhmar",
+        "name": "班迭奇马",
+        "nameEn": "Banteay Chhmar",
+        "region": "班迭棉吉省",
+        "lat": 14.07,
+        "lng": 103.1,
+        "desc": "吴哥风格的大型寺庙，浮雕里有多臂观音。它远离暹粒的旅行团，现场常常很安静。"
+      },
+      {
+        "id": "kampot-bokor",
+        "name": "贡布与波哥山",
+        "nameEn": "Kampot and Bokor",
+        "region": "贡布省",
+        "lat": 10.62,
+        "lng": 104.03,
+        "desc": "胡椒园、河边老街和山上废弃的法国避暑站叠在同一省。云雾上来时，波哥的空楼非常冷清。"
+      },
+      {
+        "id": "koh-rong-sanloem",
+        "name": "高龙撒冷岛",
+        "nameEn": "Koh Rong Sanloem",
+        "region": "西哈努克外海",
+        "lat": 10.6,
+        "lng": 103.3,
+        "desc": "比高龙岛更慢的小岛，夜里有时能看到荧光浮游。船班受风浪影响，行程不要排太死。"
+      }
+    ]
+  },
+  "TH": {
+    "iso2": "TH",
+    "iso3": "THA",
+    "name": "泰国",
+    "spots": [
+      {
+        "id": "ban-chiang",
+        "name": "班清考古遗址",
+        "nameEn": "Ban Chiang",
+        "region": "乌隆他尼府",
+        "lat": 17.41,
+        "lng": 103.24,
+        "desc": "青铜时代墓地出土彩陶的地方，世界遗产。它远离海滩，却把泰国的时间轴拉得很长。"
+      },
+      {
+        "id": "phu-chi-fa",
+        "name": "普奇法",
+        "nameEn": "Phu Chi Fa",
+        "region": "清莱府",
+        "lat": 19.85,
+        "lng": 100.45,
+        "desc": "泰老边境的山脊，清晨云海铺在山谷里。要早起，冬天尤其冷。"
+      },
+      {
+        "id": "ko-kood",
+        "name": "阁骨岛",
+        "nameEn": "Ko Kood",
+        "region": "达叻府",
+        "lat": 11.65,
+        "lng": 102.55,
+        "desc": "泰国湾东侧较少开发的岛，瀑布和渔村比酒吧街更重要。雨季船班会减少。"
+      }
+    ]
+  },
+  "LA": {
+    "iso2": "LA",
+    "iso3": "LAO",
+    "name": "老挝",
+    "spots": [
+      {
+        "id": "plain-of-jars",
+        "name": "石缸平原",
+        "nameEn": "Plain of Jars",
+        "region": "川圹省",
+        "lat": 19.43,
+        "lng": 103.15,
+        "desc": "高原上散落着巨大石缸，用途仍不完全清楚。部分区域已排雷，只能走标定路线。"
+      },
+      {
+        "id": "nong-khiaw",
+        "name": "琅多一带的南乌河",
+        "nameEn": "Nong Khiaw",
+        "region": "琅勃拉邦省北",
+        "lat": 20.57,
+        "lng": 102.62,
+        "desc": "石灰岩山夹着南乌河，村子贴着河岸。坐船或骑车，都比琅勃拉邦更慢。"
+      },
+      {
+        "id": "wat-phou",
+        "name": "瓦普寺",
+        "nameEn": "Wat Phou",
+        "region": "占巴塞省",
+        "lat": 14.85,
+        "lng": 105.82,
+        "desc": "湄公河西岸的高棉神庙，依山而建。它比吴哥小，却能看见同一文明的另一端。"
+      }
+    ]
+  },
+  "MM": {
+    "iso2": "MM",
+    "iso3": "MMR",
+    "name": "缅甸",
+    "spots": [
+      {
+        "id": "mrauk-u",
+        "name": "妙乌",
+        "nameEn": "Mrauk U",
+        "region": "若开邦",
+        "lat": 20.59,
+        "lng": 93.19,
+        "desc": "若开王国的寺庙城，石塔散在稻田和雾里。进出和开放受当地局势影响，必须先确认安全。"
+      },
+      {
+        "id": "indawgyi",
+        "name": "因道支湖",
+        "nameEn": "Indawgyi Lake",
+        "region": "克钦邦",
+        "lat": 25.1,
+        "lng": 96.3,
+        "desc": "缅甸最大的内陆湖之一，湖心有佛塔，候鸟在浅滩停留。它远离仰光和蒲甘的常规线。"
+      },
+      {
+        "id": "hsipaw",
+        "name": "昔卜",
+        "nameEn": "Hsipaw",
+        "region": "掸邦",
+        "lat": 22.62,
+        "lng": 97.3,
+        "desc": "掸邦的河谷小镇，可以徒步到周边村落。铁路和公路状况会变，行程要留弹性。"
+      }
+    ]
+  },
+  "VN": {
+    "iso2": "VN",
+    "iso3": "VNM",
+    "name": "越南",
+    "spots": [
+      {
+        "id": "ban-gioc",
+        "name": "板约瀑布",
+        "nameEn": "Ban Gioc Waterfall",
+        "region": "高平省",
+        "lat": 22.85,
+        "lng": 106.72,
+        "desc": "中越边境的多级瀑布，竹筏可以靠近水雾。它远离河内，喀斯特山把边境衬得很安静。"
+      },
+      {
+        "id": "pu-luong",
+        "name": "普隆自然保护区",
+        "nameEn": "Pù Luông",
+        "region": "清化省",
+        "lat": 20.45,
+        "lng": 105.2,
+        "desc": "梯田、竹林和吊脚楼组成的保护区，比沙坝少旅行团。雨季路滑，适合住进村里。"
+      },
+      {
+        "id": "phong-nha-alt-son-doong-note",
+        "name": "峰牙己榜的天堂洞",
+        "nameEn": "Paradise Cave, Phong Nha",
+        "region": "广平省",
+        "lat": 17.58,
+        "lng": 106.22,
+        "desc": "石灰岩洞穴里的石笋长廊，木栈道可以走进去很深。它比需要远征的巨型洞穴更容易到达，尺度仍然惊人。"
+      }
+    ]
+  },
+  "KP": {
+    "iso2": "KP",
+    "iso3": "PRK",
+    "name": "朝鲜",
+    "spots": [
+      {
+        "id": "chilbo",
+        "name": "七宝山",
+        "nameEn": "Mount Chilbo",
+        "region": "咸镜北道",
+        "lat": 41,
+        "lng": 129.5,
+        "desc": "东海岸的花岗岩山，峰林和寺院遗迹在同一片景区。外国访客通常只能随指定团队进入。"
+      },
+      {
+        "id": "paektu",
+        "name": "白头山天池",
+        "nameEn": "Heaven Lake, Mount Paektu",
+        "region": "两江道",
+        "lat": 42,
+        "lng": 128.06,
+        "desc": "火山口湖，朝鲜和中国边境共享这片山地。天气决定能不能看见湖面，行程完全由接待方安排。"
+      },
+      {
+        "id": "kaesong-old",
+        "name": "开城历史遗迹",
+        "nameEn": "Historic Monuments of Kaesong",
+        "region": "开城",
+        "lat": 37.97,
+        "lng": 126.55,
+        "desc": "高丽王宫、书院和城门组成的世界遗产。参观须随团，现场讲解以接待安排为准。"
+      }
+    ]
+  },
+  "KR": {
+    "iso2": "KR",
+    "iso3": "KOR",
+    "name": "韩国",
+    "spots": [
+      {
+        "id": "ulsan-bangudae",
+        "name": "蔚山盘龟台岩画",
+        "nameEn": "Bangudae Petroglyphs",
+        "region": "蔚山",
+        "lat": 35.6,
+        "lng": 129.18,
+        "desc": "河谷岩壁上的史前鲸和猎人岩画。水位高时部分画面会没入水中，要看季节。"
+      },
+      {
+        "id": "boseong-tea",
+        "name": "宝城茶园",
+        "nameEn": "Boseong Green Tea Fields",
+        "region": "全罗南道",
+        "lat": 34.72,
+        "lng": 127.08,
+        "desc": "山坡上整齐的绿茶垄，清晨雾还没散时最干净。它比济州更安静，也更接近农业的韩国。"
+      },
+      {
+        "id": "yangdong",
+        "name": "良洞村",
+        "nameEn": "Yangdong Folk Village",
+        "region": "庆尚北道 庆州",
+        "lat": 35.996,
+        "lng": 129.25,
+        "desc": "仍有人居住的两班村落，世界遗产。韩屋、书院和稻田叠在山谷里，请保持安静。"
+      }
+    ]
+  },
+  "MN": {
+    "iso2": "MN",
+    "iso3": "MNG",
+    "name": "蒙古国",
+    "spots": [
+      {
+        "id": "yolyn-am",
+        "name": "约林谷",
+        "nameEn": "Yolyn Am",
+        "region": "南戈壁 古尔班赛汗",
+        "lat": 43.49,
+        "lng": 104.08,
+        "desc": "戈壁里的深峡谷，夏天谷底仍可能留着冰。走在岩壁之间，会忘记外面是沙漠。"
+      },
+      {
+        "id": "khustain",
+        "name": "呼斯台国家公园",
+        "nameEn": "Khustain Nuruu",
+        "region": "中央省",
+        "lat": 47.7,
+        "lng": 105.9,
+        "desc": "普氏野马重新引入的地方，离乌兰巴托不远。清晨和黄昏更容易看见马群。"
+      },
+      {
+        "id": "tsagaan-suvarga",
+        "name": "白塔寺崖",
+        "nameEn": "Tsagaan Suvarga",
+        "region": "东戈壁",
+        "lat": 44.1,
+        "lng": 109,
+        "desc": "被侵蚀成白色层理的崖壁，像一座倒塌的佛塔。它远离乌兰巴托，适合戈壁长线。"
+      }
+    ]
+  },
+  "IN": {
+    "iso2": "IN",
+    "iso3": "IND",
+    "name": "印度",
+    "spots": [
+      {
+        "id": "majuli",
+        "name": "马久利岛",
+        "nameEn": "Majuli",
+        "region": "阿萨姆邦",
+        "lat": 26.95,
+        "lng": 94.17,
+        "desc": "布拉马普特拉河上的大河岛，satra 修道院和面具戏仍在日常里。洪水会改写渡船时间。"
+      },
+      {
+        "id": "hampi-alt-already-famous",
+        "name": "本迪阶梯井与宫殿",
+        "nameEn": "Bundi stepwells and palace",
+        "region": "拉贾斯坦邦 本迪",
+        "lat": 25.44,
+        "lng": 75.64,
+        "desc": "本迪的阶梯井和山坡宫殿比斋浦尔安静。蓝色房子贴着湖，傍晚适合慢慢走。"
+      },
+      {
+        "id": "chopta",
+        "name": "乔普塔",
+        "nameEn": "Chopta",
+        "region": "北阿坎德邦",
+        "lat": 30.49,
+        "lng": 79.22,
+        "desc": "喜马拉雅山腰的草甸基地，可以走到 Tungnath 小庙。冬天积雪，夏天则是花和云。"
+      }
+    ]
+  },
+  "BD": {
+    "iso2": "BD",
+    "iso3": "BGD",
+    "name": "孟加拉国",
+    "spots": [
+      {
+        "id": "sundarbans-bd",
+        "name": "孙德尔本斯孟加拉段",
+        "nameEn": "Sundarbans, Bangladesh",
+        "region": "库尔纳分区",
+        "lat": 22,
+        "lng": 89.5,
+        "desc": "世界最大的红树林，孟加拉虎生活在潮沟之间。坐船进入要许可和向导，潮汐决定航线。"
+      },
+      {
+        "id": "paharpur",
+        "name": "帕哈尔普尔",
+        "nameEn": "Somapura Mahavihara",
+        "region": "瑙冈县",
+        "lat": 25.03,
+        "lng": 88.98,
+        "desc": "古代佛教寺院遗址，十字形基座仍能辨认。它远离达卡，现场很开阔。"
+      },
+      {
+        "id": "srimangal",
+        "name": "斯里蒙戈尔茶园",
+        "nameEn": "Srimangal",
+        "region": "锡尔赫特专区",
+        "lat": 24.31,
+        "lng": 91.73,
+        "desc": "东北部的茶乡，清晨采茶人走进绿垄。附近还有 Lawachara 森林，长臂猿的叫声很特别。"
+      }
+    ]
+  },
+  "BT": {
+    "iso2": "BT",
+    "iso3": "BTN",
+    "name": "不丹",
+    "spots": [
+      {
+        "id": "bumthang",
+        "name": "布姆唐山谷",
+        "nameEn": "Bumthang",
+        "region": "中部",
+        "lat": 27.55,
+        "lng": 90.73,
+        "desc": "四条山谷组成的精神腹地，寺庙和荞麦田在一起。它比帕罗、廷布更慢，也更冷。"
+      },
+      {
+        "id": "phobjikha",
+        "name": "岗提谷",
+        "nameEn": "Phobjikha Valley",
+        "region": "旺杜波德朗",
+        "lat": 27.45,
+        "lng": 90.18,
+        "desc": "黑颈鹤越冬的宽谷，冬天可以看到鹤在田间走。谷地开阔，夜里很冷。"
+      },
+      {
+        "id": "haa",
+        "name": "哈阿山谷",
+        "nameEn": "Haa Valley",
+        "region": "西部",
+        "lat": 27.37,
+        "lng": 89.28,
+        "desc": "靠近边境的高谷，近年才更方便访客进入。村落、寺庙和几乎没有广告的街道是它的全部。"
+      }
+    ]
+  },
+  "NP": {
+    "iso2": "NP",
+    "iso3": "NPL",
+    "name": "尼泊尔",
+    "spots": [
+      {
+        "id": "bandipur",
+        "name": "班迪普尔",
+        "nameEn": "Bandipur",
+        "region": "甘达基省",
+        "lat": 27.94,
+        "lng": 84.41,
+        "desc": "山脊上的纽瓦丽小镇，主街禁止汽车。清晨能看见远处的雪山，巷子里仍是石板。"
+      },
+      {
+        "id": "khaptad",
+        "name": "卡普塔德国家公园",
+        "nameEn": "Khaptad National Park",
+        "region": "远西省",
+        "lat": 29.4,
+        "lng": 81.1,
+        "desc": "西部的高原草甸和杜鹃林，几乎没有旅行团。进出要走几天，适合真正想离开公路的人。"
+      },
+      {
+        "id": "ilam",
+        "name": "伊拉克茶乡",
+        "nameEn": "Ilam",
+        "region": "第一省",
+        "lat": 26.91,
+        "lng": 87.93,
+        "desc": "东部的茶园丘陵，清晨雾停在垄上。它和珠峰线完全不同，节奏接近农业小镇。"
+      }
+    ]
+  },
+  "PK": {
+    "iso2": "PK",
+    "iso3": "PAK",
+    "name": "巴基斯坦",
+    "spots": [
+      {
+        "id": "fairy-meadows",
+        "name": "仙女草甸",
+        "nameEn": "Fairy Meadows",
+        "region": "吉尔吉特-巴尔蒂斯坦",
+        "lat": 35.39,
+        "lng": 74.58,
+        "desc": "南迦帕尔巴特峰脚下的草甸，要坐吉普再徒步上去。夜里能看见整面雪墙。"
+      },
+      {
+        "id": "makli",
+        "name": "马克利墓地",
+        "nameEn": "Makli Necropolis",
+        "region": "信德省 特达",
+        "lat": 24.76,
+        "lng": 67.9,
+        "desc": "巨大的历史墓地，石雕墓室铺满山坡。它靠近卡拉奇，却几乎是另一座石头城。"
+      },
+      {
+        "id": "cholistan",
+        "name": "乔利斯坦沙漠堡垒",
+        "nameEn": "Derawar Fort, Cholistan",
+        "region": "旁遮普省",
+        "lat": 28.77,
+        "lng": 71.33,
+        "desc": "沙漠里的方形堡垒，城墙在热空气里发白。附近还有绿洲和游牧营地。"
+      }
+    ]
+  },
+  "AF": {
+    "iso2": "AF",
+    "iso3": "AFG",
+    "name": "阿富汗",
+    "spots": [
+      {
+        "id": "band-e-amir",
+        "name": "班德阿姆尔湖",
+        "nameEn": "Band-e Amir",
+        "region": "巴米扬省",
+        "lat": 34.84,
+        "lng": 67.23,
+        "desc": "石灰华堤坝隔开的一串蓝色湖泊，是阿富汗第一座国家公园。实地开放完全取决于安全状况。"
+      },
+      {
+        "id": "minaret-jam",
+        "name": "贾姆宣礼塔",
+        "nameEn": "Minaret of Jam",
+        "region": "古尔省",
+        "lat": 34.4,
+        "lng": 64.52,
+        "desc": "深谷里的十二世纪宣礼塔，砖雕仍很清楚。它被列入濒危世界遗产，到达极其困难。"
+      },
+      {
+        "id": "herat-citadel",
+        "name": "赫拉特城堡与老城",
+        "nameEn": "Herat Citadel",
+        "region": "赫拉特省",
+        "lat": 34.34,
+        "lng": 62.19,
+        "desc": "丝路上的西部城市，城堡俯看着蓝色瓷砖的清真寺。任何行程都必须以最新安全评估为前提。"
+      }
+    ]
+  },
+  "TJ": {
+    "iso2": "TJ",
+    "iso3": "TJK",
+    "name": "塔吉克斯坦",
+    "spots": [
+      {
+        "id": "iskanderkul",
+        "name": "伊斯坎德尔湖",
+        "nameEn": "Iskanderkul",
+        "region": "索格特以南山地",
+        "lat": 39.08,
+        "lng": 68.37,
+        "desc": "传说与亚历山大大帝有关的高山湖，水色随光线变化。从杜尚别过去要翻山。"
+      },
+      {
+        "id": "wakhan",
+        "name": "瓦罕走廊",
+        "nameEn": "Wakhan Corridor",
+        "region": "戈尔诺-巴达赫尚",
+        "lat": 37,
+        "lng": 72.5,
+        "desc": "帕米尔南侧的狭长谷地，阿富汗就在河对岸。村落、牦牛和极高的天空构成全部。"
+      },
+      {
+        "id": "sarazm",
+        "name": "萨拉子目",
+        "nameEn": "Sarazm",
+        "region": "索格特州 片吉肯特",
+        "lat": 39.51,
+        "lng": 67.46,
+        "desc": "中亚最古老的定居遗址之一，世界遗产。它不大，却把塔吉克的时间拉到青铜时代。"
+      }
+    ]
+  },
+  "KG": {
+    "iso2": "KG",
+    "iso3": "KGZ",
+    "name": "吉尔吉斯斯坦",
+    "spots": [
+      {
+        "id": "song-kul",
+        "name": "松克尔湖",
+        "nameEn": "Song-Köl",
+        "region": "纳伦州",
+        "lat": 41.85,
+        "lng": 75.15,
+        "desc": "高山牧场上的湖，夏天毡房营地就扎在岸边。夜里冷，马比汽车更常见。"
+      },
+      {
+        "id": "altyn-arashan",
+        "name": "阿尔滕阿拉善",
+        "nameEn": "Altyn Arashan",
+        "region": "伊塞克湖州",
+        "lat": 42.4,
+        "lng": 78.6,
+        "desc": "卡拉科尔背后的温泉山谷，要坐旧卡车或走路进去。雪峰就在谷底抬头的地方。"
+      },
+      {
+        "id": "tash-rabat",
+        "name": "塔什拉巴特",
+        "nameEn": "Tash Rabat",
+        "region": "纳伦州",
+        "lat": 40.82,
+        "lng": 75.29,
+        "desc": "丝路上的石砌商队驿站，藏在高原峡谷里。它远离比什凯克，风很大。"
+      }
+    ]
+  },
+  "TM": {
+    "iso2": "TM",
+    "iso3": "TKM",
+    "name": "土库曼斯坦",
+    "spots": [
+      {
+        "id": "darvaza",
+        "name": "达尔瓦扎天然气坑",
+        "nameEn": "Darvaza Gas Crater",
+        "region": "卡拉库姆沙漠",
+        "lat": 40.25,
+        "lng": 58.44,
+        "desc": "燃烧了几十年的沙漠气坑，夜里像一口火井。官方曾讨论关闭，出发前要确认是否还能靠近。"
+      },
+      {
+        "id": "yangykala",
+        "name": "扬吉卡拉峡谷",
+        "nameEn": "Yangykala Canyon",
+        "region": "巴尔坎州",
+        "lat": 40.45,
+        "lng": 55.1,
+        "desc": "红白相间的沉积岩峡谷，傍晚颜色最分层。它远离阿什哈巴德，需要四驱和向导。"
+      },
+      {
+        "id": "merv",
+        "name": "梅尔夫",
+        "nameEn": "Ancient Merv",
+        "region": "马雷州",
+        "lat": 37.66,
+        "lng": 62.19,
+        "desc": "丝路上的绿洲古城遗址，泥砖城墙一层叠一层。世界遗产，现场非常开阔。"
+      }
+    ]
+  },
+  "IR": {
+    "iso2": "IR",
+    "iso3": "IRN",
+    "name": "伊朗",
+    "spots": [
+      {
+        "id": "kaluts",
+        "name": "卢特荒漠卡鲁茨",
+        "nameEn": "Kaluts of Lut Desert",
+        "region": "克尔曼省",
+        "lat": 30.5,
+        "lng": 58.5,
+        "desc": "风蚀成城堡状的雅丹地貌，世界遗产。白天极热，夜里却冷，必须有向导和补给。"
+      },
+      {
+        "id": "masuleh",
+        "name": "马苏莱",
+        "nameEn": "Masuleh",
+        "region": "吉兰省",
+        "lat": 37.16,
+        "lng": 48.99,
+        "desc": "屋顶就是上一家院子的山村，雾常停在巷子里。它和伊斯法罕的广场完全不同。"
+      },
+      {
+        "id": "kandovan",
+        "name": "坎多万",
+        "nameEn": "Kandovan",
+        "region": "东阿塞拜疆省",
+        "lat": 37.79,
+        "lng": 46.25,
+        "desc": "火山凝灰岩里挖出来的村落，有人仍住在岩屋里。冬天雪盖住锥形岩柱，画面非常特别。"
+      }
+    ]
+  },
+  "SY": {
+    "iso2": "SY",
+    "iso3": "SYR",
+    "name": "叙利亚",
+    "spots": [
+      {
+        "id": "krak-des-chevaliers",
+        "name": "骑士堡",
+        "nameEn": "Krak des Chevaliers",
+        "region": "霍姆斯省",
+        "lat": 34.76,
+        "lng": 36.29,
+        "desc": "十字军城堡的代表，回廊和城墙仍能看出防御层次。实地开放取决于安全与文物状况。"
+      },
+      {
+        "id": "maaloula",
+        "name": "马卢拉",
+        "nameEn": "Maaloula",
+        "region": "大马士革农村省",
+        "lat": 33.84,
+        "lng": 36.55,
+        "desc": "仍有人说阿拉米语的山村，修道院嵌在崖壁上。它靠近大马士革，却像另一段时间。"
+      },
+      {
+        "id": "bosra",
+        "name": "布斯拉",
+        "nameEn": "Bosra",
+        "region": "德拉省",
+        "lat": 32.52,
+        "lng": 36.48,
+        "desc": "保存极好的罗马剧场，黑色玄武岩座位几乎完整。南部的局势使行程必须格外谨慎。"
+      }
+    ]
+  },
+  "AM": {
+    "iso2": "AM",
+    "iso3": "ARM",
+    "name": "亚美尼亚",
+    "spots": [
+      {
+        "id": "noravank",
+        "name": "诺拉万克修道院",
+        "nameEn": "Noravank",
+        "region": "瓦约茨佐尔",
+        "lat": 39.68,
+        "lng": 45.23,
+        "desc": "红色峡谷里的修道院，两层教堂靠外侧窄梯相连。傍晚岩壁和石头几乎同色。"
+      },
+      {
+        "id": "tatev",
+        "name": "塔泰夫修道院",
+        "nameEn": "Tatev Monastery",
+        "region": "休尼克省",
+        "lat": 39.38,
+        "lng": 46.25,
+        "desc": "峡谷边缘的修道院，可以坐长距离缆车过去。风大时缆车会停，改走盘山路。"
+      },
+      {
+        "id": "khndzoresk",
+        "name": "亨佐雷斯克洞穴村",
+        "nameEn": "Khndzoresk",
+        "region": "休尼克省",
+        "lat": 39.51,
+        "lng": 46.43,
+        "desc": "从前的人住在崖壁洞穴里，现在留下吊桥和空穴。它比修道院更野，也更少人。"
+      }
+    ]
+  },
+  "SE": {
+    "iso2": "SE",
+    "iso3": "SWE",
+    "name": "瑞典",
+    "spots": [
+      {
+        "id": "gota-canal-lock",
+        "name": "约塔运河船闸村",
+        "nameEn": "Göta Canal lock villages",
+        "region": "东约特兰 / 西约特兰",
+        "lat": 58.5,
+        "lng": 15.5,
+        "desc": "横穿瑞典的运河，船闸旁的小镇节奏很慢。夏天坐船或骑车，比只停斯德哥尔摩更能看见内陆。"
+      },
+      {
+        "id": "hoga-kusten",
+        "name": "高海岸",
+        "nameEn": "High Coast",
+        "region": "西诺尔兰",
+        "lat": 63,
+        "lng": 18.4,
+        "desc": "冰后期地壳抬升形成的海岸，世界遗产。步道可以走到悬崖和渔村，夏天昼极长。"
+      },
+      {
+        "id": "abisko-alt-nikkaluokta",
+        "name": "尼卡卢奥克塔与国王小径北口",
+        "nameEn": "Nikkaluokta",
+        "region": "拉普兰",
+        "lat": 67.85,
+        "lng": 19,
+        "desc": "进入瑞典最高峰地区的门户村落。它比阿比斯库更接近萨米牧区和真正的山径起点。"
+      }
+    ]
+  },
+  "BY": {
+    "iso2": "BY",
+    "iso3": "BLR",
+    "name": "白俄罗斯",
+    "spots": [
+      {
+        "id": "mir-alt-nesvizh",
+        "name": "涅斯维日城堡",
+        "nameEn": "Nesvizh Castle",
+        "region": "明斯克州",
+        "lat": 53.22,
+        "lng": 26.69,
+        "desc": "拉济维乌家族的宫殿城堡，湖和公园围着主体建筑。它和米尔城堡可以排成同一天。"
+      },
+      {
+        "id": "braslav",
+        "name": "布拉斯拉夫湖群",
+        "nameEn": "Braslav Lakes",
+        "region": "维捷布斯克州",
+        "lat": 55.64,
+        "lng": 27.04,
+        "desc": "北部的湖区国家公园，适合划船和看鸟。它远离明斯克，夏天是本地人的度假地。"
+      },
+      {
+        "id": "belovezhskaya-by",
+        "name": "别洛韦日森林白俄段",
+        "nameEn": "Belovezhskaya Pushcha",
+        "region": "布列斯特州",
+        "lat": 52.57,
+        "lng": 23.8,
+        "desc": "欧洲原始森林的一部分，欧洲野牛在保护地里生活。参观路线以公园安排为准。"
+      }
+    ]
+  },
+  "UA": {
+    "iso2": "UA",
+    "iso3": "UKR",
+    "name": "乌克兰",
+    "spots": [
+      {
+        "id": "kamianets",
+        "name": "卡缅涅茨-波多利斯基",
+        "nameEn": "Kamianets-Podilskyi",
+        "region": "赫梅利尼茨基州",
+        "lat": 48.68,
+        "lng": 26.58,
+        "desc": "峡谷环绕的城堡老城，石桥把要塞和城区连起来。它远离基辅，却是西部最完整的中世纪画面之一。"
+      },
+      {
+        "id": "tustan",
+        "name": "图斯坦要塞遗址",
+        "nameEn": "Tustan",
+        "region": "利沃夫州",
+        "lat": 49.2,
+        "lng": 23.4,
+        "desc": "喀尔巴阡山前的岩石要塞，木结构曾嵌在巨石上。现在留下洞穴和复原模型。"
+      },
+      {
+        "id": "synevyr",
+        "name": "西内维尔湖",
+        "nameEn": "Synevyr Lake",
+        "region": "外喀尔巴阡州",
+        "lat": 48.62,
+        "lng": 23.68,
+        "desc": "喀尔巴阡山里的高山湖，云杉围着水面。冬天结冰，夏天适合慢慢走环湖路。"
+      }
+    ]
+  },
+  "PL": {
+    "iso2": "PL",
+    "iso3": "POL",
+    "name": "波兰",
+    "spots": [
+      {
+        "id": "zalipie",
+        "name": "扎利皮埃彩绘村",
+        "nameEn": "Zalipie",
+        "region": "小波兰省",
+        "lat": 50.23,
+        "lng": 21.05,
+        "desc": "村民把花绘在屋墙、井台和狗屋上。它不是主题公园，而是仍在继续的乡村手艺。"
+      },
+      {
+        "id": "krzemionki",
+        "name": "克热米翁基燧石矿",
+        "nameEn": "Krzemionki",
+        "region": "圣十字省",
+        "lat": 50.97,
+        "lng": 21.5,
+        "desc": "新石器时代的地下燧石矿，可以随导览走进矿道。世界遗产，现场非常安静。"
+      },
+      {
+        "id": "bieszczady",
+        "name": "别什查迪山地",
+        "nameEn": "Bieszczady",
+        "region": "喀尔巴阡山东南",
+        "lat": 49.15,
+        "lng": 22.6,
+        "desc": "波兰东南角的空旷山地，草甸叫 połonina。秋天颜色很好，夜里几乎没有城市光。"
+      }
+    ]
+  },
+  "AT": {
+    "iso2": "AT",
+    "iso3": "AUT",
+    "name": "奥地利",
+    "spots": [
+      {
+        "id": "hallstatt-alt-gosausee",
+        "name": "戈绍湖",
+        "nameEn": "Gosausee",
+        "region": "上奥地利",
+        "lat": 47.53,
+        "lng": 13.5,
+        "desc": "达赫施泰因脚下的湖，冰川倒影比大厅施塔特更少旅行团。清晨水面最平。"
+      },
+      {
+        "id": "wachau-spitz",
+        "name": "瓦豪河谷施皮茨",
+        "nameEn": "Spitz, Wachau",
+        "region": "下奥地利",
+        "lat": 48.35,
+        "lng": 15.41,
+        "desc": "多瑙河转弯处的葡萄园小镇，杏花和石头台阶是春天的记号。坐船比开车更能看见河谷。"
+      },
+      {
+        "id": "seewinkel",
+        "name": "塞文克尔盐沼",
+        "nameEn": "Seewinkel",
+        "region": "布尔根兰",
+        "lat": 47.75,
+        "lng": 16.8,
+        "desc": "奥匈边境的盐沼和芦苇湖，候鸟很多。自行车道平坦，和阿尔卑斯完全不同。"
+      }
+    ]
+  },
+  "HU": {
+    "iso2": "HU",
+    "iso3": "HUN",
+    "name": "匈牙利",
+    "spots": [
+      {
+        "id": "holloko",
+        "name": "霍洛克",
+        "nameEn": "Hollókő",
+        "region": "诺格拉德州",
+        "lat": 47.998,
+        "lng": 19.58,
+        "desc": "保存完整的帕洛茨村落，世界遗产。复活节的传统服饰仍会出现，平时则适合看木屋结构。"
+      },
+      {
+        "id": "hortobagy",
+        "name": "霍尔托巴吉",
+        "nameEn": "Hortobágy",
+        "region": "豪伊杜-比豪尔州",
+        "lat": 47.58,
+        "lng": 21.15,
+        "desc": "大平原上的牧场国家公园，九孔桥和灰牛是标志。骑马表演之外，真正好看的是开阔的地平线。"
+      },
+      {
+        "id": "tapolca-lake-cave",
+        "name": "陶波尔曹湖洞",
+        "nameEn": "Tapolca Lake Cave",
+        "region": "维斯普雷姆州",
+        "lat": 46.88,
+        "lng": 17.44,
+        "desc": "可以坐船进入的地下湖洞，水面就在小镇下面。它比巴拉顿湖岸更凉快、也更意外。"
+      }
+    ]
+  },
+  "MD": {
+    "iso2": "MD",
+    "iso3": "MDA",
+    "name": "摩尔多瓦",
+    "spots": [
+      {
+        "id": "orheiul-vechi",
+        "name": "旧奥尔海伊",
+        "nameEn": "Orheiul Vechi",
+        "region": "奥尔海伊区",
+        "lat": 47.3,
+        "lng": 28.97,
+        "desc": "河谷悬崖上的修道院和洞穴教堂。从基希讷乌过去不远，却像走进另一层时间。"
+      },
+      {
+        "id": "cricova-alt-milestii",
+        "name": "米列什蒂米奇酒窖",
+        "nameEn": "Mileștii Mici",
+        "region": "亚洛韦尼区",
+        "lat": 46.92,
+        "lng": 28.8,
+        "desc": "巨大的地下酒窖网络，要坐车在巷道里穿行。品酒之外，尺度本身就很惊人。"
+      },
+      {
+        "id": "tipova",
+        "name": "蒂波瓦修道院",
+        "nameEn": "Țipova Monastery",
+        "region": "雷济纳区",
+        "lat": 47.6,
+        "lng": 28.97,
+        "desc": "德涅斯特河岸岩壁上的洞穴修道院。路不好找，到了却能看见河湾和石阶。"
+      }
+    ]
+  },
+  "RO": {
+    "iso2": "RO",
+    "iso3": "ROU",
+    "name": "罗马尼亚",
+    "spots": [
+      {
+        "id": "viscri",
+        "name": "维斯克里斯",
+        "nameEn": "Viscri",
+        "region": "布拉索夫县",
+        "lat": 46.05,
+        "lng": 25.1,
+        "desc": "特兰西瓦尼亚的萨克森村落， fortified church 和土路还在。马车比汽车更常见。"
+      },
+      {
+        "id": "turda-salt",
+        "name": "图尔达盐矿",
+        "nameEn": "Salina Turda",
+        "region": "克卢日县",
+        "lat": 46.59,
+        "lng": 23.79,
+        "desc": "废弃盐矿改成的地下空间，有湖、摩天轮和回声大厅。它离克卢日不远，却完全是地下世界。"
+      },
+      {
+        "id": "danube-delta-maliuc",
+        "name": "多瑙河三角洲水道",
+        "nameEn": "Danube Delta channels",
+        "region": "图尔恰县",
+        "lat": 45.17,
+        "lng": 29.1,
+        "desc": "欧洲最大的湿地三角洲之一，坐船进芦苇荡看鹈鹕。村子贴着水道，公路到不了所有地方。"
+      }
+    ]
+  },
+  "LT": {
+    "iso2": "LT",
+    "iso3": "LTU",
+    "name": "立陶宛",
+    "spots": [
+      {
+        "id": "curonian-nida",
+        "name": "尼达与沙丘",
+        "nameEn": "Nida dunes",
+        "region": "库尔斯沙嘴",
+        "lat": 55.3,
+        "lng": 21,
+        "desc": "沙嘴上的渔村和移动沙丘，托马斯·曼曾在此写作。风大，沙会改变小路。"
+      },
+      {
+        "id": "kernave",
+        "name": "凯尔纳韦",
+        "nameEn": "Kernavė",
+        "region": "维尔纽斯附近",
+        "lat": 54.88,
+        "lng": 24.85,
+        "desc": "内里斯河边的古丘遗址，世界遗产。傍晚土丘的剪影比任何复原图都清楚。"
+      },
+      {
+        "id": "pazaislis",
+        "name": "帕扎伊斯利斯修道院",
+        "nameEn": "Pažaislis Monastery",
+        "region": "考纳斯",
+        "lat": 54.88,
+        "lng": 24.02,
+        "desc": "考纳斯潟湖边的巴洛克修道院，红色穹顶非常醒目。它比老城更安静，适合留一个下午。"
+      }
+    ]
+  },
+  "LV": {
+    "iso2": "LV",
+    "iso3": "LVA",
+    "name": "拉脱维亚",
+    "spots": [
+      {
+        "id": "kap-kolka",
+        "name": "科尔卡角",
+        "nameEn": "Cape Kolka",
+        "region": "库尔兰",
+        "lat": 57.76,
+        "lng": 22.6,
+        "desc": "波罗的海和里加湾相遇的岬角，风把沙子和松树都吹向一边。它是拉脱维亚最空的一段海岸。"
+      },
+      {
+        "id": "gauja-gutmanis",
+        "name": "古特马尼斯洞穴",
+        "nameEn": "Gūtmaņa Cave",
+        "region": "高雅国家公园",
+        "lat": 57.18,
+        "lng": 24.85,
+        "desc": "砂岩洞壁上刻满几百年的名字。旁边就是图拉伊达城堡和河谷步道。"
+      },
+      {
+        "id": "kuldiga",
+        "name": "库尔迪加",
+        "nameEn": "Kuldīga",
+        "region": "库尔兰",
+        "lat": 56.97,
+        "lng": 21.97,
+        "desc": "文塔河上有欧洲较宽的天然瀑布之一，老城木屋还在。春天鱼会试图跳上瀑布。"
+      }
+    ]
+  },
+  "EE": {
+    "iso2": "EE",
+    "iso3": "EST",
+    "name": "爱沙尼亚",
+    "spots": [
+      {
+        "id": "lahemaa",
+        "name": "拉赫玛国家公园",
+        "nameEn": "Lahemaa National Park",
+        "region": "北部",
+        "lat": 59.55,
+        "lng": 25.8,
+        "desc": "庄园、沼泽木栈道和海岸村落在同一座公园。从塔林过去不远，却完全是森林和海。"
+      },
+      {
+        "id": "kihnu",
+        "name": "基赫努岛",
+        "nameEn": "Kihnu Island",
+        "region": "波罗的海",
+        "lat": 58.13,
+        "lng": 24,
+        "desc": "岛上女性仍穿条纹裙，文化空间被列入非遗。渡轮班次有限，岛上适合骑车。"
+      },
+      {
+        "id": "mukri-bog",
+        "name": "穆克里沼泽",
+        "nameEn": "Mukri Bog",
+        "region": "中部",
+        "lat": 58.75,
+        "lng": 24.95,
+        "desc": "木栈道穿过高位沼泽，秋天浆果和颜色都很好。它比城市景点更能说明爱沙尼亚的湿地。"
+      }
+    ]
+  },
+  "DE": {
+    "iso2": "DE",
+    "iso3": "DEU",
+    "name": "德国",
+    "spots": [
+      {
+        "id": "bastei",
+        "name": "巴斯泰石林",
+        "nameEn": "Bastei",
+        "region": "萨克森瑞士",
+        "lat": 50.96,
+        "lng": 14.07,
+        "desc": "易北河边的砂岩柱和石桥，清晨雾还在谷底时最干净。它离德累斯顿不远，却完全是山地。"
+      },
+      {
+        "id": "spreewald",
+        "name": "施普雷瓦尔德",
+        "nameEn": "Spreewald",
+        "region": "勃兰登堡",
+        "lat": 51.88,
+        "lng": 14.03,
+        "desc": "柏林东南的水网森林，可以坐平底船穿过村落。索布人的双语路牌还在。"
+      },
+      {
+        "id": "monschau",
+        "name": "蒙绍",
+        "nameEn": "Monschau",
+        "region": "北莱茵-威斯特法伦",
+        "lat": 50.55,
+        "lng": 6.24,
+        "desc": "埃菲尔山里的木筋屋小镇，鲁尔河从屋脚下流过。冬天圣诞市集很挤，春天则适合走路。"
+      }
+    ]
+  },
+  "BG": {
+    "iso2": "BG",
+    "iso3": "BGR",
+    "name": "保加利亚",
+    "spots": [
+      {
+        "id": "belogradchik",
+        "name": "贝洛格拉奇克岩",
+        "nameEn": "Belogradchik Rocks",
+        "region": "维丁州",
+        "lat": 43.62,
+        "lng": 22.68,
+        "desc": "红色砂岩被侵蚀成人和动物的形状，要塞就建在岩缝里。傍晚颜色最深。"
+      },
+      {
+        "id": "perperikon",
+        "name": "佩尔佩里孔",
+        "nameEn": "Perperikon",
+        "region": "克尔贾利州",
+        "lat": 41.72,
+        "lng": 25.47,
+        "desc": "色雷斯人的岩石圣城，祭坛和台阶刻在山顶。它远离索非亚，现场风很大。"
+      },
+      {
+        "id": "rila-lakes-alt-seven",
+        "name": "皮林高山草甸",
+        "nameEn": "Pirin high meadows",
+        "region": "皮林山",
+        "lat": 41.77,
+        "lng": 23.4,
+        "desc": "除了里拉修道院，皮林的冰斗湖和草甸更适合走路。夏天野花开，秋天则很空。"
+      }
+    ]
+  },
+  "GR": {
+    "iso2": "GR",
+    "iso3": "GRC",
+    "name": "希腊",
+    "spots": [
+      {
+        "id": "monemvasia",
+        "name": "莫奈姆瓦夏",
+        "nameEn": "Monemvasia",
+        "region": "伯罗奔尼撒",
+        "lat": 36.69,
+        "lng": 23.06,
+        "desc": "连着大陆的岩石岛城，巷子里几乎没有汽车。上城废墟可以看见爱琴海，傍晚石头变暖。"
+      },
+      {
+        "id": "meteora-alt-zagori",
+        "name": "扎戈里石桥村",
+        "nameEn": "Zagori stone villages",
+        "region": "伊庇鲁斯",
+        "lat": 39.9,
+        "lng": 20.7,
+        "desc": "品都斯山里的石桥和石板村，维科斯峡谷就在旁边。它和圣托里尼完全不是同一种希腊。"
+      },
+      {
+        "id": "naxos-mountain",
+        "name": "纳克索斯山地村",
+        "nameEn": "Naxos mountain villages",
+        "region": "基克拉泽斯",
+        "lat": 37.08,
+        "lng": 25.48,
+        "desc": "离开沙滩之后，纳克索斯内陆有大理石村和橄榄林。巴士班次少，适合住一晚。"
+      }
+    ]
+  },
+  "TR": {
+    "iso2": "TR",
+    "iso3": "TUR",
+    "name": "土耳其",
+    "spots": [
+      {
+        "id": "ani",
+        "name": "阿尼遗址",
+        "nameEn": "Ani",
+        "region": "卡尔斯省",
+        "lat": 40.51,
+        "lng": 43.57,
+        "desc": "亚美尼亚中世纪都城的废墟，教堂立在边境峡谷边。风很大，现场几乎没有遮挡。"
+      },
+      {
+        "id": "sumela",
+        "name": "苏美拉修道院",
+        "nameEn": "Sumela Monastery",
+        "region": "特拉布宗省",
+        "lat": 40.69,
+        "lng": 39.66,
+        "desc": "嵌在黑海山地崖壁上的修道院。修复期间开放区域会变，上山的路在森林里。"
+      },
+      {
+        "id": "halfeti",
+        "name": "哈尔费蒂",
+        "nameEn": "Halfeti",
+        "region": "尚勒乌尔法省",
+        "lat": 37.25,
+        "lng": 37.87,
+        "desc": "幼发拉底河水库淹没后留下的半沉小镇，只能坐船看旧宣礼塔。黑玫瑰是本地的记号。"
+      }
+    ]
+  },
+  "AL": {
+    "iso2": "AL",
+    "iso3": "ALB",
+    "name": "阿尔巴尼亚",
+    "spots": [
+      {
+        "id": "theth",
+        "name": "塞斯村",
+        "nameEn": "Theth",
+        "region": "北部阿尔卑斯",
+        "lat": 42.39,
+        "lng": 19.77,
+        "desc": "锁在山谷里的石屋村，教堂和防御塔还在。进出山路弯多，适合住下再走路。"
+      },
+      {
+        "id": "gjirokaster-alt-benja",
+        "name": "本雅温泉与佩尔梅特",
+        "nameEn": "Bënjë thermal baths",
+        "region": "吉诺卡斯特附近",
+        "lat": 40.25,
+        "lng": 20.4,
+        "desc": "奥斯曼石桥边的河岸温泉，山谷很窄。它比南岸海滩更接近内陆的阿尔巴尼亚。"
+      },
+      {
+        "id": "karavasta",
+        "name": "卡拉瓦斯塔潟湖",
+        "nameEn": "Karavasta Lagoon",
+        "region": "费里附近",
+        "lat": 40.93,
+        "lng": 19.5,
+        "desc": "亚得里亚岸的潟湖，卷羽鹈鹕在此繁殖。观鸟屋和土路构成全部设施。"
+      }
+    ]
+  },
+  "HR": {
+    "iso2": "HR",
+    "iso3": "HRV",
+    "name": "克罗地亚",
+    "spots": [
+      {
+        "id": "lastovo",
+        "name": "拉斯托沃岛",
+        "nameEn": "Lastovo",
+        "region": "达尔马提亚外岛",
+        "lat": 42.77,
+        "lng": 16.9,
+        "desc": "被划为自然公园的外岛，夜里光污染很少。渡轮比赫瓦尔少，村子仍按渔岛节奏生活。"
+      },
+      {
+        "id": "motovun",
+        "name": "莫托文",
+        "nameEn": "Motovun",
+        "region": "伊斯特拉",
+        "lat": 45.34,
+        "lng": 13.83,
+        "desc": "山丘上的中世纪小镇，周围是松露林和葡萄园。它和亚得里亚海滨完全不同。"
+      },
+      {
+        "id": "telascica",
+        "name": "特拉什契察",
+        "nameEn": "Telašćica",
+        "region": "杜吉岛",
+        "lat": 43.89,
+        "lng": 15.17,
+        "desc": "悬崖、盐湖和海湾组成的自然公园。从扎达尔坐船过去，适合走路而不是赶景点。"
+      }
+    ]
+  },
+  "CH": {
+    "iso2": "CH",
+    "iso3": "CHE",
+    "name": "瑞士",
+    "spots": [
+      {
+        "id": "creux-du-van",
+        "name": "克勒迪旺",
+        "nameEn": "Creux du Van",
+        "region": "纳沙泰尔州",
+        "lat": 46.93,
+        "lng": 6.73,
+        "desc": "侏罗山里的巨大冰斗，岩壁围成半圆。步道可以走到边缘，风大时要远离崖边。"
+      },
+      {
+        "id": "seealpsee",
+        "name": "塞阿尔卑湖",
+        "nameEn": "Seealpsee",
+        "region": "阿彭策尔",
+        "lat": 47.27,
+        "lng": 9.4,
+        "desc": "森蒂斯峰下的高山湖，木屋和牛铃构成全部声音。缆车或徒步都能到达。"
+      },
+      {
+        "id": "lavaux-alt-already",
+        "name": "瓦尔贝莱村",
+        "nameEn": "Vallée de Joux",
+        "region": "沃州",
+        "lat": 46.62,
+        "lng": 6.28,
+        "desc": "侏罗山里的钟表谷，湖和牧场比日内瓦湖安静。冬天可以越野滑雪，夏天适合走路。"
+      }
+    ]
+  },
+  "LU": {
+    "iso2": "LU",
+    "iso3": "LUX",
+    "name": "卢森堡",
+    "spots": [
+      {
+        "id": "mullerthal",
+        "name": "米勒塔尔小瑞士",
+        "nameEn": "Mullerthal Trail",
+        "region": "东部",
+        "lat": 49.78,
+        "lng": 6.35,
+        "desc": "砂岩峡谷、树根和湿滑石阶组成的步道网。它让人忘记这个国家有多小。"
+      },
+      {
+        "id": "beaufort-castle",
+        "name": "博福尔城堡",
+        "nameEn": "Beaufort Castle",
+        "region": "东部",
+        "lat": 49.83,
+        "lng": 6.29,
+        "desc": "中世纪废墟和旁边的文艺复兴小城堡叠在一起。游客比首都要塞少。"
+      },
+      {
+        "id": "esch-belval",
+        "name": "贝尔瓦尔高炉",
+        "nameEn": "Belval blast furnaces",
+        "region": "埃施",
+        "lat": 49.5,
+        "lng": 5.95,
+        "desc": "钢铁厂改成的大学与文化区，高炉骨架还在。它是卢森堡工业史最清楚的现场。"
+      }
+    ]
+  },
+  "BE": {
+    "iso2": "BE",
+    "iso3": "BEL",
+    "name": "比利时",
+    "spots": [
+      {
+        "id": "doel",
+        "name": "杜尔村",
+        "nameEn": "Doel",
+        "region": "东佛兰德",
+        "lat": 51.31,
+        "lng": 4.26,
+        "desc": "安特卫普港扩张后几乎被放弃的村庄，街头艺术覆盖空屋。它冷清，却非常真实。"
+      },
+      {
+        "id": "bouillon",
+        "name": "布永城堡",
+        "nameEn": "Bouillon Castle",
+        "region": "瓦隆 卢森堡省",
+        "lat": 49.79,
+        "lng": 5.07,
+        "desc": "塞穆瓦河湾上的中世纪城堡，河谷适合走路。它远离布鲁塞尔的广场。"
+      },
+      {
+        "id": "bokrijk",
+        "name": "博克赖克露天博物馆",
+        "nameEn": "Bokrijk",
+        "region": "林堡省",
+        "lat": 50.95,
+        "lng": 5.42,
+        "desc": "从各地迁来的农舍和工坊组成的露天馆。它比布鲁日更能说明佛兰德乡村从前怎么生活。"
+      }
+    ]
+  },
+  "NL": {
+    "iso2": "NL",
+    "iso3": "NLD",
+    "name": "荷兰",
+    "spots": [
+      {
+        "id": "schokland",
+        "name": "斯霍克兰",
+        "nameEn": "Schokland",
+        "region": "弗莱福兰",
+        "lat": 52.64,
+        "lng": 5.77,
+        "desc": "从前的岛，围海之后变成陆地。教堂和博物馆站在圩田上，世界遗产，却很少人专程来。"
+      },
+      {
+        "id": "weerribben",
+        "name": "韦里本-维登",
+        "nameEn": "Weerribben-Wieden",
+        "region": "上艾瑟尔",
+        "lat": 52.78,
+        "lng": 5.95,
+        "desc": "芦苇收割留下的水道国家公园，可以划独木舟。清晨雾停在水面上。"
+      },
+      {
+        "id": "bourtange",
+        "name": "堡坦格要塞",
+        "nameEn": "Fort Bourtange",
+        "region": "格罗宁根",
+        "lat": 53.01,
+        "lng": 7.19,
+        "desc": "星形要塞村，城墙和护城河几乎完整。它靠近德国边境，安静得像模型。"
+      }
+    ]
+  },
+  "PT": {
+    "iso2": "PT",
+    "iso3": "PRT",
+    "name": "葡萄牙",
+    "spots": [
+      {
+        "id": "monsanto",
+        "name": "蒙桑托巨石村",
+        "nameEn": "Monsanto",
+        "region": "布朗库堡区",
+        "lat": 40.04,
+        "lng": -7.11,
+        "desc": "房子嵌在花岗岩巨石之间，有的屋顶就是石头本身。它远离里斯本，风从高原上过来。"
+      },
+      {
+        "id": "fanal",
+        "name": "法纳尔月桂森林",
+        "nameEn": "Fanal Forest",
+        "region": "马德拉岛",
+        "lat": 32.81,
+        "lng": -17.14,
+        "desc": "马德拉高地上的古老月桂树，雾常年不散。世界遗产，走路要防滑。"
+      },
+      {
+        "id": "ponta-da-piedade",
+        "name": "皮耶达德角",
+        "nameEn": "Ponta da Piedade",
+        "region": "阿尔加维 拉各斯",
+        "lat": 37.08,
+        "lng": -8.67,
+        "desc": "金色石灰岩被海蚀成拱门和柱。清晨或坐小船看，比正午的观景台更干净。"
+      }
+    ]
+  },
+  "ES": {
+    "iso2": "ES",
+    "iso3": "ESP",
+    "name": "西班牙",
+    "spots": [
+      {
+        "id": "las-medulas",
+        "name": "拉斯梅杜拉斯",
+        "nameEn": "Las Médulas",
+        "region": "莱昂省",
+        "lat": 42.46,
+        "lng": -6.76,
+        "desc": "罗马人用水力开采金矿留下的红色山体。步道可以走进洞穴和观景台，世界遗产。"
+      },
+      {
+        "id": "alquezar",
+        "name": "阿尔克萨尔",
+        "nameEn": "Alquézar",
+        "region": "韦斯卡省",
+        "lat": 42.17,
+        "lng": 0.02,
+        "desc": "峡谷边的石头村，步道贴着岩壁走。它在比利牛斯山前，夏天比海岸凉快。"
+      },
+      {
+        "id": "cabo-ortegal",
+        "name": "奥特加尔角",
+        "nameEn": "Cabo Ortegal",
+        "region": "加利西亚",
+        "lat": 43.77,
+        "lng": -7.87,
+        "desc": "西班牙北岸的悬崖岬角，大西洋在下面碎开。它比圣地亚哥更野，风也更大。"
+      }
+    ]
+  },
+  "IE": {
+    "iso2": "IE",
+    "iso3": "IRL",
+    "name": "爱尔兰",
+    "spots": [
+      {
+        "id": "skellig",
+        "name": "斯凯利格迈克尔",
+        "nameEn": "Skellig Michael",
+        "region": "凯里郡外海",
+        "lat": 51.77,
+        "lng": -10.54,
+        "desc": "大西洋上的修道院岛，石阶直上鸟岛。船班完全看海况，登陆人数受限制。"
+      },
+      {
+        "id": "slieve-league",
+        "name": "斯利夫利格悬崖",
+        "nameEn": "Sliabh Liag",
+        "region": "多尼戈尔郡",
+        "lat": 54.63,
+        "lng": -8.68,
+        "desc": "比莫赫悬崖更少人的海崖，步道贴着边缘。风大时不要靠近没有护栏的地方。"
+      },
+      {
+        "id": "newgrange-alt-loughcrew",
+        "name": "洛夫克鲁石冢",
+        "nameEn": "Loughcrew Cairns",
+        "region": "米斯郡",
+        "lat": 53.74,
+        "lng": -7.11,
+        "desc": "山丘上的史前墓冢，部分可以进入看刻石。它比纽格莱奇少预约压力，视野却更开阔。"
+      }
+    ]
+  },
+  "NC": {
+    "iso2": "NC",
+    "iso3": "NCL",
+    "name": "新喀里多尼亚",
+    "spots": [
+      {
+        "id": "ile-des-pins",
+        "name": "松树岛",
+        "nameEn": "Île des Pins",
+        "region": "南省外岛",
+        "lat": -22.62,
+        "lng": 167.48,
+        "desc": "南太平洋的松树和白色沙湾，皮罗湾水色极浅。从努美阿坐船或小飞机过去。"
+      },
+      {
+        "id": "blue-river",
+        "name": "蓝河公园",
+        "nameEn": "Blue River Provincial Park",
+        "region": "南省",
+        "lat": -22.1,
+        "lng": 166.7,
+        "desc": "特有的南洋杉和红土步道，几乎没有海滩度假的感觉。它是理解这座岛生态的地方。"
+      },
+      {
+        "id": "hienghene",
+        "name": "延根与林德珍珠岩",
+        "nameEn": "Hienghène and Lindéralique",
+        "region": "北省",
+        "lat": -20.69,
+        "lng": 164.94,
+        "desc": "东海岸的黑色石灰岩柱立在海里。卡纳克村落和教堂在同一片海湾。"
+      }
+    ]
+  },
+  "SB": {
+    "iso2": "SB",
+    "iso3": "SLB",
+    "name": "所罗门群岛",
+    "spots": [
+      {
+        "id": "marovo",
+        "name": "马罗沃潟湖",
+        "nameEn": "Marovo Lagoon",
+        "region": "西部省",
+        "lat": -8.5,
+        "lng": 158,
+        "desc": "世界较大的咸水潟湖之一，村落建在水边。独木舟和潜水是主要交通。"
+      },
+      {
+        "id": "skull-island",
+        "name": "头骨岛",
+        "nameEn": "Skull Island",
+        "region": "西部省 冯纳冯纳",
+        "lat": -8.3,
+        "lng": 157.2,
+        "desc": "潟湖里的小型圣地，传统上安放首领遗骨。参观要尊重当地禁忌，先问向导。"
+      },
+      {
+        "id": "tetepare",
+        "name": "特特帕雷岛",
+        "nameEn": "Tetepare Island",
+        "region": "西部省",
+        "lat": -8.72,
+        "lng": 157.55,
+        "desc": "无人居住的雨林岛，海龟和儒艮在近海出现。社区保护项目控制访客数量。"
+      }
+    ]
+  },
+  "NZ": {
+    "iso2": "NZ",
+    "iso3": "NZL",
+    "name": "新西兰",
+    "spots": [
+      {
+        "id": "punakaiki",
+        "name": "普纳凯基薄饼岩",
+        "nameEn": "Punakaiki Pancake Rocks",
+        "region": "西海岸",
+        "lat": -42.11,
+        "lng": 171.33,
+        "desc": "石灰岩一层层叠成薄饼，涨潮时喷水孔会喷出水柱。西海岸的雨让石头更深。"
+      },
+      {
+        "id": "cape-reinga",
+        "name": "雷因格角",
+        "nameEn": "Cape Reinga",
+        "region": "北地大区",
+        "lat": -34.43,
+        "lng": 172.68,
+        "desc": "塔斯曼海和太平洋在岬角相遇，毛利传统视这里为灵魂出发之地。公路尽头风很大。"
+      },
+      {
+        "id": "catlins",
+        "name": "卡特林斯海岸",
+        "nameEn": "The Catlins",
+        "region": "奥塔哥 / 南地",
+        "lat": -46.5,
+        "lng": 169.5,
+        "desc": "南岛东南的瀑布、化石林和海狮海滩。它远离皇后镇，公路却非常好看。"
+      }
+    ]
+  },
+  "AU": {
+    "iso2": "AU",
+    "iso3": "AUS",
+    "name": "澳大利亚",
+    "spots": [
+      {
+        "id": "purnululu",
+        "name": "波奴鲁鲁蜂巢岩",
+        "nameEn": "Purnululu / Bungle Bungle",
+        "region": "西澳大利亚",
+        "lat": -17.48,
+        "lng": 128.4,
+        "desc": "条纹砂岩穹丘组成的蜂巢，世界遗产。旱季才能进入，飞机或四驱是常见方式。"
+      },
+      {
+        "id": "wilpena",
+        "name": "威尔皮纳庞德",
+        "nameEn": "Wilpena Pound",
+        "region": "南澳大利亚 弗林德斯山脉",
+        "lat": -31.55,
+        "lng": 138.6,
+        "desc": "天然的山体竞技场，步道可以走到边缘。夜里星空干净，白天则是红色岩壁。"
+      },
+      {
+        "id": "maria-island-alt-tas-wineglass",
+        "name": "耶路撒冷之墙",
+        "nameEn": "Walls of Jerusalem",
+        "region": "塔斯马尼亚",
+        "lat": -41.8,
+        "lng": 146.3,
+        "desc": "中央高原上的高山国家公园，要背包走进去。没有公路，只有风、湖和铅笔松。"
+      }
+    ]
+  },
+  "LK": {
+    "iso2": "LK",
+    "iso3": "LKA",
+    "name": "斯里兰卡",
+    "spots": [
+      {
+        "id": "knuckles",
+        "name": "纳克尔斯山脉",
+        "nameEn": "Knuckles Range",
+        "region": "中央省",
+        "lat": 7.4,
+        "lng": 80.78,
+        "desc": "形状像指关节的山地，云雾林和村落步道交错。它比埃拉更少旅行团。"
+      },
+      {
+        "id": "jaffna-islands",
+        "name": "贾夫纳外岛",
+        "nameEn": "Jaffna islands",
+        "region": "北方省",
+        "lat": 9.7,
+        "lng": 79.8,
+        "desc": "北部的石灰岩小岛和印度教神庙，气质和南部海滩完全不同。渡船和公路都已恢复，仍要看当地安排。"
+      },
+      {
+        "id": "ritigala",
+        "name": "里蒂格勒",
+        "nameEn": "Ritigala",
+        "region": "北中央省",
+        "lat": 8.11,
+        "lng": 80.65,
+        "desc": "森林里的古代僧院遗址，石阶被树根抬起。它比锡吉里耶安静得多。"
+      }
+    ]
+  },
+  "CN": {
+    "iso2": "CN",
+    "iso3": "CHN",
+    "name": "中国",
+    "spots": [
+      {
+        "id": "zhagana",
+        "name": "扎尕那",
+        "nameEn": "Zhagana",
+        "region": "甘肃 迭部",
+        "lat": 34.25,
+        "lng": 103.2,
+        "desc": "石城一样的山壁围住藏族村落，晨雾从谷底升起来。它远离常规的九寨沟线路，却非常完整。"
+      },
+      {
+        "id": "kuqa-tian-shan",
+        "name": "库车大峡谷",
+        "nameEn": "Kuqa Grand Canyon",
+        "region": "新疆 阿克苏",
+        "lat": 42.1,
+        "lng": 83.05,
+        "desc": "红色砂岩被洪水切成窄谷，岩画藏在侧壁。夏天要防山洪，向导能判断当天是否开放。"
+      },
+      {
+        "id": "dong-villages",
+        "name": "肇兴侗寨",
+        "nameEn": "Zhaoxing Dong Village",
+        "region": "贵州 黎平",
+        "lat": 25.91,
+        "lng": 109.18,
+        "desc": "鼓楼和风雨桥仍是村子的中心。夜里如果赶上侗族大歌，会比任何舞台都更接近日常。"
+      }
+    ]
+  },
+  "CN-TW": {
+    "iso2": "CN-TW",
+    "iso3": "TWN",
+    "name": "台湾",
+    "spots": [
+      {
+        "id": "chishang",
+        "name": "池上伯朗大道",
+        "nameEn": "Chishang rice fields",
+        "region": "台东",
+        "lat": 23.12,
+        "lng": 121.22,
+        "desc": "纵谷里的稻田公路，远处是海岸山脉。清晨骑车，比中午的旅行团更接近这块田。"
+      },
+      {
+        "id": "qinbi",
+        "name": "芹壁村",
+        "nameEn": "Qinbi Village",
+        "region": "马祖 北竿",
+        "lat": 26.22,
+        "lng": 119.98,
+        "desc": "闽东石头屋贴着海湾，潮水退了能看见滩涂。马祖的风和本岛完全不同。"
+      },
+      {
+        "id": "caoling-historic",
+        "name": "草岭古道",
+        "nameEn": "Caoling Historic Trail",
+        "region": "新北 / 宜兰",
+        "lat": 24.99,
+        "lng": 121.95,
+        "desc": "清代官道留下的石阶，穿过草原和海岸山脉。秋天芒草开时，山脊非常开阔。"
+      }
+    ]
+  },
+  "IT": {
+    "iso2": "IT",
+    "iso3": "ITA",
+    "name": "意大利",
+    "spots": [
+      {
+        "id": "civita",
+        "name": "天空之城奇维塔",
+        "nameEn": "Civita di Bagnoregio",
+        "region": "拉齐奥",
+        "lat": 42.63,
+        "lng": 12.11,
+        "desc": "建在侵蚀台地上的小镇，只能走桥进去。清晨桥上几乎没有人，谷底的风很大。"
+      },
+      {
+        "id": "matera-alt-already",
+        "name": "卡尔卡塔",
+        "nameEn": "Calcata",
+        "region": "拉齐奥",
+        "lat": 42.22,
+        "lng": 12.42,
+        "desc": "罗马北边悬崖上的艺术家村落，巷子窄、猫多。它比罗马的广场更像一座被时间放下的村子。"
+      },
+      {
+        "id": "riserva-zingaro",
+        "name": "津加罗自然保护区",
+        "nameEn": "Zingaro Nature Reserve",
+        "region": "西西里",
+        "lat": 38.1,
+        "lng": 12.79,
+        "desc": "没有公路穿过的海岸保护区，步道连接小海湾。夏天要早出发，石头会很烫。"
+      }
+    ]
+  },
+  "DK": {
+    "iso2": "DK",
+    "iso3": "DNK",
+    "name": "丹麦",
+    "spots": [
+      {
+        "id": "faroe-gjogv",
+        "name": "法罗群岛 Gjógv",
+        "nameEn": "Gjógv, Faroe Islands",
+        "region": "法罗群岛 埃斯图罗伊",
+        "lat": 62.32,
+        "lng": -6.94,
+        "desc": "天然海蚀沟切开的村子，房子贴着悬崖。法罗是丹麦王国的一部分，天气比哥本哈根野得多。"
+      },
+      {
+        "id": "mons-klint",
+        "name": "默恩悬崖",
+        "nameEn": "Møns Klint",
+        "region": "西兰岛南",
+        "lat": 54.96,
+        "lng": 12.55,
+        "desc": "白色白垩悬崖掉进波罗的海。木栈道可以下到海滩，雨后台阶很滑。"
+      },
+      {
+        "id": "aero",
+        "name": "艾尔岛",
+        "nameEn": "Ærø",
+        "region": "南丹麦",
+        "lat": 54.85,
+        "lng": 10.4,
+        "desc": "波罗的海里的小岛，艾罗斯克宾的彩色房子和鹅卵石街还在。渡轮过去，适合骑车。"
+      }
+    ]
+  },
+  "GB": {
+    "iso2": "GB",
+    "iso3": "GBR",
+    "name": "英国",
+    "spots": [
+      {
+        "id": "st-kilda",
+        "name": "圣基尔达",
+        "nameEn": "St Kilda",
+        "region": "苏格兰外赫布里底",
+        "lat": 57.81,
+        "lng": -8.58,
+        "desc": "大西洋上被放弃的群岛，海鸟数量惊人。船班极少，天气决定能不能登陆。"
+      },
+      {
+        "id": "castleton-peak",
+        "name": "卡斯尔顿与 Mam Tor",
+        "nameEn": "Castleton and Mam Tor",
+        "region": "英格兰 峰区",
+        "lat": 53.35,
+        "lng": -1.81,
+        "desc": "峰区的山脊步道和洞穴小镇。它离曼彻斯特不远，却完全是石头墙和风。"
+      },
+      {
+        "id": "portmeirion",
+        "name": "波特梅里恩",
+        "nameEn": "Portmeirion",
+        "region": "威尔士 圭内斯",
+        "lat": 52.91,
+        "lng": -4.1,
+        "desc": "建筑师把意大利式村落搬到威尔士河口。它有点舞台感，退潮后的沙滩却很真实。"
+      }
+    ]
+  },
+  "IS": {
+    "iso2": "IS",
+    "iso3": "ISL",
+    "name": "冰岛",
+    "spots": [
+      {
+        "id": "studlagil",
+        "name": "斯图德拉吉尔峡谷",
+        "nameEn": "Stuðlagil Canyon",
+        "region": "东部",
+        "lat": 65.16,
+        "lng": -15.3,
+        "desc": "玄武岩柱夹着碧绿河水。要走一段路才能下到谷底，河水冷，石头滑。"
+      },
+      {
+        "id": "westfjords-dynjandi",
+        "name": "丁坚迪瀑布",
+        "nameEn": "Dynjandi",
+        "region": "西峡湾",
+        "lat": 65.73,
+        "lng": -23.2,
+        "desc": "像婚纱一样层层展开的瀑布。西峡湾公路很长，到了却几乎没有城市的声音。"
+      },
+      {
+        "id": "landmannalaugar-alt-kerlingarfjoll",
+        "name": "凯德灵加山",
+        "nameEn": "Kerlingarfjöll",
+        "region": "高地",
+        "lat": 64.65,
+        "lng": -19.25,
+        "desc": "彩色流纹岩和地热蒸汽在高地中央。F 路只在夏季开放，天气说了算。"
+      }
+    ]
+  },
+  "AZ": {
+    "iso2": "AZ",
+    "iso3": "AZE",
+    "name": "阿塞拜疆",
+    "spots": [
+      {
+        "id": "gobustan",
+        "name": "戈布斯坦岩画",
+        "nameEn": "Gobustan",
+        "region": "巴库西南",
+        "lat": 40.1,
+        "lng": 49.38,
+        "desc": "岩石上刻着船、猎人和舞蹈的人。旁边还有泥火山，风把尘土吹得很干。"
+      },
+      {
+        "id": "lahij",
+        "name": "拉希奇",
+        "nameEn": "Lahij",
+        "region": "伊斯梅尔雷区",
+        "lat": 40.85,
+        "lng": 48.38,
+        "desc": "山里的铜匠村，石板路和作坊还在工作。从巴库过去要翻山，值得住一晚。"
+      },
+      {
+        "id": "khinaliq",
+        "name": "赫纳勒格",
+        "nameEn": "Khinaliq",
+        "region": "古巴区",
+        "lat": 41.18,
+        "lng": 48.13,
+        "desc": "高加索高处的古老村落，语言和习俗都很独特。冬天路可能封闭。"
+      }
+    ]
+  },
+  "GE": {
+    "iso2": "GE",
+    "iso3": "GEO",
+    "name": "格鲁吉亚",
+    "spots": [
+      {
+        "id": "ushguli",
+        "name": "乌树故里",
+        "nameEn": "Ushguli",
+        "region": "斯瓦涅季",
+        "lat": 42.92,
+        "lng": 43.01,
+        "desc": "欧洲海拔很高的常住村落之一，防御塔立在雪山下。路况随季节变化，四驱更稳。"
+      },
+      {
+        "id": "vardzia",
+        "name": "瓦尔济亚",
+        "nameEn": "Vardzia",
+        "region": "萨姆茨赫-贾瓦赫蒂",
+        "lat": 41.38,
+        "lng": 43.28,
+        "desc": "挖进崖壁的洞穴修道院城市。台阶多，壁画仍能看见。"
+      },
+      {
+        "id": "tusheti",
+        "name": "图舍季",
+        "nameEn": "Tusheti",
+        "region": "东北高加索",
+        "lat": 42.4,
+        "lng": 45.6,
+        "desc": "只有夏季能翻过山口进入的高谷。村落、塔楼和几乎没有信号的夜晚是它的全部。"
+      }
+    ]
+  },
+  "PH": {
+    "iso2": "PH",
+    "iso3": "PHL",
+    "name": "菲律宾",
+    "spots": [
+      {
+        "id": "banaue-alt-batad",
+        "name": "巴塔德梯田",
+        "nameEn": "Batad Rice Terraces",
+        "region": "伊富高",
+        "lat": 16.93,
+        "lng": 121.13,
+        "desc": "圆形山谷里的梯田，要走一段石阶才能进村。它比巴纳韦观景台更接近仍在耕作的现场。"
+      },
+      {
+        "id": "batanes",
+        "name": "巴丹群岛",
+        "nameEn": "Batanes",
+        "region": "最北端",
+        "lat": 20.45,
+        "lng": 121.97,
+        "desc": "石头屋、草原和太平洋的风。台风季航班常取消，行程必须留弹性。"
+      },
+      {
+        "id": "siquijor",
+        "name": "锡基霍尔",
+        "nameEn": "Siquijor",
+        "region": "中米沙鄢",
+        "lat": 9.2,
+        "lng": 123.6,
+        "desc": "以民间疗愈传统闻名的小岛，瀑布和老教堂在同一圈公路上。节奏比宿务慢。"
+      }
+    ]
+  },
+  "MY": {
+    "iso2": "MY",
+    "iso3": "MYS",
+    "name": "马来西亚",
+    "spots": [
+      {
+        "id": "belum",
+        "name": "皇家贝隆",
+        "nameEn": "Royal Belum State Park",
+        "region": "霹雳州",
+        "lat": 5.6,
+        "lng": 101.4,
+        "desc": "半岛北部的古老雨林，可以坐船进湖区。犀鸟和原住民村落都在保护范围里。"
+      },
+      {
+        "id": "mulu",
+        "name": "姆鲁山",
+        "nameEn": "Gunung Mulu",
+        "region": "砂拉越",
+        "lat": 4.05,
+        "lng": 114.81,
+        "desc": "世界遗产洞穴系统，鹿洞的蝙蝠在黄昏飞出。木栈道很长，雨季仍然开放但更湿。"
+      },
+      {
+        "id": "lenggong",
+        "name": "玲珑谷",
+        "nameEn": "Lenggong Valley",
+        "region": "霹雳州",
+        "lat": 5.1,
+        "lng": 100.97,
+        "desc": "出土过史前人类遗骸的河谷，世界遗产。它远离吉隆坡，现场是博物馆和开阔的田。"
+      }
+    ]
+  },
+  "BN": {
+    "iso2": "BN",
+    "iso3": "BRN",
+    "name": "文莱",
+    "spots": [
+      {
+        "id": "kampong-ayer",
+        "name": "水村",
+        "nameEn": "Kampong Ayer",
+        "region": "斯里巴加湾市",
+        "lat": 4.88,
+        "lng": 114.94,
+        "desc": "建在文莱河上的高脚屋社区，水上出租车往来。清晨比正午更生活化。"
+      },
+      {
+        "id": "ulu-temburong",
+        "name": "乌鲁淡布隆",
+        "nameEn": "Ulu Temburong National Park",
+        "region": "淡布隆区",
+        "lat": 4.55,
+        "lng": 115.15,
+        "desc": "要坐长船才能进入的雨林公园，树冠桥可以走到林冠层。名额有限，要提前安排。"
+      },
+      {
+        "id": "tasek-lama",
+        "name": "旧湖公园",
+        "nameEn": "Tasek Lama Recreational Park",
+        "region": "斯里巴加湾市",
+        "lat": 4.9,
+        "lng": 114.95,
+        "desc": "首都边上的雨林步道和瀑布。它不大，却能在城市行程里留出一段树荫。"
+      }
+    ]
+  },
+  "SI": {
+    "iso2": "SI",
+    "iso3": "SVN",
+    "name": "斯洛文尼亚",
+    "spots": [
+      {
+        "id": "velika-planina",
+        "name": "大草原高原",
+        "nameEn": "Velika Planina",
+        "region": "上卡尼奥拉",
+        "lat": 46.3,
+        "lng": 14.65,
+        "desc": "牧人小屋散在高原上，缆车或徒步都能上去。夏天牛铃不断，秋天则很空。"
+      },
+      {
+        "id": "skocjan",
+        "name": "什科茨扬溶洞",
+        "nameEn": "Škocjan Caves",
+        "region": "沿海喀斯特",
+        "lat": 45.66,
+        "lng": 13.99,
+        "desc": "地下峡谷和巨大洞厅，世界遗产。导览路线湿滑，比波斯托伊纳更野。"
+      },
+      {
+        "id": "vrsic",
+        "name": "弗希奇山口",
+        "nameEn": "Vršič Pass",
+        "region": "尤利安阿尔卑斯",
+        "lat": 46.43,
+        "lng": 13.74,
+        "desc": "二十四道发卡弯通向山口，俄罗斯礼拜堂在路边。天气好时，山形非常清楚。"
+      }
+    ]
+  },
+  "FI": {
+    "iso2": "FI",
+    "iso3": "FIN",
+    "name": "芬兰",
+    "spots": [
+      {
+        "id": "linnansaari",
+        "name": "林南萨里",
+        "nameEn": "Linnansaari National Park",
+        "region": "塞马湖",
+        "lat": 62.1,
+        "lng": 28.5,
+        "desc": "湖中的国家公园，塞马环斑海豹在此生活。夏天可以划船或走岛上步道。"
+      },
+      {
+        "id": "koli",
+        "name": "科利国家公园",
+        "nameEn": "Koli National Park",
+        "region": "北卡累利阿",
+        "lat": 63.1,
+        "lng": 29.8,
+        "desc": "芬兰风景画里反复出现的湖山视野。冬天积雪，秋天则是金色的白桦。"
+      },
+      {
+        "id": "svalbard-note-not-fi",
+        "name": "瓦利萨里岛",
+        "nameEn": "Vallisaari",
+        "region": "赫尔辛基外岛",
+        "lat": 60.14,
+        "lng": 24.99,
+        "desc": "从前的军事岛，现在开放步道和野花坡。从集市广场坐短途船就能离开城市。"
+      }
+    ]
+  },
+  "SK": {
+    "iso2": "SK",
+    "iso3": "SVK",
+    "name": "斯洛伐克",
+    "spots": [
+      {
+        "id": "spis-castle",
+        "name": "斯皮什城堡",
+        "nameEn": "Spiš Castle",
+        "region": "普雷绍夫州",
+        "lat": 48.999,
+        "lng": 20.768,
+        "desc": "中欧较大的城堡遗址之一，城墙铺在山脊上。旁边的斯皮什斯卡卡皮图拉也很完整。"
+      },
+      {
+        "id": "vlkolinec",
+        "name": "维尔科利内茨",
+        "nameEn": "Vlkolínec",
+        "region": "日利纳州",
+        "lat": 49.04,
+        "lng": 19.28,
+        "desc": "仍有人居住的木屋村落，世界遗产。它离鲁容贝罗克不远，却像停在另一个世纪。"
+      },
+      {
+        "id": "slovak-paradise",
+        "name": "斯洛伐克天堂",
+        "nameEn": "Slovak Paradise",
+        "region": "科希策州",
+        "lat": 48.92,
+        "lng": 20.4,
+        "desc": "峡谷里的梯子和铁索步道，瀑布从头顶落下。雨后金属踏板很滑。"
+      }
+    ]
+  },
+  "CZ": {
+    "iso2": "CZ",
+    "iso3": "CZE",
+    "name": "捷克",
+    "spots": [
+      {
+        "id": "adrspach",
+        "name": "阿德什帕赫岩城",
+        "nameEn": "Adršpach-Teplice Rocks",
+        "region": "赫拉德茨-克拉洛韦州",
+        "lat": 50.62,
+        "lng": 16.12,
+        "desc": "砂岩柱和绿色湖水组成的岩城，步道要排队通过窄缝。清晨去，旅行团还没到。"
+      },
+      {
+        "id": "telc",
+        "name": "泰尔奇",
+        "nameEn": "Telč",
+        "region": "维索基纳",
+        "lat": 49.18,
+        "lng": 15.45,
+        "desc": "文艺复兴广场被池塘围住，彩色山墙非常整齐。它比克鲁姆洛夫更少人。"
+      },
+      {
+        "id": "pravcicka",
+        "name": "普热奇茨卡沙岩门",
+        "nameEn": "Pravčická brána",
+        "region": "波希米亚瑞士",
+        "lat": 50.88,
+        "lng": 14.28,
+        "desc": "欧洲较大的天然砂岩拱门。步道从森林里升上去，风大时崖边要小心。"
+      }
+    ]
+  },
+  "ER": {
+    "iso2": "ER",
+    "iso3": "ERI",
+    "name": "厄立特里亚",
+    "spots": [
+      {
+        "id": "asmara-modern",
+        "name": "阿斯马拉现代主义建筑",
+        "nameEn": "Asmara modernist city",
+        "region": "中部",
+        "lat": 15.33,
+        "lng": 38.93,
+        "desc": "意大利时期留下的电影院、加油站和公寓，世界遗产。高原空气凉快，街道尺度很完整。"
+      },
+      {
+        "id": "qohaito",
+        "name": "科哈伊托",
+        "nameEn": "Qohaito",
+        "region": "南部",
+        "lat": 14.9,
+        "lng": 39.4,
+        "desc": "高原上的古代遗址和悬崖视野。它远离首都，开放情况要以当地安排为准。"
+      },
+      {
+        "id": "dahlak",
+        "name": "达赫拉克群岛",
+        "nameEn": "Dahlak Archipelago",
+        "region": "红海",
+        "lat": 15.7,
+        "lng": 40.1,
+        "desc": "马萨瓦外海的珊瑚岛链。进出依赖船和许可，海况决定行程。"
+      }
+    ]
+  },
+  "JP": {
+    "iso2": "JP",
+    "iso3": "JPN",
+    "name": "日本",
+    "spots": [
+      {
+        "id": "naoshima-alt-teshima",
+        "name": "丰岛",
+        "nameEn": "Teshima",
+        "region": "香川县 濑户内海",
+        "lat": 34.48,
+        "lng": 134.1,
+        "desc": "比直岛更安静的艺术岛，梯田、美术馆和港口叠在一起。船班不多，适合住一晚。"
+      },
+      {
+        "id": "yakushima",
+        "name": "屋久岛绳文杉步道",
+        "nameEn": "Yakushima Jōmon Sugi trail",
+        "region": "鹿儿岛县",
+        "lat": 30.36,
+        "lng": 130.5,
+        "desc": "世界遗产的杉木林，走到绳文杉要一整天。雨非常多，防水比晴天预报更重要。"
+      },
+      {
+        "id": "narai",
+        "name": "奈良井宿",
+        "nameEn": "Narai-juku",
+        "region": "长野县",
+        "lat": 35.97,
+        "lng": 137.81,
+        "desc": "中山道上保存较好的宿场町，木格子町家连成一条街。它比京都的花见小路更生活化。"
+      }
+    ]
+  },
+  "PY": {
+    "iso2": "PY",
+    "iso3": "PRY",
+    "name": "巴拉圭",
+    "spots": [
+      {
+        "id": "jesuit-trinidad",
+        "name": "拉桑蒂西玛-特立尼达",
+        "nameEn": "La Santísima Trinidad de Paraná",
+        "region": "伊塔普阿省",
+        "lat": -27.13,
+        "lng": -55.7,
+        "desc": "保存较好的耶稣会传教村遗址，红砂岩教堂还在。世界遗产，现场很开阔。"
+      },
+      {
+        "id": "ybycui",
+        "name": "伊比奎国家公园",
+        "nameEn": "Ybycuí National Park",
+        "region": "巴拉瓜里省",
+        "lat": -26.08,
+        "lng": -56.85,
+        "desc": "溪流、瀑布和铁矿历史叠在同一座公园。从亚松森过去适合做一日或过夜。"
+      },
+      {
+        "id": "filadelfia",
+        "name": "菲拉德尔菲亚与查科",
+        "nameEn": "Filadelfia, Gran Chaco",
+        "region": "博克龙省",
+        "lat": -22.35,
+        "lng": -60.03,
+        "desc": "查科地区的门诺派城镇，博物馆讲述移民和原住民历史。再往西就是干燥的丛林。"
+      }
+    ]
+  },
+  "YE": {
+    "iso2": "YE",
+    "iso3": "YEM",
+    "name": "也门",
+    "spots": [
+      {
+        "id": "shibam",
+        "name": "希巴姆",
+        "nameEn": "Shibam",
+        "region": "哈德拉毛",
+        "lat": 15.93,
+        "lng": 48.63,
+        "desc": "泥砖高楼组成的沙漠曼哈顿，世界遗产。实地安全状况长期不稳定，行程必须以最新评估为前提。"
+      },
+      {
+        "id": "socotra",
+        "name": "索科特拉岛",
+        "nameEn": "Socotra",
+        "region": "阿拉伯海",
+        "lat": 12.5,
+        "lng": 53.9,
+        "desc": "龙血树和瓶状沙漠玫瑰构成独特的岛上生态。航班和许可变化很大。"
+      },
+      {
+        "id": "sanaa-old",
+        "name": "萨那老城",
+        "nameEn": "Old City of Sana'a",
+        "region": "首都",
+        "lat": 15.35,
+        "lng": 44.21,
+        "desc": "彩绘窗和塔楼组成的老城，世界遗产。任何参观都必须以安全与开放状况为准。"
+      }
+    ]
+  },
+  "SA": {
+    "iso2": "SA",
+    "iso3": "SAU",
+    "name": "沙特阿拉伯",
+    "spots": [
+      {
+        "id": "hegra",
+        "name": "黑格拉",
+        "nameEn": "Hegra / Madain Saleh",
+        "region": "麦地那省 欧拉",
+        "lat": 26.79,
+        "lng": 37.95,
+        "desc": "纳巴泰人的岩凿墓，和佩特拉同一文明。沙漠把立面衬得很干净，参观需预约。"
+      },
+      {
+        "id": "rijal-almaa",
+        "name": "里贾尔艾尔马",
+        "nameEn": "Rijal Almaa",
+        "region": "阿西尔省",
+        "lat": 18.21,
+        "lng": 42.28,
+        "desc": "阿西尔山里的石头村，外墙用石英和彩色石装饰。气候比利雅得凉快。"
+      },
+      {
+        "id": "farasan",
+        "name": "法拉桑群岛",
+        "nameEn": "Farasan Islands",
+        "region": "吉赞外海",
+        "lat": 16.7,
+        "lng": 42.1,
+        "desc": "红海上的珊瑚岛，有瞪羚和旧珍珠商宅。船班和许可要以当地安排为准。"
+      }
+    ]
+  },
+  "AQ": {
+    "iso2": "AQ",
+    "iso3": "ATA",
+    "name": "南极洲",
+    "spots": [
+      {
+        "id": "deception",
+        "name": "欺骗岛",
+        "nameEn": "Deception Island",
+        "region": "南设得兰群岛",
+        "lat": -62.97,
+        "lng": -60.65,
+        "desc": "火山口形成的天然港，黑色沙滩上有废弃的捕鲸站。登陆受南极条约和天气限制。"
+      },
+      {
+        "id": "paradise-harbour",
+        "name": "天堂湾",
+        "nameEn": "Paradise Harbour",
+        "region": "南极半岛",
+        "lat": -64.87,
+        "lng": -62.87,
+        "desc": "半岛西岸的海湾，冰山和科研站在同一片水面。多数访客只能随船短暂停靠。"
+      },
+      {
+        "id": "dry-valleys",
+        "name": "麦克默多干燥谷",
+        "nameEn": "McMurdo Dry Valleys",
+        "region": "维多利亚地",
+        "lat": -77.5,
+        "lng": 162,
+        "desc": "几乎无冰的极地荒漠，是地球上最像火星的地方之一。进入受严格科研与环保管制。"
+      }
+    ]
+  },
+  "CYN": {
+    "iso2": "",
+    "iso3": "CYN",
+    "name": "北塞浦路斯",
+    "spots": [
+      {
+        "id": "karpaz",
+        "name": "卡帕兹半岛",
+        "nameEn": "Karpaz Peninsula",
+        "region": "东北端",
+        "lat": 35.6,
+        "lng": 34.4,
+        "desc": "半岛尽头的野驴、空海滩和使徒安德烈修道院。路越往东越空，适合慢慢开。"
+      },
+      {
+        "id": "bellapais",
+        "name": "贝拉帕伊斯修道院",
+        "nameEn": "Bellapais Abbey",
+        "region": "凯里尼亚山脉",
+        "lat": 35.31,
+        "lng": 33.35,
+        "desc": "哥特式修道院废墟俯看着北岸。石头在傍晚变暖，山下就是凯里尼亚港。"
+      },
+      {
+        "id": "salamis",
+        "name": "萨拉米斯遗址",
+        "nameEn": "Salamis",
+        "region": "法马古斯塔附近",
+        "lat": 35.18,
+        "lng": 33.9,
+        "desc": "海边的希腊罗马古城，剧场和浴场还在。它和南边的考古遗址共享同一段岛屿历史。"
+      }
+    ]
+  },
+  "CY": {
+    "iso2": "CY",
+    "iso3": "CYP",
+    "name": "塞浦路斯",
+    "spots": [
+      {
+        "id": "akamas",
+        "name": "阿卡马斯半岛",
+        "nameEn": "Akamas Peninsula",
+        "region": "帕福斯区",
+        "lat": 35.05,
+        "lng": 32.32,
+        "desc": "岛西端几乎没有开发的半岛，海龟海滩和峡谷步道在一起。土路需要合适的车。"
+      },
+      {
+        "id": "lefkara",
+        "name": "莱夫卡拉",
+        "nameEn": "Lefkara",
+        "region": "拉纳卡区",
+        "lat": 34.87,
+        "lng": 33.31,
+        "desc": "以蕾丝和银器闻名的山村。石巷比海滩更凉快，手工艺仍在店里进行。"
+      },
+      {
+        "id": "choirokoitia",
+        "name": "希罗基蒂亚",
+        "nameEn": "Choirokoitia",
+        "region": "拉纳卡区",
+        "lat": 34.8,
+        "lng": 33.34,
+        "desc": "新石器时代村落遗址，圆形房屋基座还在。世界遗产，现场不大，却把岛的时间拉得很早。"
+      }
+    ]
+  },
+  "MA": {
+    "iso2": "MA",
+    "iso3": "MAR",
+    "name": "摩洛哥",
+    "spots": [
+      {
+        "id": "akchour",
+        "name": "阿舒尔瀑布",
+        "nameEn": "Akchour Falls",
+        "region": "舍夫沙万附近",
+        "lat": 35.24,
+        "lng": -5.17,
+        "desc": "里夫山里的瀑布和天然石桥。从舍夫沙万过去不远，步道要防滑。"
+      },
+      {
+        "id": "sidi-ifni",
+        "name": "西迪伊夫尼",
+        "nameEn": "Sidi Ifni",
+        "region": "南部海岸",
+        "lat": 29.38,
+        "lng": -10.17,
+        "desc": "从前的西班牙飞地，装饰艺术建筑对着大西洋。它远离马拉喀什，风很大。"
+      },
+      {
+        "id": "dades-valley",
+        "name": "达德斯河谷",
+        "nameEn": "Dadès Valley",
+        "region": "德拉-塔菲拉勒特",
+        "lat": 31.5,
+        "lng": -5.9,
+        "desc": "峡谷、泥砖村落和猴爪山路连在一起。它比撒哈拉营地更适合慢慢开车停下来。"
+      }
+    ]
+  },
+  "EG": {
+    "iso2": "EG",
+    "iso3": "EGY",
+    "name": "埃及",
+    "spots": [
+      {
+        "id": "siwa",
+        "name": "锡瓦绿洲",
+        "nameEn": "Siwa Oasis",
+        "region": "马特鲁省",
+        "lat": 29.2,
+        "lng": 25.52,
+        "desc": "西部沙漠里的绿洲，盐湖、椰枣和泥砖老城在一起。从开罗过去要一整夜车程。"
+      },
+      {
+        "id": "wadi-rayan",
+        "name": "瓦迪拉扬",
+        "nameEn": "Wadi El Rayan",
+        "region": "法尤姆",
+        "lat": 29.2,
+        "lng": 30.4,
+        "desc": "沙漠里的湖泊和瀑布，傍晚本地家庭也常来。它比金字塔更接近埃及人的周末。"
+      },
+      {
+        "id": "st-anthony",
+        "name": "圣安东尼修道院",
+        "nameEn": "Monastery of Saint Anthony",
+        "region": "红海山脉",
+        "lat": 28.92,
+        "lng": 32.35,
+        "desc": "沙漠山脚下的科普特修道院，被认为是最古老的基督教修道院之一。参观要遵守着装和安静的规矩。"
+      }
+    ]
+  },
+  "LY": {
+    "iso2": "LY",
+    "iso3": "LBY",
+    "name": "利比亚",
+    "spots": [
+      {
+        "id": "leptis",
+        "name": "大莱普提斯",
+        "nameEn": "Leptis Magna",
+        "region": "胡姆斯附近",
+        "lat": 32.64,
+        "lng": 14.29,
+        "desc": "地中海边保存极好的罗马城，剧场和市集仍能走。实地开放取决于安全状况。"
+      },
+      {
+        "id": "ghadames",
+        "name": "古达米斯",
+        "nameEn": "Ghadames",
+        "region": "西部沙漠",
+        "lat": 30.13,
+        "lng": 9.5,
+        "desc": "沙漠绿洲老城，屋顶街道和白色巷子供人在阴凉里行走。世界遗产。"
+      },
+      {
+        "id": "acacus",
+        "name": "阿卡库斯山",
+        "nameEn": "Acacus Mountains",
+        "region": "费赞",
+        "lat": 24.8,
+        "lng": 10.3,
+        "desc": "撒哈拉里的岩画和砂岩拱门。进入需要向导，安全评估必须放在第一位。"
+      }
+    ]
+  },
+  "ET": {
+    "iso2": "ET",
+    "iso3": "ETH",
+    "name": "埃塞俄比亚",
+    "spots": [
+      {
+        "id": "danakil",
+        "name": "达纳基勒洼地",
+        "nameEn": "Danakil Depression",
+        "region": "阿法尔",
+        "lat": 14.24,
+        "lng": 40.3,
+        "desc": "盐壳、硫磺泉和活火山在同一片低地。极端高温，必须跟有经验的向导。"
+      },
+      {
+        "id": "harar",
+        "name": "哈勒尔古城",
+        "nameEn": "Harar Jugol",
+        "region": "哈勒尔",
+        "lat": 9.31,
+        "lng": 42.13,
+        "desc": "城墙围住的伊斯兰老城，巷子里有神龛和市场。夜里的鬣狗喂食是当地传统，观看要保持距离。"
+      },
+      {
+        "id": "tigray-churches-note",
+        "name": "索夫奥马尔洞穴",
+        "nameEn": "Sof Omar Caves",
+        "region": "奥罗米亚 巴莱",
+        "lat": 6.9,
+        "lng": 40.85,
+        "desc": "地下河切开的石灰岩洞穴，当地人视部分洞厅为圣地。参观要尊重宗教使用。"
+      }
+    ]
+  },
+  "DJ": {
+    "iso2": "DJ",
+    "iso3": "DJI",
+    "name": "吉布提",
+    "spots": [
+      {
+        "id": "lac-assaal",
+        "name": "阿萨勒湖",
+        "nameEn": "Lake Assal",
+        "region": "塔朱拉区",
+        "lat": 11.65,
+        "lng": 42.42,
+        "desc": "非洲最低点之一，盐壳白得刺眼。湖水极咸，岸边热，要带够水。"
+      },
+      {
+        "id": "lac-abbe",
+        "name": "阿贝湖",
+        "nameEn": "Lake Abbe",
+        "region": "西南边境",
+        "lat": 11.17,
+        "lng": 41.78,
+        "desc": "石灰华烟囱立在盐滩上，火烈鸟有时出现。日出时烟囱的影子很长。"
+      },
+      {
+        "id": "day-forest",
+        "name": "达伊森林",
+        "nameEn": "Day Forest National Park",
+        "region": "戈达山",
+        "lat": 11.78,
+        "lng": 42.68,
+        "desc": "吉布提少有的山地森林，比海岸凉快。它很小，却是理解这个国家不只是沙漠的地方。"
+      }
+    ]
+  },
+  "SOL": {
+    "iso2": "",
+    "iso3": "SOL",
+    "name": "索马里兰",
+    "spots": [
+      {
+        "id": "laas-geel",
+        "name": "拉斯吉尔岩画",
+        "nameEn": "Laas Geel",
+        "region": "哈尔格萨附近",
+        "lat": 9.78,
+        "lng": 44.43,
+        "desc": "花岗岩洞穴里的新石器岩画，牛的颜色仍很清楚。从哈尔格萨出发，需当地许可和向导。"
+      },
+      {
+        "id": "naasa-hablood",
+        "name": "纳萨哈布洛德双丘",
+        "nameEn": "Naasa Hablood",
+        "region": "哈尔格萨",
+        "lat": 9.58,
+        "lng": 44.12,
+        "desc": "城市旁边的双峰，名字来自传说中的形状。傍晚爬上去，能看见整座哈尔格萨。"
+      },
+      {
+        "id": "berbera-old",
+        "name": "柏培拉老港",
+        "nameEn": "Berbera old port",
+        "region": "萨希尔",
+        "lat": 10.44,
+        "lng": 45.01,
+        "desc": "亚丁湾边的港口城，奥斯曼和英国时期的建筑还在。海边的风比内陆凉快。"
+      }
+    ]
+  },
+  "UG": {
+    "iso2": "UG",
+    "iso3": "UGA",
+    "name": "乌干达",
+    "spots": [
+      {
+        "id": "sipi",
+        "name": "西皮瀑布",
+        "nameEn": "Sipi Falls",
+        "region": "卡普乔鲁瓦",
+        "lat": 1.33,
+        "lng": 34.37,
+        "desc": "埃尔贡山腰的三级瀑布，可以徒步串起来。清晨常能看见远处的肯尼亚平原。"
+      },
+      {
+        "id": "ssese",
+        "name": "塞塞群岛",
+        "nameEn": "Ssese Islands",
+        "region": "维多利亚湖",
+        "lat": -0.3,
+        "lng": 32.3,
+        "desc": "湖中的岛屿，棕榈和渔村比国家公园安静。渡轮班次有限。"
+      },
+      {
+        "id": "nyero",
+        "name": "涅罗岩画",
+        "nameEn": "Nyero Rock Paintings",
+        "region": "库米区",
+        "lat": 1.48,
+        "lng": 33.85,
+        "desc": "花岗岩 overhang 下的几何岩画。现场很小，却是乌干达东部少有的史前现场。"
+      }
+    ]
+  },
+  "RW": {
+    "iso2": "RW",
+    "iso3": "RWA",
+    "name": "卢旺达",
+    "spots": [
+      {
+        "id": "nyungwe",
+        "name": "尼永圭国家公园",
+        "nameEn": "Nyungwe Forest",
+        "region": "西南",
+        "lat": -2.48,
+        "lng": 29.2,
+        "desc": "山地雨林，树冠吊桥可以走到林冠层。黑猩猩和疣猴是观察重点，步道很湿。"
+      },
+      {
+        "id": "musanze-caves",
+        "name": "穆桑泽洞",
+        "nameEn": "Musanze Caves",
+        "region": "北部",
+        "lat": -1.5,
+        "lng": 29.63,
+        "desc": "火山熔岩洞，可以随向导走进去。它离火山国家公园不远，适合作为另一半天。"
+      },
+      {
+        "id": "kivu-gisenyi",
+        "name": "基伍湖畔",
+        "nameEn": "Lake Kivu shore",
+        "region": "西部",
+        "lat": -1.7,
+        "lng": 29.25,
+        "desc": "湖岸小镇和渔船构成日常。傍晚坐船，能看见对岸刚果的山。"
+      }
+    ]
+  },
+  "BA": {
+    "iso2": "BA",
+    "iso3": "BIH",
+    "name": "波斯尼亚和黑塞哥维那",
+    "spots": [
+      {
+        "id": "pocitelj",
+        "name": "波契特里",
+        "nameEn": "Počitelj",
+        "region": "黑塞哥维那-涅雷特瓦",
+        "lat": 43.13,
+        "lng": 17.73,
+        "desc": "内雷特瓦河边的奥斯曼石头村，清真寺和塔楼还在。它离莫斯塔尔不远，却更安静。"
+      },
+      {
+        "id": "kravica",
+        "name": "克拉维察瀑布",
+        "nameEn": "Kravica Waterfall",
+        "region": "西黑塞哥维那",
+        "lat": 43.16,
+        "lng": 17.61,
+        "desc": "扇形瀑布掉进碧绿水潭，夏天可以游泳。周末人多，工作日早晨更好。"
+      },
+      {
+        "id": "lukomir",
+        "name": "卢科米尔",
+        "nameEn": "Lukomir",
+        "region": "比耶拉什尼察山",
+        "lat": 43.64,
+        "lng": 18.18,
+        "desc": "波黑海拔很高的村落之一，石屋和夏季牧场还在。冬天可能封路。"
+      }
+    ]
+  },
+  "MK": {
+    "iso2": "MK",
+    "iso3": "MKD",
+    "name": "北马其顿",
+    "spots": [
+      {
+        "id": "matka",
+        "name": "马特卡峡谷",
+        "nameEn": "Matka Canyon",
+        "region": "斯科普里附近",
+        "lat": 41.95,
+        "lng": 21.3,
+        "desc": "首都边上的峡谷，可以坐船进洞。它让斯科普里的行程突然变成山地。"
+      },
+      {
+        "id": "galicica",
+        "name": "加利契察国家公园",
+        "nameEn": "Galičica National Park",
+        "region": "奥赫里德与普雷斯帕之间",
+        "lat": 40.95,
+        "lng": 20.85,
+        "desc": "两座湖之间的山地公园，观景台能同时看见两边的水。公路本身就很好看。"
+      },
+      {
+        "id": "kokino",
+        "name": "科基诺天文台遗址",
+        "nameEn": "Kokino",
+        "region": "东北",
+        "lat": 42.26,
+        "lng": 21.95,
+        "desc": "被认为是古代观星地点的巨石遗址。它远离奥赫里德，现场只有石头和风。"
+      }
+    ]
+  },
+  "RS": {
+    "iso2": "RS",
+    "iso3": "SRB",
+    "name": "塞尔维亚",
+    "spots": [
+      {
+        "id": "uvac",
+        "name": "乌瓦茨峡谷",
+        "nameEn": "Uvac Canyon",
+        "region": "西南",
+        "lat": 43.4,
+        "lng": 19.9,
+        "desc": "曲流峡谷里生活着兀鹫。观景台要走一段路，船班以保护区安排为准。"
+      },
+      {
+        "id": "djavolja",
+        "name": "魔鬼城",
+        "nameEn": "Đavolja Varoš",
+        "region": "南部",
+        "lat": 42.99,
+        "lng": 21.4,
+        "desc": "土柱顶着石帽的奇特地貌，旁边有酸性泉水。它远离贝尔格莱德，现场很小却难忘。"
+      },
+      {
+        "id": "studenica",
+        "name": "斯图德尼察修道院",
+        "nameEn": "Studenica Monastery",
+        "region": "拉什卡",
+        "lat": 43.49,
+        "lng": 20.53,
+        "desc": "白色大理石修道院，壁画是中世纪塞尔维亚艺术的高峰。山谷很安静。"
+      }
+    ]
+  },
+  "ME": {
+    "iso2": "ME",
+    "iso3": "MNE",
+    "name": "黑山",
+    "spots": [
+      {
+        "id": "skadar",
+        "name": "斯库台湖",
+        "nameEn": "Lake Skadar",
+        "region": "南部",
+        "lat": 42.2,
+        "lng": 19.2,
+        "desc": "巴尔干较大的湖，睡莲和鹈鹕在浅湾里。坐船比只在岸边看更接近湖本身。"
+      },
+      {
+        "id": "durmitor",
+        "name": "杜米托尔黑湖",
+        "nameEn": "Black Lake, Durmitor",
+        "region": "北部",
+        "lat": 43.15,
+        "lng": 19.09,
+        "desc": "冰斗湖嵌在松林里，国家公园的步道从这里展开。夏天凉快，秋天颜色很好。"
+      },
+      {
+        "id": "perast",
+        "name": "佩拉斯特",
+        "nameEn": "Perast",
+        "region": "科托尔湾",
+        "lat": 42.49,
+        "lng": 18.7,
+        "desc": "湾边的巴洛克小镇，对面是两座小岛教堂。它比科托尔老城更慢，适合坐船过去。"
+      }
+    ]
+  },
+  "XK": {
+    "iso2": "XK",
+    "iso3": "KOS",
+    "name": "科索沃",
+    "spots": [
+      {
+        "id": "rugova",
+        "name": "鲁戈瓦峡谷",
+        "nameEn": "Rugova Canyon",
+        "region": "佩奇附近",
+        "lat": 42.68,
+        "lng": 20.15,
+        "desc": "普罗克莱蒂耶山前的峡谷，步道和洞穴在一起。从佩奇过去不远，山却立刻升高。"
+      },
+      {
+        "id": "prizren-kalaja",
+        "name": "普里兹伦城堡",
+        "nameEn": "Prizren Fortress",
+        "region": "普里兹伦",
+        "lat": 42.21,
+        "lng": 20.74,
+        "desc": "城堡俯看着石桥和清真寺。傍晚从山上下来，老城的灯会一层层亮起。"
+      },
+      {
+        "id": "mirusha",
+        "name": "米鲁沙瀑布",
+        "nameEn": "Mirusha Waterfalls",
+        "region": "中部",
+        "lat": 42.52,
+        "lng": 20.58,
+        "desc": "一串瀑布和水潭藏在峡谷里。夏天可以游泳，路标有时不清楚，向导有帮助。"
+      }
+    ]
+  },
+  "TT": {
+    "iso2": "TT",
+    "iso3": "TTO",
+    "name": "特立尼达和多巴哥",
+    "spots": [
+      {
+        "id": "caroni",
+        "name": "卡罗尼沼泽",
+        "nameEn": "Caroni Bird Sanctuary",
+        "region": "特立尼达西岸",
+        "lat": 10.58,
+        "lng": -61.45,
+        "desc": "傍晚美洲红鹮飞回红树林过夜，整片树冠变成红色。坐船进入要跟许可向导。"
+      },
+      {
+        "id": "nylon-pool",
+        "name": "尼龙池",
+        "nameEn": "Nylon Pool",
+        "region": "多巴哥外海",
+        "lat": 11.32,
+        "lng": -60.55,
+        "desc": "珊瑚礁围出的浅水沙洲，水色像泳池。船从皮戈特角一带过去，风浪决定当天能不能停。"
+      },
+      {
+        "id": "grande-riviere",
+        "name": "大河海滩",
+        "nameEn": "Grande Rivière",
+        "region": "特立尼达北岸",
+        "lat": 10.83,
+        "lng": -61.05,
+        "desc": "棱皮龟上岸产卵的海滩。夜里观看必须遵守向导规则，不能用闪光灯。"
+      }
+    ]
+  },
+  "SS": {
+    "iso2": "SS",
+    "iso3": "SSD",
+    "name": "南苏丹",
+    "spots": [
+      {
+        "id": "sudd",
+        "name": "苏德沼泽",
+        "nameEn": "Sudd wetland",
+        "region": "尼罗河中游",
+        "lat": 8,
+        "lng": 30.5,
+        "desc": "世界较大的淡水沼泽之一，纸莎草和季节性洪水决定一切。进入受安全与许可限制。"
+      },
+      {
+        "id": "bandingilo",
+        "name": "班丁吉洛迁徙",
+        "nameEn": "Boma-Badingilo migration landscape",
+        "region": "东部",
+        "lat": 6.5,
+        "lng": 33,
+        "desc": "羚羊大迁徙经过的稀树草原，规模近年才被更清楚地记录。实地旅行仍高度依赖安全状况。"
+      },
+      {
+        "id": "nimule",
+        "name": "尼穆莱国家公园",
+        "nameEn": "Nimule National Park",
+        "region": "赤道州",
+        "lat": 3.6,
+        "lng": 32.05,
+        "desc": "白尼罗河进入南苏丹的地方，河马和鸟类沿河分布。开放情况要以最新通知为准。"
+      }
+    ]
+  },
+  "SG": {
+    "iso2": "SG",
+    "iso3": "SGP",
+    "name": "新加坡",
+    "spots": [
+      {
+        "id": "pulau-ubin",
+        "name": "乌敏岛",
+        "nameEn": "Pulau Ubin",
+        "region": "东北外岛",
+        "lat": 1.41,
+        "lng": 103.96,
+        "desc": "从樟宜附近坐船就能到的乡村岛，脚踏车、红树林和采石场遗迹还在。它让人忘记对岸的天际线。"
+      },
+      {
+        "id": "haw-par-alt-kusu",
+        "name": "龟屿",
+        "nameEn": "Kusu Island",
+        "region": "南部岛屿",
+        "lat": 1.226,
+        "lng": 103.86,
+        "desc": "香火很盛的小岛，庙宇和龟池在一起。农历九月最热闹，平时则适合绕岛走一圈。"
+      },
+      {
+        "id": "sungei-buloh",
+        "name": "双溪布洛湿地",
+        "nameEn": "Sungei Buloh Wetland Reserve",
+        "region": "西北",
+        "lat": 1.447,
+        "lng": 103.73,
+        "desc": "候鸟停歇的红树林保护区，木栈道可以走到观鸟屋。它和滨海湾完全是另一种新加坡。"
+      }
+    ]
+  },
+  "MC": {
+    "iso2": "MC",
+    "iso3": "MCO",
+    "name": "摩纳哥",
+    "spots": [
+      {
+        "id": "jardin-exotique",
+        "name": "异国花园",
+        "nameEn": "Jardin Exotique",
+        "region": "摩纳哥城西侧",
+        "lat": 43.731,
+        "lng": 7.414,
+        "desc": "悬崖上的仙人掌花园，洞穴就在园子下面。从这里能看见整个公国和法国海岸，比赌场门口更开阔。"
+      },
+      {
+        "id": "saint-martin",
+        "name": "圣马丁花园",
+        "nameEn": "Saint Martin Gardens",
+        "region": "摩纳哥城",
+        "lat": 43.729,
+        "lng": 7.425,
+        "desc": "老城南侧的悬崖花园，戴安娜王妃纪念碑在树荫里。傍晚沿着崖边走，港口的桅杆都在脚下。"
+      },
+      {
+        "id": "larvotto",
+        "name": "拉沃托海滩",
+        "nameEn": "Larvotto Beach",
+        "region": "东岸",
+        "lat": 43.747,
+        "lng": 7.434,
+        "desc": "公国少有的公共海滩，背后是日本花园。它不大，却是摩纳哥少有的、可以真正坐下来听海的地方。"
+      }
+    ]
+  }
+}

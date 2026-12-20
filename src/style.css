@@ -120,7 +120,7 @@ button { cursor: pointer; }
 
 .topbar {
   position: fixed;
-  z-index: 5;
+  z-index: 13;
   top: max(16px, env(safe-area-inset-top));
   left: 18px;
   right: 18px;
@@ -267,7 +267,7 @@ button { cursor: pointer; }
   pointer-events: none;
 }
 .hud p { margin: 0; }
-.legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; }
+.legend { display: flex; justify-content: flex-end; align-items: center; gap: 6px; flex-wrap: wrap; }
 .legend i {
   width: 12px;
   height: 8px;
@@ -275,11 +275,54 @@ button { cursor: pointer; }
   background: rgba(214, 158, 52, 0.85);
   box-shadow: inset 0 0 0 1px rgba(255, 236, 200, 0.8);
 }
+.legend i.visited { background: #d4a017; box-shadow: inset 0 0 0 1px #fff1c2, 0 0 0 2px rgba(212, 160, 23, 0.28); }
+.legend i.guide { background: rgba(214, 158, 52, 0.45); }
+.legend i.pin {
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: #f4d27a;
+  box-shadow: 0 0 0 3px rgba(244, 210, 122, 0.35);
+}
+
+.filters {
+  position: fixed;
+  z-index: 5;
+  top: 86px;
+  left: 18px;
+  display: flex;
+  gap: 6px;
+  padding: 6px;
+  border-radius: 999px;
+}
+.filter-btn {
+  border: 0;
+  background: transparent;
+  border-radius: 999px;
+  padding: 8px 12px;
+  color: var(--ink);
+  white-space: nowrap;
+}
+.filter-btn.is-on {
+  background: #1c2833;
+  color: #f6efe4;
+}
+.chip.is-visited::after {
+  content: "已去过";
+  margin-left: 6px;
+  font-size: 10px;
+  letter-spacing: 0.08em;
+  color: var(--gold-deep);
+}
+.chip.is-on.is-visited::after { color: #f0d7a2; }
 .credit { opacity: 0.72; }
 
 .panel {
   position: fixed;
-  z-index: 6;
+  z-index: 12;
+  background: #fffaf4;
+  backdrop-filter: none;
+  -webkit-backdrop-filter: none;
   top: 18px;
   right: 18px;
   bottom: 18px;
@@ -419,6 +462,137 @@ button { cursor: pointer; }
   padding: 8px 12px;
 }
 
+.badge-row {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  margin-top: 10px;
+}
+.visited-badge, .guide-badge {
+  display: inline-flex;
+  align-items: center;
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-size: 11px;
+  letter-spacing: 0.12em;
+}
+.visited-badge {
+  background: #1c2833;
+  color: #f6efe4;
+}
+.guide-badge {
+  border: 1px solid rgba(183, 121, 31, 0.35);
+  color: var(--gold-deep);
+}
+
+.niche-list, .blogger-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  gap: 10px;
+}
+.niche-card {
+  width: 100%;
+  text-align: left;
+  border: 1px solid rgba(80, 60, 30, 0.08);
+  background: rgba(255, 255, 255, 0.42);
+  border-radius: 16px;
+  padding: 12px 14px;
+}
+.niche-card:hover, .niche-card.is-on {
+  border-color: rgba(183, 121, 31, 0.45);
+  background: rgba(255, 248, 236, 0.92);
+}
+.niche-card strong { display: block; font-size: 15px; }
+.niche-card em {
+  display: block;
+  margin-top: 2px;
+  font-style: normal;
+  color: var(--ink-soft);
+  font-size: 12px;
+  letter-spacing: 0.04em;
+}
+.niche-card .region {
+  display: inline-block;
+  margin-top: 6px;
+  font-size: 11px;
+  letter-spacing: 0.08em;
+  color: var(--gold-deep);
+}
+.niche-card .desc {
+  display: block;
+  margin-top: 8px;
+  line-height: 1.65;
+  font-size: 13.5px;
+}
+
+.blogger-card {
+  background:
+    linear-gradient(180deg, rgba(255, 252, 247, 0.96), rgba(247, 238, 226, 0.9));
+  border: 1px solid rgba(80, 60, 30, 0.1);
+  border-radius: 18px;
+  padding: 14px 14px 12px;
+  box-shadow: 0 10px 24px rgba(36, 52, 66, 0.06);
+}
+.blogger-card-top {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  align-items: center;
+}
+.blogger-badge, .dest-tag {
+  border-radius: 999px;
+  padding: 3px 9px;
+  font-size: 11px;
+  letter-spacing: 0.06em;
+}
+.blogger-badge {
+  border: 0;
+  background: #1c2833;
+  color: #f6efe4;
+}
+.dest-tag {
+  background: rgba(183, 121, 31, 0.12);
+  color: var(--gold-deep);
+}
+.blogger-card h4 {
+  margin: 10px 0 0;
+  font-family: var(--serif);
+  font-size: 18px;
+  font-weight: 650;
+  letter-spacing: 0.04em;
+  line-height: 1.45;
+}
+.blogger-card .caption {
+  margin: 8px 0 0;
+  line-height: 1.7;
+  font-size: 14px;
+}
+.blogger-card .video-title {
+  margin: 10px 0 0;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.watch-link {
+  display: inline-flex;
+  margin-top: 12px;
+  border-radius: 999px;
+  padding: 8px 12px;
+  background: #fb7299;
+  color: #fff;
+  text-decoration: none;
+  font-size: 13px;
+}
+.watch-link:hover { filter: brightness(0.96); }
+.section-lead {
+  margin: 0 0 10px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
 .marker {
   position: relative;
   width: 34px;
@@ -443,6 +617,19 @@ button { cursor: pointer; }
   height: 8px;
   background: #fffaf2;
   box-shadow: 0 0 0 2px rgba(183, 121, 31, 0.85);
+}
+.marker.micro .dot {
+  width: 14px;
+  height: 14px;
+  background: #f4d27a;
+  box-shadow: 0 0 0 5px rgba(244, 210, 122, 0.34), 0 1px 6px rgba(40, 30, 10, 0.4);
+}
+.marker.micro .name { opacity: 1; }
+.marker.niche .dot {
+  width: 9px;
+  height: 9px;
+  background: #7aa0b5;
+  box-shadow: 0 0 0 3px rgba(122, 160, 181, 0.28);
 }
 .marker.is-active .dot { transform: scale(1.35); }
 .marker .name {
@@ -527,6 +714,9 @@ button { cursor: pointer; }
 
 body.has-panel .hud { display: none; }
 body.has-panel .dock { max-width: min(560px, calc(100% - 480px)); }
+body.has-panel .filters { max-width: calc(100% - 480px); }
+body.has-panel .topbar { right: calc(min(420px, 100vw - 36px) + 42px); }
+body.has-panel .actions { display: none; }
 
 @media (max-width: 860px) {
   .topbar {
@@ -538,6 +728,14 @@ body.has-panel .dock { max-width: min(560px, calc(100% - 480px)); }
   .eyebrow { display: none; }
   .actions { grid-area: actions; }
   .search { grid-area: search; }
+  .filters {
+    top: 128px;
+    left: 12px;
+    right: 12px;
+    overflow-x: auto;
+    border-radius: 16px;
+  }
+  .filter-btn { padding: 8px 10px; font-size: 13px; }
   .dock {
     left: 12px;
     right: 12px;
@@ -545,7 +743,10 @@ body.has-panel .dock { max-width: min(560px, calc(100% - 480px)); }
     bottom: max(10px, env(safe-area-inset-bottom));
   }
   body.has-panel .dock,
-  body.has-panel .hud { display: none; }
+  body.has-panel .hud,
+  body.has-panel .filters { display: none; }
+  body.has-panel .topbar { right: 18px; }
+  body.has-panel .actions { display: flex; }
   .hud { left: 16px; right: 16px; text-align: left; bottom: 72px; }
   .legend { justify-content: flex-start; }
   .panel {
