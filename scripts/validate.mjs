@@ -5,6 +5,7 @@ const geo = JSON.parse(readFileSync(new URL('../public/data/countries.geojson', 
 const niche = JSON.parse(readFileSync(new URL('../public/data/niche-spots.json', import.meta.url), 'utf8'));
 const bloggers = JSON.parse(readFileSync(new URL('../public/data/bloggers.json', import.meta.url), 'utf8'));
 const micro = JSON.parse(readFileSync(new URL('../public/data/microstates.json', import.meta.url), 'utf8'));
+const heroes = JSON.parse(readFileSync(new URL('../public/data/heroes.json', import.meta.url), 'utf8'));
 
 const iso2 = new Set(geo.features.map((feature) => feature.properties.iso2).filter(Boolean));
 const iso3 = new Set(geo.features.map((feature) => feature.properties.iso3).filter(Boolean));
@@ -102,8 +103,26 @@ for (const item of micro.countries || []) {
 }
 
 if (!Array.isArray(bloggers.bloggers) || !bloggers.bloggers.length) errors.push('bloggers.json 缺少博主列表');
-if (!Array.isArray(bloggers.entries) || bloggers.entries.length < 90) {
-  errors.push(`博主条目应至少 90 条，当前 ${bloggers.entries?.length || 0}`);
+if (!Array.isArray(bloggers.entries) || bloggers.entries.length !== 96) {
+  errors.push(`博主条目应为 96 条，当前 ${bloggers.entries?.length || 0}`);
+}
+
+function isHttpsUrl(value) {
+  try {
+    const url = new URL(String(value || ''));
+    return url.protocol === 'https:';
+  } catch {
+    return false;
+  }
+}
+
+function isHttpUrl(value) {
+  try {
+    const url = new URL(String(value || ''));
+    return url.protocol === 'https:' || url.protocol === 'http:';
+  } catch {
+    return false;
+  }
 }
 
 const bloggerIds = new Set((bloggers.bloggers || []).map((item) => item.id));
@@ -115,6 +134,50 @@ for (const entry of bloggers.entries || []) {
   if (!entry.caption || !String(entry.caption).trim()) errors.push(`${entry.bvid} 缺少 caption`);
   if (!entry.videoTitle || !String(entry.videoTitle).trim()) errors.push(`${entry.bvid} 缺少视频标题`);
   if (!entry.iso2 && !entry.iso3 && !entry.countryKey) errors.push(`${entry.bvid} 缺少国家代码`);
+  if (!Array.isArray(entry.details) || entry.details.length < 2 || entry.details.length > 3) {
+    errors.push(`${entry.bvid} 的 details 应为 2–3 条`);
+  } else {
+    for (const detail of entry.details) {
+      if (!detail || !String(detail).trim()) errors.push(`${entry.bvid} 的 details 含空条目`);
+    }
+  }
+  if (!isHttpsUrl(entry.imageUrl)) errors.push(`${entry.bvid} 缺少有效 imageUrl`);
+  if (!isHttpsUrl(entry.imageThumbUrl) || !String(entry.imageThumbUrl).includes('@640w_360h_1c.webp')) {
+    errors.push(`${entry.bvid} 缺少有效 imageThumbUrl`);
+  }
+  if (!entry.imageAlt || !String(entry.imageAlt).trim()) errors.push(`${entry.bvid} 缺少 imageAlt`);
+  if (!isHttpsUrl(entry.fallbackImageUrl)) errors.push(`${entry.bvid} 缺少有效 fallbackImageUrl`);
+  if (!entry.fallbackImageAttribution || !String(entry.fallbackImageAttribution).trim()) {
+    errors.push(`${entry.bvid} 缺少 fallbackImageAttribution`);
+  }
+}
+
+const sgEntries = (bloggers.entries || []).filter((entry) => entry.iso2 === 'SG' || entry.countryKey === 'SG');
+if (sgEntries.length !== 2) errors.push(`新加坡应有 2 条博主记录，当前 ${sgEntries.length}`);
+for (const entry of sgEntries) {
+  if (entry.iso2 !== 'SG' || entry.countryKey !== 'SG') errors.push(`${entry.bvid} 的新加坡国家代码不完整`);
+}
+
+const heroEntries = Object.entries(heroes || {});
+if (heroEntries.length !== 57) errors.push(`国家风景图应为 57 张，当前 ${heroEntries.length}`);
+for (const code of VISITED) {
+  if (!heroes[code]) errors.push(`已去过的 ${code} 缺少风景图`);
+}
+for (const country of guides.countries) {
+  if (!heroes[country.iso2]) errors.push(`${country.name} 缺少风景图`);
+}
+if (!heroes.MC) errors.push('摩纳哥缺少风景图');
+if (!heroes.SG) errors.push('新加坡缺少风景图');
+if (!heroes.NO) errors.push('挪威缺少风景图');
+
+for (const [iso2, hero] of heroEntries) {
+  if (!/^[A-Z]{2}$/.test(iso2)) errors.push(`风景图国家代码无效：${iso2}`);
+  for (const key of ['placeZh', 'placeEn', 'imageAlt', 'attribution', 'license']) {
+    if (!hero[key] || !String(hero[key]).trim()) errors.push(`${iso2} 风景图缺少 ${key}`);
+  }
+  if (!isHttpsUrl(hero.imageUrl)) errors.push(`${iso2} 风景图缺少有效 imageUrl`);
+  if (!isHttpsUrl(hero.sourcePage)) errors.push(`${iso2} 风景图缺少有效 sourcePage`);
+  if (hero.licenseUrl && !isHttpUrl(hero.licenseUrl)) errors.push(`${iso2} 风景图 licenseUrl 无效`);
 }
 
 if (errors.length) {
@@ -122,4 +185,4 @@ if (errors.length) {
   process.exit(1);
 }
 
-console.log(`OK ${guides.countries.length} 个国家，已去过 ${visitedCount} 国，国界 ${geo.features.length} 条，小众目的地 ${geo.features.length + (micro.countries || []).length}，博主 ${bloggers.entries.length} 条`);
+console.log(`OK ${guides.countries.length} 个国家，已去过 ${visitedCount} 国，国界 ${geo.features.length} 条，小众目的地 ${geo.features.length + (micro.countries || []).length}，博主 ${bloggers.entries.length} 条，风景图 ${heroEntries.length} 张`);
